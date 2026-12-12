@@ -1,0 +1,400 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Çıra",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Tahini",
+                    "color": "#F4EADB"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Menu paper",
+                    "color": "#FBF5EA"
+                },
+                {
+                    "slug": "tint",
+                    "name": "Flour",
+                    "color": "#EADBC4"
+                },
+                {
+                    "slug": "apricot",
+                    "name": "Dusk apricot",
+                    "color": "#E7B48A"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Soot",
+                    "color": "#231815"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Tobacco",
+                    "color": "#6A5547"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Pepper",
+                    "color": "#A3341B"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Pepper wash",
+                    "color": "#F1D3C4"
+                },
+                {
+                    "slug": "herb",
+                    "name": "Samphire",
+                    "color": "#4A663B"
+                },
+                {
+                    "slug": "line",
+                    "name": "Hairline",
+                    "color": "#E0CFB6"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "On pepper",
+                    "color": "#FBF5EA"
+                },
+                {
+                    "slug": "deep",
+                    "name": "Aubergine night",
+                    "color": "#2A1A22"
+                },
+                {
+                    "slug": "abyss",
+                    "name": "Midnight",
+                    "color": "#170E13"
+                },
+                {
+                    "slug": "glow",
+                    "name": "Ember",
+                    "color": "#F3A35C"
+                },
+                {
+                    "slug": "muted-dark",
+                    "name": "Smoke",
+                    "color": "#C2AC9C"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "dusk",
+                    "name": "Dusk (tahini to aubergine)",
+                    "gradient": "linear-gradient(180deg, #F4EADB 0%, #E7B48A 38%, #8E3B2A 68%, #2A1A22 100%)"
+                },
+                {
+                    "slug": "lamp",
+                    "name": "Lamp light on aubergine",
+                    "gradient": "radial-gradient(90% 80% at 15% 0%, #5A2E2A 0%, #2A1A22 55%, #170E13 100%)"
+                },
+                {
+                    "slug": "ember",
+                    "name": "Ember glow",
+                    "gradient": "radial-gradient(60% 70% at 50% 100%, #C8551F 0%, #5A2017 45%, #170E13 100%)"
+                },
+                {
+                    "slug": "paper",
+                    "name": "Menu paper",
+                    "gradient": "linear-gradient(180deg, #FBF5EA 0%, #F4EADB 100%)"
+                }
+            ],
+            "duotone": [
+                {
+                    "slug": "soot-tahini",
+                    "name": "Soot and tahini",
+                    "colors": [
+                        "#231815",
+                        "#F4EADB"
+                    ]
+                },
+                {
+                    "slug": "night-ember",
+                    "name": "Night and ember",
+                    "colors": [
+                        "#170E13",
+                        "#F3A35C"
+                    ]
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "700px",
+            "wideSize": "1320px"
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "x-small",
+                    "name": "Extra small",
+                    "size": "0.8125rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "0.9375rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.0625rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "1.5rem",
+                    "fluid": {
+                        "min": "1.25rem",
+                        "max": "1.5rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "name": "Extra large",
+                    "size": "3rem",
+                    "fluid": {
+                        "min": "2rem",
+                        "max": "3rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "2X large",
+                    "size": "4.5rem",
+                    "fluid": {
+                        "min": "2.625rem",
+                        "max": "4.5rem"
+                    }
+                },
+                {
+                    "slug": "display",
+                    "name": "Display",
+                    "size": "7rem",
+                    "fluid": {
+                        "min": "3rem",
+                        "max": "7rem"
+                    }
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Young Serif",
+                    "fontFamily": "\"Young Serif\", \"Iowan Old Style\", Georgia, serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Young Serif",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/young-serif.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "Karla",
+                    "fontFamily": "Karla, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Karla",
+                            "fontStyle": "normal",
+                            "fontWeight": "200 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/karla.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Karla",
+                            "fontStyle": "italic",
+                            "fontWeight": "200 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/karla-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "label",
+                    "name": "Karla (labels)",
+                    "fontFamily": "Karla, ui-sans-serif, system-ui, sans-serif"
+                },
+                {
+                    "slug": "mono",
+                    "name": "Karla (figures)",
+                    "fontFamily": "Karla, ui-sans-serif, system-ui, sans-serif"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "small": "4px",
+                "medium": "10px",
+                "large": "18px",
+                "button": "999px",
+                "card": "14px"
+            },
+            "heading": {
+                "weight": "400",
+                "tracking": "-0.01em",
+                "leading": "1.08"
+            },
+            "label": {
+                "tracking": "0.16em",
+                "transform": "uppercase",
+                "size": "0.6875rem",
+                "weight": "700"
+            },
+            "doruva": {
+                "variation": "cira",
+                "eyebrowRule": "0px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.6",
+            "fontWeight": "400"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--contrast)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--accent)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "400"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "lineHeight": "1.02",
+                    "letterSpacing": "-0.02em",
+                    "fontWeight": "400"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "lineHeight": "1.08",
+                    "letterSpacing": "-0.015em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.25rem, 1.1rem + 0.5vw, 1.625rem)",
+                    "lineHeight": "1.2",
+                    "letterSpacing": "-0.005em"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontSize": "1rem",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--accent)",
+                    "text": "var(--wp--preset--color--on-accent)"
+                },
+                "border": {
+                    "radius": "999px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "0.9em",
+                        "bottom": "0.9em",
+                        "left": "1.6em",
+                        "right": "1.6em"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "700",
+                    "fontSize": "0.9375rem",
+                    "letterSpacing": "0.01em",
+                    "textTransform": "none"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--contrast)",
+                        "text": "var(--wp--preset--color--base)"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/navigation": {
+                "typography": {
+                    "fontSize": "0.9375rem",
+                    "fontWeight": "600"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--wp--preset--color--accent)",
+                        "width": "2px",
+                        "style": "solid"
+                    }
+                }
+            },
+            "core/post-terms": {
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--muted)"
+                        }
+                    }
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "text": "var(--wp--preset--color--line)"
+                }
+            }
+        }
+    }
+}

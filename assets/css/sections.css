@@ -1,0 +1,438 @@
+/*
+ * Doruva Thema 2.0 – section system, corporate masthead and footer,
+ * section transitions, scroll-driven details and view transitions.
+ *
+ * Everything is driven by theme.json tokens, so these classes work with
+ * every style variation; brand touches are switched on by variation tokens.
+ */
+
+:root {
+	--doruva-ease: cubic-bezier(.2, .7, .1, 1);
+	--doruva-ease-io: cubic-bezier(.65, 0, .35, 1);
+	--doruva-section-y: clamp(4rem, 8vw, 7.5rem);
+	--doruva-section-y-compact: clamp(2.5rem, 5vw, 4rem);
+	--doruva-gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* -------------------------------------------------------------------------
+ * Cross-page transitions (progressive enhancement)
+ * ---------------------------------------------------------------------- */
+@view-transition { navigation: auto; }
+.wp-site-blocks > header:has(.doruva-masthead) { view-transition-name: doruva-masthead; }
+.doruva-blocks-hero__content h1,
+.doruva-page-title { view-transition-name: doruva-title; }
+::view-transition-old(root) { animation: doruva-vt-out .28s var(--doruva-ease-io) both; }
+::view-transition-new(root) { animation: doruva-vt-in .45s var(--doruva-ease) both; }
+::view-transition-group(doruva-title) { animation-duration: .5s; animation-timing-function: var(--doruva-ease); }
+@keyframes doruva-vt-out { to { opacity: 0; } }
+@keyframes doruva-vt-in { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) {
+	@view-transition { navigation: none; }
+}
+
+/* -------------------------------------------------------------------------
+ * Flow: full-width sections stack edge to edge
+ * ---------------------------------------------------------------------- */
+.doruva-flow > .alignfull { margin-block: 0 !important; }
+.doruva-flow > :first-child { margin-block-start: 0 !important; }
+.doruva-flow > .alignfull + :not(.alignfull) { margin-block-start: var(--doruva-section-y-compact) !important; }
+.doruva-flow > .alignfull:has(+ :not(.alignfull)) { margin-block-end: 0 !important; }
+.doruva-main { overflow-x: clip; }
+/* Same edge-to-edge flow inside the editor canvas. */
+.is-root-container > .alignfull,
+.is-root-container > .wp-block-doruva-blocks-divider { margin-block: 0 !important; }
+.is-root-container > .wp-block-doruva-blocks-hero.alignfull:first-child { margin-top: 1rem !important; }
+
+/* -------------------------------------------------------------------------
+ * Sections
+ * ---------------------------------------------------------------------- */
+.doruva-section {
+	position: relative;
+	padding-block: var(--doruva-section-y);
+	padding-inline: var(--doruva-gutter);
+	isolation: isolate;
+}
+.doruva-section.is-compact { padding-block: var(--doruva-section-y-compact); }
+.doruva-section.is-flush-top { padding-top: 0; }
+.doruva-section.is-flush-bottom { padding-bottom: 0; }
+.doruva-section > * { position: relative; }
+.doruva-section > * + * { margin-block-start: clamp(2.5rem, 5vw, 4.5rem); }
+.doruva-section > .doruva-head + * { margin-block-start: clamp(2.5rem, 5vw, 4rem); }
+
+/* Section head: eyebrow + title on the left, a short lead on the right. */
+.doruva-head { gap: clamp(1.5rem, 4vw, 5rem) !important; }
+.doruva-head h2 { margin-block: .5rem 0; }
+.doruva-head .wp-block-column > :last-child { margin-bottom: 0; }
+.doruva-head p.doruva-lead { margin: 0; }
+.doruva-lead { font-size: var(--wp--preset--font-size--large); line-height: 1.55; color: var(--wp--preset--color--muted); text-wrap: pretty; }
+.doruva-kicker { font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem); line-height: 1.25; letter-spacing: -.015em; text-wrap: pretty; }
+
+/* Dark tones: re-map the palette locally so every nested block adapts. */
+.has-deep-background-color,
+.has-abyss-background-color,
+.doruva-tone-dark {
+	--wp--preset--color--contrast: #f2f6f5;
+	--wp--preset--color--base: #001c21;
+	--wp--preset--color--surface: #062a31;
+	--wp--preset--color--muted: #9fb6b9;
+	--wp--preset--color--line: rgba(255, 255, 255, .14);
+	--wp--preset--color--accent: #fdad62;
+	--wp--preset--color--accent-soft: rgba(253, 173, 98, .14);
+	--wp--preset--color--on-accent: #001c21;
+	color: #e8f1f2;
+}
+.has-deep-background-color :where(h1, h2, h3, h4, h5, h6),
+.has-abyss-background-color :where(h1, h2, h3, h4, h5, h6) { color: #fff; }
+.has-deep-background-color a:where(:not(.wp-element-button)),
+.has-abyss-background-color a:where(:not(.wp-element-button)) { color: inherit; }
+.has-deep-background-color .wp-block-button__link:hover,
+.has-abyss-background-color .wp-block-button__link:hover { background-color: var(--wp--preset--color--glow, #f79941); color: #001c21; }
+
+/* Tide: a section starts in the colour of the one above and resolves into its own
+   within its top padding, so text never sits on the blend. */
+[class*="doruva-tide-"] { --doruva-tide: calc(var(--doruva-section-y) * .9); }
+.doruva-tide-from-base { background-image: linear-gradient(180deg, var(--wp--preset--color--base) 0, rgba(0, 0, 0, 0) var(--doruva-tide)); }
+.doruva-tide-from-surface { background-image: linear-gradient(180deg, #fff 0, rgba(255, 255, 255, 0) var(--doruva-tide)); }
+.doruva-tide-from-tint { background-image: linear-gradient(180deg, var(--wp--preset--color--tint, #e9f1f0) 0, rgba(233, 241, 240, 0) var(--doruva-tide)); }
+.doruva-tide-from-deep { background-image: linear-gradient(180deg, var(--wp--preset--color--deep, #002c34) 0, rgba(0, 44, 52, 0) var(--doruva-tide)); }
+.doruva-tide-from-abyss { background-image: linear-gradient(180deg, var(--wp--preset--color--abyss, #001c21) 0, rgba(0, 28, 33, 0) var(--doruva-tide)); }
+.doruva-tide-to-tint { background-image: linear-gradient(180deg, rgba(233, 241, 240, 0) 0, var(--wp--preset--color--tint, #e9f1f0) 100%); }
+
+/* Contour artwork behind a section (mask, so it takes the current tone). */
+.doruva-contours::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background: currentColor;
+	opacity: .085;
+	-webkit-mask: url(../images/contours.svg) 70% 20% / max(1200px, 110%) auto no-repeat;
+	mask: url(../images/contours.svg) 70% 20% / max(1200px, 110%) auto no-repeat;
+}
+.doruva-contours.is-left::after { -webkit-mask-position: 10% 80%; mask-position: 10% 80%; }
+
+/* Dusk: an amber glow rises as the dark band scrolls through the viewport. */
+.doruva-dusk { overflow: hidden; }
+.doruva-dusk::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	right: -10%;
+	top: -30%;
+	width: min(1100px, 90vw);
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: radial-gradient(closest-side, rgba(247, 153, 65, .26), rgba(247, 153, 65, .08) 55%, rgba(247, 153, 65, 0) 72%);
+	pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+	@supports (animation-timeline: view()) {
+		.doruva-dusk::before {
+			animation: doruva-dusk linear both;
+			animation-timeline: view();
+			animation-range: entry 0% exit 100%;
+		}
+	}
+}
+@keyframes doruva-dusk {
+	from { transform: translate3d(0, 45%, 0) scale(.85); opacity: .35; }
+	50% { opacity: 1; }
+	to { transform: translate3d(-8%, -10%, 0) scale(1.05); opacity: .8; }
+}
+
+/* Closing call to action (a short framed hero) */
+.doruva-flow > .doruva-cta-hero { margin-block: var(--doruva-section-y-compact) clamp(1rem, 2vw, 1.5rem) !important; }
+.doruva-cta-hero h2 { font-size: clamp(2.25rem, 1.3rem + 3.2vw, 4.5rem); line-height: 1.02; letter-spacing: -.028em; max-width: 18ch; }
+
+/* -------------------------------------------------------------------------
+ * Images
+ * ---------------------------------------------------------------------- */
+.doruva-pic { overflow: hidden; border-radius: var(--wp--custom--radius--card, 6px); }
+.doruva-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wp-block-image.doruva-pic { margin-block-end: 0; }
+.doruva-pic.is-portrait img { aspect-ratio: 4 / 5; }
+.doruva-pic.is-landscape img { aspect-ratio: 3 / 2; }
+.doruva-pic.is-wide img { aspect-ratio: 16 / 9; }
+.doruva-pic.is-panorama img { aspect-ratio: 21 / 9; }
+.doruva-pic figcaption { margin: .75rem 0 0; font-family: var(--wp--preset--font-family--label); font-size: .6875rem; letter-spacing: .1em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+@media (prefers-reduced-motion: no-preference) {
+	@supports (animation-timeline: view()) {
+		.doruva-pic img {
+			animation: doruva-settle linear both;
+			animation-timeline: view();
+			animation-range: entry 0% cover 55%;
+		}
+	}
+}
+@keyframes doruva-settle { from { transform: scale(1.1); } to { transform: scale(1); } }
+
+/* -------------------------------------------------------------------------
+ * Typography & core blocks
+ * ---------------------------------------------------------------------- */
+body { font-feature-settings: "kern", "liga", "calt"; }
+p { text-wrap: pretty; }
+.doruva-blocks-hero :where(h1, h2) em,
+.has-deep-background-color :where(h1, h2, h3) em,
+.has-abyss-background-color :where(h1, h2, h3) em { color: var(--wp--preset--color--glow, #f79941); }
+/* Eyebrow rule: a short hairline before eyebrow labels, switched on by the
+   style variation token settings.custom.doruva.eyebrowRule (e.g. "1.75rem"). */
+.is-style-doruva-eyebrow::before {
+	content: "";
+	display: inline-block;
+	width: var(--wp--custom--doruva--eyebrow-rule, 0);
+	height: 1px;
+	margin-right: calc(var(--wp--custom--doruva--eyebrow-rule, 0px) * .45);
+	vertical-align: .3em;
+	background: currentColor;
+	opacity: .8;
+}
+.doruva-blocks-hero .is-style-doruva-eyebrow { color: rgba(255, 255, 255, .82) !important; }
+.doruva-blocks-hero.is-tall .doruva-blocks-hero__content > *,
+.doruva-blocks-hero.is-medium .doruva-blocks-hero__content > * { animation: doruva-hero-copy 1s var(--doruva-ease) both; }
+.doruva-blocks-hero__content > :nth-child(2) { animation-delay: .08s; }
+.doruva-blocks-hero__content > :nth-child(3) { animation-delay: .16s; }
+.doruva-blocks-hero__content > :nth-child(4) { animation-delay: .24s; }
+.doruva-blocks-hero__aside { animation: doruva-hero-copy 1.2s var(--doruva-ease) .3s both; }
+@keyframes doruva-hero-copy { from { transform: translateY(22px); } }
+@media (prefers-reduced-motion: reduce) {
+	.doruva-blocks-hero__content > *, .doruva-blocks-hero__aside { animation: none !important; }
+}
+.doruva-blocks-hero h1 { font-size: clamp(2.75rem, 1.4rem + 4.6vw, 6.25rem); line-height: .98; letter-spacing: -.03em; font-weight: 380; max-width: 15ch; }
+
+/* Buttons */
+.wp-block-button__link { display: inline-flex; align-items: center; gap: .6em; transition: background-color .28s var(--doruva-ease), color .28s var(--doruva-ease), border-color .28s var(--doruva-ease), transform .5s var(--doruva-ease); }
+.wp-block-button.is-style-outline > .wp-block-button__link { border: 1px solid currentColor; background: transparent; }
+.doruva-blocks-hero .wp-block-button:not(.is-style-outline) > .wp-block-button__link { background: var(--wp--preset--color--glow, #f79941); color: #001c21; }
+.doruva-blocks-hero .wp-block-button:not(.is-style-outline) > .wp-block-button__link:hover { background: #fff; color: #001c21; }
+.doruva-blocks-hero .wp-block-button.is-style-outline > .wp-block-button__link { color: #fff; border-color: rgba(255, 255, 255, .55); }
+.doruva-blocks-hero .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: #fff; color: #001c21; border-color: #fff; }
+.doruva-magnetic-target { will-change: transform; }
+
+/* Text link style */
+.doruva-more a, a.doruva-more {
+	display: inline-flex;
+	align-items: center;
+	gap: .5rem;
+	font-weight: 500;
+	color: inherit;
+	text-decoration: none;
+	border-bottom: 1px solid currentColor;
+	padding-bottom: .15em;
+}
+.doruva-more a::after, a.doruva-more::after { content: "→"; transition: transform .28s var(--doruva-ease); }
+.doruva-more a:hover::after, a.doruva-more:hover::after { transform: translateX(4px); }
+
+/* Numbered principles list */
+.doruva-principles { list-style: none; padding: 0; margin: 0; counter-reset: doruva-principle; }
+.doruva-principles > li { position: relative; counter-increment: doruva-principle; padding: 1.25rem 0 1.25rem 3.5rem; border-top: 1px solid var(--wp--preset--color--line); }
+.doruva-principles > li:last-child { border-bottom: 1px solid var(--wp--preset--color--line); }
+.doruva-principles > li::before { content: counter(doruva-principle, decimal-leading-zero); position: absolute; left: 0; top: 1.45rem; font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .08em; color: var(--wp--preset--color--accent); }
+.doruva-principles strong { display: block; margin-bottom: .25rem; font-family: var(--wp--preset--font-family--heading); font-size: 1.375rem; font-weight: 400; letter-spacing: -.01em; color: var(--wp--preset--color--contrast); }
+
+/* Checklist */
+.doruva-checks { list-style: none; padding: 0; margin: 0; }
+.doruva-checks > li { position: relative; padding: .7rem 0 .7rem 2rem; border-top: 1px solid var(--wp--preset--color--line); }
+.doruva-checks > li::before { content: ""; position: absolute; left: .1rem; top: 1.15rem; width: .75rem; height: .375rem; border-left: 1.5px solid var(--wp--preset--color--accent); border-bottom: 1.5px solid var(--wp--preset--color--accent); transform: rotate(-45deg); }
+
+/* Answer-first block (AEO) */
+.doruva-answer { padding: clamp(1.5rem, 3vw, 2.25rem); border-left: 2px solid var(--wp--preset--color--glow, var(--wp--preset--color--accent)); background: var(--wp--preset--color--surface); border-radius: 0 var(--wp--custom--radius--card, 6px) var(--wp--custom--radius--card, 6px) 0; }
+.doruva-answer > :first-child { margin-top: 0; }
+.doruva-answer > :last-child { margin-bottom: 0; }
+.doruva-answer .is-style-doruva-eyebrow { margin-bottom: .75rem; }
+.doruva-answer p:not(.is-style-doruva-eyebrow) { font-size: 1.1875rem; line-height: 1.6; }
+
+/* Office gallery */
+.doruva-gallery .wp-block-column:nth-child(2) { margin-top: clamp(0rem, 4vw, 4rem); }
+
+/* Service cards */
+.doruva-service { display: flex; flex-direction: column; height: 100%; gap: 1rem; }
+.doruva-service > .wp-block-image { margin: 0 0 .5rem; }
+.doruva-service h3 { margin: 0; }
+.doruva-service p { margin: 0; color: var(--wp--preset--color--muted); }
+.doruva-service .doruva-checks { margin-top: .25rem; font-size: .9375rem; }
+.doruva-service .doruva-more { margin-top: auto; padding-top: .75rem; }
+.doruva-service-index { font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .12em; color: var(--wp--preset--color--accent); margin: 0; }
+
+/* Pull statement */
+.doruva-statement { font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.75rem, 1.2rem + 2.2vw, 3.25rem); line-height: 1.16; letter-spacing: -.02em; text-wrap: balance; margin: 0; }
+.wp-block-quote.doruva-statement-quote { border: 0; padding: 0; margin: 0; }
+.wp-block-quote.doruva-statement-quote p { font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.625rem, 1.15rem + 1.9vw, 2.75rem); line-height: 1.2; letter-spacing: -.015em; }
+.wp-block-quote.doruva-statement-quote cite { display: block; margin-top: 1.5rem; font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; font-style: normal; color: var(--wp--preset--color--muted); }
+
+/* FAQ: core details and the Doruva SEO FAQ block share one look */
+.doruva-faq .wp-block-details,
+.doruva-faq .dseo-faq__item { border-top: 1px solid var(--wp--preset--color--line); border-bottom: 0; padding: 0; margin: 0; }
+.doruva-faq .wp-block-details:last-child,
+.doruva-faq .dseo-faq__item:last-child { border-bottom: 1px solid var(--wp--preset--color--line); }
+.doruva-faq summary,
+.doruva-faq .dseo-faq__question { position: relative; display: block; margin: 0; padding: 1.4rem 3rem 1.4rem 0; font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.1875rem, 1.05rem + .45vw, 1.4375rem); font-weight: 400; line-height: 1.3; letter-spacing: -.005em; cursor: pointer; list-style: none; }
+.doruva-faq summary::-webkit-details-marker { display: none; }
+.doruva-faq summary::after { content: ""; position: absolute; right: .25rem; top: 50%; width: 14px; height: 14px; margin-top: -7px; background: linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat, linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat; transition: transform .35s var(--doruva-ease); }
+.doruva-faq details[open] summary::after { transform: rotate(45deg); }
+.doruva-faq .wp-block-details > :not(summary),
+.doruva-faq .dseo-faq__answer { max-width: 62ch; margin: 0; padding: 0 0 1.5rem; color: var(--wp--preset--color--muted); }
+.doruva-faq .dseo-faq__answer p { margin: 0 0 .75rem; }
+.doruva-faq .dseo-faq { margin: 0; }
+.doruva-faq .dseo-faq__question { cursor: default; padding-right: 0; padding-bottom: .5rem; }
+
+/* Posts (insights) */
+.doruva-posts .wp-block-post { display: flex; flex-direction: column; gap: .875rem; }
+.doruva-posts .wp-block-post-featured-image { margin: 0 0 .5rem; overflow: hidden; border-radius: var(--wp--custom--radius--card, 6px); }
+.doruva-posts .wp-block-post-featured-image img { aspect-ratio: 3 / 2; object-fit: cover; transition: transform 1s var(--doruva-ease); }
+.doruva-posts .wp-block-post:hover .wp-block-post-featured-image img { transform: scale(1.04); }
+.doruva-posts .wp-block-post-title { margin: 0; font-size: clamp(1.25rem, 1.1rem + .5vw, 1.5rem); line-height: 1.22; }
+.doruva-posts .wp-block-post-title a { text-decoration: none; color: inherit; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--doruva-ease); }
+.doruva-posts .wp-block-post:hover .wp-block-post-title a { background-size: 100% 1px; }
+.doruva-posts .wp-block-post-excerpt { margin: 0; font-size: .9375rem; color: var(--wp--preset--color--muted); }
+.doruva-posts .wp-block-post-excerpt__excerpt { margin: 0; }
+.doruva-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .9rem; font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.doruva-meta > * { margin: 0 !important; }
+.doruva-meta a { color: var(--wp--preset--color--accent); text-decoration: none; }
+.doruva-meta .wp-block-post-date, .doruva-meta .wp-block-post-time-to-read { font-size: inherit; letter-spacing: inherit; }
+.doruva-posts.is-featured-first .wp-block-post-template > li:first-child { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+	.doruva-posts.is-featured-first .wp-block-post-template > li:first-child { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(2rem, 4vw, 4rem); align-items: center; }
+	.doruva-posts.is-featured-first .wp-block-post-template > li:first-child .wp-block-post-featured-image { grid-row: span 4; margin: 0; }
+	.doruva-posts.is-featured-first .wp-block-post-template > li:first-child .wp-block-post-title { font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.75rem); }
+	.doruva-posts.is-featured-first .wp-block-post-template > li:first-child .wp-block-post-excerpt { font-size: 1.0625rem; }
+}
+.doruva-posts .wp-block-post-template.is-layout-grid { gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.25rem, 2.5vw, 2rem); }
+@media (max-width: 1023px) {
+	.doruva-posts .wp-block-post-template.is-layout-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 599px) {
+	.doruva-posts .wp-block-post-template.is-layout-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.doruva-posts .wp-block-query-pagination { margin-top: 3rem; font-family: var(--wp--preset--font-family--label); font-size: .8125rem; }
+
+/* Single insight */
+.doruva-article-head .doruva-page-title { font-size: clamp(2.25rem, 1.3rem + 3.4vw, 4.25rem); line-height: 1.04; letter-spacing: -.025em; max-width: 22ch; }
+.doruva-article-head .wp-block-post-excerpt { max-width: 46rem; }
+.doruva-article-head .wp-block-post-excerpt__excerpt { font-size: var(--wp--preset--font-size--large); line-height: 1.55; color: var(--wp--preset--color--muted); }
+.doruva-byline { display: flex; align-items: center; gap: .875rem; }
+.doruva-byline .wp-block-avatar img { border-radius: 50%; display: block; }
+.doruva-byline .wp-block-post-author-name { font-weight: 600; font-size: .9375rem; }
+.doruva-byline p { margin: 0; }
+.doruva-prose { font-size: 1.125rem; line-height: 1.75; }
+.doruva-prose > h2 { font-size: clamp(1.625rem, 1.3rem + 1vw, 2.125rem); margin-block: 3rem 1rem; }
+.doruva-prose > h3 { font-size: 1.375rem; margin-block: 2.25rem .75rem; }
+.doruva-prose > p, .doruva-prose > ul, .doruva-prose > ol { margin-block: 0 1.35rem; }
+.doruva-prose li + li { margin-top: .5rem; }
+.doruva-prose .wp-block-quote { margin-block: 2.5rem; padding-left: 1.5rem; }
+.doruva-prose .wp-block-quote p { font-family: var(--wp--preset--font-family--heading); font-size: 1.5rem; line-height: 1.35; }
+.doruva-prose .doruva-callout { margin-block: 2rem; padding: 1.5rem 1.75rem; border-radius: var(--wp--custom--radius--card, 6px); background: var(--wp--preset--color--tint, var(--wp--preset--color--surface)); font-size: 1rem; }
+.doruva-prose .doruva-callout > :last-child { margin-bottom: 0; }
+.doruva-author-card { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 1.25rem; align-items: start; padding: 1.75rem; border: 1px solid var(--wp--preset--color--line); border-radius: 10px; background: var(--wp--preset--color--surface); }
+.doruva-author-card .wp-block-avatar img { border-radius: 50%; }
+.doruva-author-card .wp-block-post-author-name { font-family: var(--wp--preset--font-family--heading); font-size: 1.375rem; }
+.doruva-author-card .wp-block-post-author-biography { margin-top: .5rem; font-size: .9375rem; color: var(--wp--preset--color--muted); }
+.doruva-author-card > div > * { margin: 0; }
+.doruva-author-card.is-large { grid-template-columns: 120px minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center; padding: clamp(1.5rem, 3vw, 2.5rem); }
+.doruva-author-card.is-large > div > * + * { margin-top: .5rem; }
+.doruva-author-card .doruva-author-name { font-size: clamp(2.25rem, 1.4rem + 2.6vw, 3.75rem); line-height: 1.04; }
+.doruva-author-card.is-large .doruva-lead { max-width: 60ch; }
+@media (max-width: 599px) {
+	.doruva-author-card.is-large { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Breadcrumbs */
+.doruva-section.is-crumbs { padding-block: .875rem .25rem; }
+.doruva-section.is-crumbs + .doruva-flow > :first-child.doruva-blocks-hero { margin-top: .5rem !important; }
+.doruva-crumbs { font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .06em; color: var(--wp--preset--color--muted); }
+.doruva-crumbs a { color: inherit; text-decoration: none; }
+.doruva-crumbs a:hover { color: var(--wp--preset--color--accent); }
+.doruva-crumbs ol { margin: 0; }
+
+/* -------------------------------------------------------------------------
+ * Masthead
+ * ---------------------------------------------------------------------- */
+.wp-site-blocks > header:has(.doruva-masthead) { position: sticky; top: var(--wp-admin--admin-bar--height, 0px); z-index: 60; margin: 0; }
+.doruva-masthead { position: relative; padding: 1rem var(--doruva-gutter); transition: background-color .4s var(--doruva-ease), box-shadow .4s var(--doruva-ease), padding .4s var(--doruva-ease); }
+.wp-site-blocks > header.is-scrolled .doruva-masthead {
+	padding-block: .625rem;
+	/* Opaque once stuck: a translucent bar let large display type and dark bands show through (2.12.1). */
+	background: var(--wp--preset--color--base);
+	box-shadow: 0 1px 0 var(--wp--preset--color--line);
+}
+.doruva-masthead__bar { gap: 2rem; }
+.doruva-masthead .wp-block-site-logo img { width: auto; max-height: 34px; }
+.doruva-masthead .wp-block-site-logo { flex: none; }
+.doruva-masthead__nav { margin-left: auto; }
+.doruva-masthead__nav .wp-block-navigation__container { gap: clamp(1rem, 2.2vw, 2.25rem); }
+.doruva-masthead__nav .wp-block-navigation-item__content { position: relative; padding-block: .375rem; text-decoration: none !important; }
+.doruva-masthead__nav .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .4s var(--doruva-ease); }
+.doruva-masthead__nav .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content:hover::after,
+.doruva-masthead__nav .current-menu-item > .wp-block-navigation-item__content::after { transform: scaleX(1); transform-origin: left; }
+.doruva-masthead__cta .wp-block-button__link { padding: .7em 1.2em; font-size: .875rem; }
+.doruva-masthead__nav .wp-block-navigation__responsive-container.is-menu-open { padding: clamp(1.5rem, 5vw, 3rem); }
+.doruva-masthead__nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container { gap: 1.25rem; }
+.doruva-masthead__nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content { font-family: var(--wp--preset--font-family--heading); font-size: clamp(2rem, 8vw, 3rem); letter-spacing: -.02em; }
+@media (max-width: 599px) {
+	.doruva-masthead__cta { display: none !important; }
+}
+/* Tablet: collapse the menu into the overlay below 1024 px (core collapses only below 600 px). */
+@media (min-width: 600px) and (max-width: 1023px) {
+	.doruva-masthead__nav .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+	.doruva-masthead__nav .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
+	.doruva-masthead__nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-close { display: flex; }
+	.doruva-masthead__nav .wp-block-navigation__responsive-container.is-menu-open { display: flex; flex-direction: column; }
+	.doruva-masthead__bar { gap: 1rem; }
+	.doruva-masthead__cta { order: 2; margin-left: auto; }
+	.doruva-masthead__nav { order: 3; margin-left: 0; }
+}
+
+/* -------------------------------------------------------------------------
+ * Footer
+ * ---------------------------------------------------------------------- */
+.doruva-footer-x { padding-inline: var(--doruva-gutter); padding-block: var(--doruva-section-y) 2rem; }
+.doruva-footer-giant {
+	margin: clamp(2rem, 5vw, 4rem) 0 0 !important;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: min(13.4vw, 17rem) !important;
+	line-height: .8 !important;
+	letter-spacing: -.045em;
+	white-space: nowrap;
+	color: transparent;
+	-webkit-text-stroke: 1px rgba(255, 255, 255, .16);
+	user-select: none;
+	overflow: hidden;
+}
+.doruva-footer-x__cta h2 { font-size: clamp(2.25rem, 1.4rem + 3.4vw, 4.75rem); line-height: 1.02; letter-spacing: -.028em; max-width: 14ch; margin: 0; }
+.doruva-footer-x__grid { padding-top: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--wp--preset--color--line); }
+.doruva-footer-x__logo img { width: 156px; height: auto; }
+.doruva-footer-x .doruva-footer-title { margin: 0 0 1rem; font-family: var(--wp--preset--font-family--label); font-size: .6875rem; letter-spacing: .14em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.doruva-footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.doruva-footer-links a { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--doruva-ease); }
+.doruva-footer-links a:hover { background-size: 100% 1px; }
+.doruva-footer-x p { font-size: .9375rem; }
+@media (min-width: 600px) and (max-width: 781px) {
+	.doruva-footer-x__grid { flex-wrap: wrap !important; }
+	.doruva-footer-x__grid > .wp-block-column { flex-basis: calc(50% - 1rem) !important; flex-grow: 0 !important; }
+}
+.doruva-footer-x__legal { padding-top: 1.5rem; border-top: 1px solid var(--wp--preset--color--line); font-size: .8125rem; color: var(--wp--preset--color--muted); }
+.doruva-footer-x__legal p { margin: 0; font-size: .8125rem; }
+.doruva-footer-x__legal a { color: inherit; }
+
+/* -------------------------------------------------------------------------
+ * 404
+ * ---------------------------------------------------------------------- */
+.doruva-404-code { font-family: var(--wp--preset--font-family--heading); font-size: clamp(6rem, 3rem + 14vw, 16rem); line-height: .8; letter-spacing: -.05em; color: var(--wp--preset--color--glow, var(--wp--preset--color--accent)); margin: 0; }
+
+/* -------------------------------------------------------------------------
+ * Mobile refinements
+ * ---------------------------------------------------------------------- */
+@media (max-width: 781px) {
+	.doruva-pic.is-portrait img { aspect-ratio: 4 / 3; }
+	.doruva-head { gap: 1rem !important; }
+	.doruva-section > * + * { margin-block-start: 2.25rem; }
+	.doruva-footer-x__grid { gap: 2rem !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.doruva-pic img, .doruva-dusk::before { animation: none !important; }
+}
+@media print {
+	.wp-site-blocks > header:has(.doruva-masthead) { position: static; }
+	.doruva-contours::after, .doruva-dusk::before { display: none; }
+}

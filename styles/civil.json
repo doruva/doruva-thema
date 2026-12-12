@@ -1,0 +1,458 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Cıvıl",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "White",
+                    "color": "#FFFFFF"
+                },
+                {
+                    "slug": "surface",
+                    "name": "White",
+                    "color": "#FFFFFF"
+                },
+                {
+                    "slug": "tint",
+                    "name": "Blush mist",
+                    "color": "#FFF5F2"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Navy ink",
+                    "color": "#1A1630"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Slate",
+                    "color": "#5C5872"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Kordon rose",
+                    "color": "#C81E5B"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Blush",
+                    "color": "#FFE4EB"
+                },
+                {
+                    "slug": "line",
+                    "name": "Lavender line",
+                    "color": "#ECE8F2"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "White",
+                    "color": "#FFFFFF"
+                },
+                {
+                    "slug": "deep",
+                    "name": "Night navy",
+                    "color": "#241E40"
+                },
+                {
+                    "slug": "abyss",
+                    "name": "Footer navy",
+                    "color": "#15122A"
+                },
+                {
+                    "slug": "glow",
+                    "name": "White",
+                    "color": "#FFFFFF"
+                },
+                {
+                    "slug": "muted-dark",
+                    "name": "Lavender grey",
+                    "color": "#BDB7D1"
+                },
+                {
+                    "slug": "coral",
+                    "name": "Coral",
+                    "color": "#FF6A5C"
+                },
+                {
+                    "slug": "apricot",
+                    "name": "Apricot",
+                    "color": "#FFA463"
+                },
+                {
+                    "slug": "peach",
+                    "name": "Peach tint",
+                    "color": "#FFEDE3"
+                },
+                {
+                    "slug": "mist",
+                    "name": "Mist",
+                    "color": "#F4F2F8"
+                },
+                {
+                    "slug": "lemon",
+                    "name": "Peach tint (legacy slug)",
+                    "color": "#FFEDE3"
+                },
+                {
+                    "slug": "mint",
+                    "name": "Blush (legacy slug)",
+                    "color": "#FFE4EB"
+                },
+                {
+                    "slug": "sky",
+                    "name": "Mist (legacy slug)",
+                    "color": "#F4F2F8"
+                },
+                {
+                    "slug": "lilac",
+                    "name": "Lavender tint (legacy slug)",
+                    "color": "#EFEBF9"
+                },
+                {
+                    "slug": "tangerine",
+                    "name": "Apricot tint (legacy slug)",
+                    "color": "#FFE2CF"
+                },
+                {
+                    "slug": "mint-ink",
+                    "name": "Success green",
+                    "color": "#0B7A5B"
+                },
+                {
+                    "slug": "signal",
+                    "name": "Kordon rose",
+                    "color": "#C81E5B"
+                },
+                {
+                    "slug": "signal-dark",
+                    "name": "Rose on navy",
+                    "color": "#FF8FA8"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "kordon",
+                    "name": "Kordon (signature, for white text)",
+                    "gradient": "linear-gradient(120deg, #C2185B 0%, #D42A4F 55%, #C9381F 100%)"
+                },
+                {
+                    "slug": "kordon-bright",
+                    "name": "Kordon bright (shapes only)",
+                    "gradient": "linear-gradient(120deg, #F43F75 0%, #FF6A5C 55%, #FFA463 100%)"
+                },
+                {
+                    "slug": "kordon-mist",
+                    "name": "Kordon mist (soft band)",
+                    "gradient": "linear-gradient(160deg, #FFF1F4 0%, #FFF6EE 55%, #F6F3FB 100%)"
+                },
+                {
+                    "slug": "night",
+                    "name": "Night navy",
+                    "gradient": "radial-gradient(80% 90% at 85% 0%, #3A2552 0%, #241E40 45%, #15122A 100%)"
+                }
+            ],
+            "duotone": [
+                {
+                    "slug": "navy-white",
+                    "name": "Navy and white",
+                    "colors": [
+                        "#1A1630",
+                        "#FFFFFF"
+                    ]
+                },
+                {
+                    "slug": "rose-peach",
+                    "name": "Rose and peach",
+                    "colors": [
+                        "#C81E5B",
+                        "#FFEDE3"
+                    ]
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "700px",
+            "wideSize": "1240px"
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "x-small",
+                    "name": "Extra small",
+                    "size": "0.8125rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "0.9375rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.0625rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "1.3125rem",
+                    "fluid": {
+                        "min": "1.1875rem",
+                        "max": "1.3125rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "name": "Extra large",
+                    "size": "2.75rem",
+                    "fluid": {
+                        "min": "1.875rem",
+                        "max": "2.75rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "2X large",
+                    "size": "4rem",
+                    "fluid": {
+                        "min": "2.375rem",
+                        "max": "4rem"
+                    }
+                },
+                {
+                    "slug": "display",
+                    "name": "Display",
+                    "size": "5.5rem",
+                    "fluid": {
+                        "min": "3rem",
+                        "max": "5.5rem"
+                    }
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Plus Jakarta Sans",
+                    "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Plus Jakarta Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "500 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/plus-jakarta-sans.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "DM Sans",
+                    "fontFamily": "\"DM Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "DM Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "400 700",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/dm-sans.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "DM Sans",
+                            "fontStyle": "italic",
+                            "fontWeight": "400 600",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/dm-sans-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "label",
+                    "name": "Plus Jakarta Sans (labels)",
+                    "fontFamily": "\"Plus Jakarta Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+                },
+                {
+                    "slug": "mono",
+                    "name": "System mono",
+                    "fontFamily": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "small": "10px",
+                "medium": "16px",
+                "large": "28px",
+                "button": "999px",
+                "card": "20px"
+            },
+            "heading": {
+                "weight": "800",
+                "tracking": "-0.025em",
+                "leading": "1.06"
+            },
+            "label": {
+                "tracking": "0.14em",
+                "transform": "uppercase",
+                "size": "0.75rem",
+                "weight": "700"
+            },
+            "doruva": {
+                "variation": "civil",
+                "eyebrowRule": "0px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.65",
+            "fontWeight": "400"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--contrast)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "800"
+                },
+                "color": {
+                    "text": "var(--wp--preset--color--contrast)"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "lineHeight": "1.05",
+                    "letterSpacing": "-0.03em",
+                    "fontWeight": "800"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "lineHeight": "1.1",
+                    "letterSpacing": "-0.025em",
+                    "fontWeight": "800"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.1875rem, 1.1rem + .35vw, 1.375rem)",
+                    "lineHeight": "1.25",
+                    "letterSpacing": "-0.01em",
+                    "fontWeight": "700"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "700",
+                    "letterSpacing": "0"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "700",
+                    "letterSpacing": "0"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "700",
+                    "letterSpacing": "0"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--accent)",
+                    "text": "#FFFFFF",
+                    "gradient": "var(--wp--preset--gradient--kordon)"
+                },
+                "border": {
+                    "radius": "999px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "0.9em",
+                        "bottom": "0.9em",
+                        "left": "1.7em",
+                        "right": "1.7em"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "700",
+                    "fontSize": "0.9375rem",
+                    "letterSpacing": "0",
+                    "textTransform": "none"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--contrast)",
+                        "text": "#FFFFFF",
+                        "gradient": "none"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/navigation": {
+                "typography": {
+                    "fontSize": "0.9375rem",
+                    "fontWeight": "600",
+                    "letterSpacing": "0",
+                    "textTransform": "none"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--wp--preset--color--accent)",
+                        "width": "3px",
+                        "style": "solid"
+                    }
+                }
+            },
+            "core/post-terms": {
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--muted)"
+                        }
+                    }
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "text": "var(--wp--preset--color--line)"
+                }
+            }
+        }
+    }
+}

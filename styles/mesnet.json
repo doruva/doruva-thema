@@ -1,0 +1,112 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Mesnet",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Concrete", "color": "#EEF0F2" },
+				{ "slug": "surface", "name": "Drawing white", "color": "#FAFBFC" },
+				{ "slug": "tint", "name": "Steel light", "color": "#DFE5EA" },
+				{ "slug": "contrast", "name": "Graphite ink", "color": "#151A21" },
+				{ "slug": "muted", "name": "Graphite grey", "color": "#535C66" },
+				{ "slug": "accent", "name": "Steel blue", "color": "#23476C" },
+				{ "slug": "accent-soft", "name": "Steel blue light", "color": "#E1EBF5" },
+				{ "slug": "line", "name": "Hairline", "color": "#CAD0D6" },
+				{ "slug": "on-accent", "name": "On steel blue", "color": "#FAFBFC" },
+				{ "slug": "deep", "name": "Night shift", "color": "#111A25" },
+				{ "slug": "abyss", "name": "Graphite black", "color": "#080F18" },
+				{ "slug": "glow", "name": "Signal on dark", "color": "#F68534" },
+				{ "slug": "signal", "name": "Safety orange", "color": "#EF6505" },
+				{ "slug": "signal-ink", "name": "Signal ink", "color": "#AD3F01" },
+				{ "slug": "signal-soft", "name": "Signal light", "color": "#FEE2CF" },
+				{ "slug": "blueprint", "name": "Blueprint", "color": "#5B9BBF" }
+			],
+			"gradients": [
+				{ "slug": "concrete", "name": "Concrete", "gradient": "linear-gradient(180deg, #EEF0F2 0%, #DFE5EA 100%)" },
+				{ "slug": "night-shift", "name": "Night shift", "gradient": "linear-gradient(165deg, #080F18 0%, #111A25 55%, #1D3045 100%)" }
+			],
+			"duotone": [
+				{ "slug": "graphite-concrete", "name": "Graphite and concrete", "colors": [ "#111A25", "#EEF0F2" ] }
+			]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1360px"
+		},
+		"typography": {
+			"fontSizes": [
+				{ "slug": "x-small", "name": "Extra small", "size": "0.8125rem", "fluid": false },
+				{ "slug": "small", "name": "Small", "size": "0.9375rem", "fluid": false },
+				{ "slug": "medium", "name": "Medium", "size": "1.0625rem", "fluid": false },
+				{ "slug": "large", "name": "Large", "size": "1.25rem", "fluid": { "min": "1.125rem", "max": "1.25rem" } },
+				{ "slug": "x-large", "name": "Extra large", "size": "3.5rem", "fluid": { "min": "2.25rem", "max": "3.5rem" } },
+				{ "slug": "xx-large", "name": "2X large", "size": "5.25rem", "fluid": { "min": "2.75rem", "max": "5.25rem" } },
+				{ "slug": "display", "name": "Display", "size": "7.5rem", "fluid": { "min": "3.25rem", "max": "7.5rem" } }
+			],
+			"fontFamilies": [
+				{
+					"slug": "heading",
+					"name": "Archivo Condensed",
+					"fontFamily": "Archivo, \"Arial Narrow\", ui-sans-serif, system-ui, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Archivo", "fontStyle": "normal", "fontWeight": "300 900", "fontStretch": "62% 100%", "fontDisplay": "swap", "src": [ "file:./assets/fonts/archivo.woff2" ] }
+					]
+				},
+				{
+					"slug": "body",
+					"name": "Archivo",
+					"fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+				},
+				{
+					"slug": "label",
+					"name": "JetBrains Mono",
+					"fontFamily": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+					"fontFace": [
+						{ "fontFamily": "JetBrains Mono", "fontStyle": "normal", "fontWeight": "400 700", "fontDisplay": "swap", "src": [ "file:./assets/fonts/jetbrains-mono.woff2" ] }
+					]
+				},
+				{
+					"slug": "mono",
+					"name": "JetBrains Mono (data)",
+					"fontFamily": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+				}
+			]
+		},
+		"custom": {
+			"radius": { "small": "0px", "medium": "2px", "large": "2px", "button": "0px", "card": "2px" },
+			"heading": { "weight": "650", "tracking": "-0.01em", "leading": "1.0" },
+			"label": { "tracking": "0.08em", "transform": "uppercase", "size": "0.75rem", "weight": "500" },
+			"doruva": { "variation": "mesnet", "eyebrowRule": "0px" }
+		}
+	},
+	"styles": {
+		"color": { "background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)" },
+		"typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.62", "fontWeight": "400" },
+		"elements": {
+			"link": {
+				"color": { "text": "var(--wp--preset--color--accent)" },
+				":hover": { "color": { "text": "var(--wp--preset--color--signal-ink)" } }
+			},
+			"heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--heading)", "fontWeight": "650" } },
+			"h1": { "typography": { "fontSize": "var(--wp--preset--font-size--xx-large)", "lineHeight": "0.98", "letterSpacing": "-0.018em" } },
+			"h2": { "typography": { "fontSize": "var(--wp--preset--font-size--x-large)", "lineHeight": "1.02", "letterSpacing": "-0.014em" } },
+			"h3": { "typography": { "fontSize": "clamp(1.375rem, 1.2rem + 0.55vw, 1.75rem)", "lineHeight": "1.15", "letterSpacing": "-0.006em" } },
+			"h4": { "typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontWeight": "600", "fontSize": "1.125rem", "letterSpacing": "0" } },
+			"h5": { "typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontWeight": "600", "letterSpacing": "0" } },
+			"h6": { "typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontWeight": "600", "letterSpacing": "0" } },
+			"button": {
+				"color": { "background": "var(--wp--preset--color--contrast)", "text": "var(--wp--preset--color--surface)" },
+				"border": { "radius": "0px" },
+				"spacing": { "padding": { "top": "1em", "bottom": "1em", "left": "1.6em", "right": "1.6em" } },
+				"typography": { "fontFamily": "var(--wp--preset--font-family--label)", "fontWeight": "500", "fontSize": "0.8125rem", "letterSpacing": "0.06em", "textTransform": "uppercase" },
+				":hover": { "color": { "background": "var(--wp--preset--color--signal)", "text": "var(--wp--preset--color--abyss)" } }
+			}
+		},
+		"blocks": {
+			"core/navigation": { "typography": { "fontSize": "0.9375rem", "fontWeight": "500" } },
+			"core/quote": { "border": { "left": { "color": "var(--wp--preset--color--signal)", "width": "3px", "style": "solid" } } },
+			"core/post-terms": { "elements": { "link": { "color": { "text": "var(--wp--preset--color--signal-ink)" } } } }
+		}
+	}
+}

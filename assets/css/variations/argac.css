@@ -1,0 +1,607 @@
+/*
+ * Doruva Thema – "Argaç" style variation (fashion label, womenswear).
+ *
+ * Loaded only while the Argaç variation is active (see
+ * doruva_thema_variation_stylesheet()), so nothing here can change another
+ * variation. Editorial and image-led: raw cloth, gauze and hemp tones, soot
+ * ink and one plum dye; charcoal bands with a woven texture and a buckthorn
+ * yellow; a sharp Didone (Gloock) at display sizes with Jost for text and
+ * spaced labels. Square corners only. Bands meet at a dashed seam ("dikiş
+ * payı"). Motion is a curtain reveal of photographs and a seam that draws
+ * itself, both optional; nothing is hidden waiting for a script.
+ */
+
+:root {
+	--ag-cloth: #eee7da;
+	--ag-gauze: #f7f3ec;
+	--ag-hemp: #e2d8c6;
+	--ag-ink: #161412;
+	--ag-stone: #5f584f;
+	--ag-plum: #6e2a3e;
+	--ag-plum-deep: #3a1b24;
+	--ag-wash: #e8d5d9;
+	--ag-charcoal: #1b1917;
+	--ag-night: #0f0e0d;
+	--ag-cehri: #e2b85a;
+	--ag-sand: #b9ae9f;
+	--ag-line: #d3c8b5;
+	--ag-ease: cubic-bezier(.2, .7, .1, 1);
+	--ag-seam: repeating-linear-gradient(90deg, currentColor 0 6px, transparent 6px 12px);
+	--doruva-section-y: clamp(3rem, 5.5vw, 4.75rem);
+	--doruva-section-y-compact: clamp(2.5rem, 4.5vw, 4rem);
+	--doruva-gutter: clamp(1rem, 4vw, 3.5rem);
+	--wp--custom--radius--card: 0px;
+}
+
+body { -webkit-font-smoothing: antialiased; font-feature-settings: "kern", "liga"; }
+::selection { background: var(--ag-plum); color: var(--ag-gauze); }
+:where(h1, h2, h3, .doruva-page-title) { text-wrap: balance; font-variant-numeric: lining-nums; }
+:where(p, li) { text-wrap: pretty; }
+:where(h1, h2, h3) em, .ag-statement em { font-style: normal; color: var(--wp--preset--color--accent); }
+:where(.has-deep-background-color, .has-abyss-background-color, .ag-dark) :where(h1, h2, h3, p) em { color: var(--ag-cehri); }
+
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible { outline: 2px solid var(--ag-plum); outline-offset: 3px; }
+:where(.has-deep-background-color, .has-abyss-background-color, .ag-dark, .ag-footer) :where(a, button, summary, input, select, [tabindex]):focus-visible { outline-color: var(--ag-cehri); }
+
+/* Kicker: a short seam, then a spaced label. ------------------------------ */
+.ag-kicker {
+	display: flex;
+	align-items: center;
+	gap: .85em;
+	margin: 0 0 1.1rem;
+	font-family: var(--wp--preset--font-family--label);
+	font-size: .75rem;
+	font-weight: 500;
+	letter-spacing: .22em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--contrast);
+}
+.ag-kicker::before {
+	content: "";
+	flex: none;
+	width: 2.25rem;
+	height: 1px;
+	color: var(--ag-plum);
+	background: var(--ag-seam);
+}
+:where(.has-deep-background-color, .has-abyss-background-color, .ag-dark) .ag-kicker { color: var(--ag-gauze); }
+:where(.has-deep-background-color, .has-abyss-background-color, .ag-dark) .ag-kicker::before { color: var(--ag-cehri); }
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.ag-kicker::before { transform-origin: left; animation: ag-seam linear both; animation-timeline: view(); animation-range: entry 10% cover 30%; }
+	}
+}
+@keyframes ag-seam { from { transform: scaleX(.15); } to { transform: scaleX(1); } }
+
+.ag-label { margin: 0; font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.ag-small { font-size: .8125rem; color: var(--wp--preset--color--muted); }
+.ag-center { text-align: center; justify-content: center; }
+.ag-body { max-width: 56ch; font-size: 1.0625rem; line-height: 1.7; }
+:where(.ag-dark) .ag-body { color: #ddd4c6; }
+
+/* Links */
+:where(.doruva-flow, .doruva-prose, .ag-footer) p a:where(:not(.wp-element-button)),
+.ag-list a, .ag-contact-list a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color .25s, color .25s; }
+:where(.doruva-flow, .doruva-prose, .ag-footer) p a:where(:not(.wp-element-button)):hover { color: var(--wp--preset--color--accent); text-decoration-color: currentColor; }
+.doruva-more { margin-top: 1.75rem !important; font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+.doruva-more a { display: inline-flex; gap: .7em; align-items: center; min-height: 44px; text-decoration: none !important; color: var(--wp--preset--color--contrast); border-bottom: 1px solid currentColor; }
+:where(.ag-dark) .doruva-more a { color: var(--ag-cehri); }
+.doruva-more a::after { content: "→"; content: "→" / ""; letter-spacing: 0; transition: transform .35s var(--ag-ease); }
+.doruva-more a:hover::after { transform: translateX(5px); }
+.doruva-more.ag-center a { margin-inline: auto; }
+
+/* Buttons: square, ink; plum on hover. Outline: ink hairline. */
+.wp-block-button__link { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; transition: background-color .3s var(--ag-ease), color .3s var(--ag-ease), border-color .3s; }
+.wp-block-button.is-style-outline > .wp-block-button__link { border: 1px solid currentColor; background: transparent; color: var(--wp--preset--color--contrast); }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--wp--preset--color--contrast); color: var(--ag-gauze); border-color: var(--wp--preset--color--contrast); }
+:where(.ag-dark, .has-deep-background-color, .has-abyss-background-color) .wp-block-button:not(.is-style-outline) > .wp-block-button__link { background: var(--ag-cehri); color: var(--ag-ink); }
+:where(.ag-dark, .has-deep-background-color, .has-abyss-background-color) .wp-block-button:not(.is-style-outline) > .wp-block-button__link:hover { background: var(--ag-gauze); color: var(--ag-ink); }
+:where(.ag-dark, .has-deep-background-color, .has-abyss-background-color) .wp-block-button.is-style-outline > .wp-block-button__link { color: var(--ag-gauze); }
+:where(.ag-dark, .has-deep-background-color, .has-abyss-background-color) .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--ag-gauze); color: var(--ag-ink); border-color: var(--ag-gauze); }
+.wp-block-buttons { gap: .75rem; }
+
+/* Section rhythm and the seams between tones ------------------------------- */
+.doruva-section > .ag-title-row + * { margin-block-start: clamp(2rem, 4vw, 3.5rem); }
+.ag-title-row .wp-block-column:last-child { padding-bottom: .5em; }
+.ag-h { margin: 0; font-size: clamp(2.125rem, 1.2rem + 3vw, 4.25rem); line-height: 1; letter-spacing: -.025em; }
+.ag-title-lead { max-width: 40ch; margin: 0; color: var(--wp--preset--color--muted); font-size: 1rem; line-height: 1.65; }
+:where(.ag-dark) .ag-title-lead { color: var(--ag-sand); }
+
+/* Light bands meet at a dashed seam and the lower one fades in like a selvedge. */
+.doruva-flow > .doruva-section { position: relative; }
+.doruva-flow > .doruva-section + .has-surface-background-color,
+.doruva-flow > .doruva-section + .has-tint-background-color,
+.doruva-flow > .has-surface-background-color + .doruva-section:not([class*="-background-color"]),
+.doruva-flow > .has-tint-background-color + .doruva-section:not([class*="-background-color"]) { border-top: 0; }
+.doruva-flow > .doruva-section:not(.ag-dark):not(:first-child)::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: var(--doruva-gutter);
+	right: var(--doruva-gutter);
+	height: 1px;
+	color: color-mix(in srgb, var(--ag-ink) 28%, transparent);
+	background: var(--ag-seam);
+	pointer-events: none;
+}
+.doruva-flow > .has-surface-background-color { background-image: linear-gradient(180deg, var(--ag-cloth) 0, transparent clamp(3rem, 7vw, 7rem)); }
+.doruva-flow > .has-tint-background-color { background-image: linear-gradient(180deg, var(--ag-gauze) 0, transparent clamp(3rem, 7vw, 7rem)); }
+.doruva-flow > .doruva-section:not([class*="-background-color"]) + .doruva-section:not([class*="-background-color"]) { padding-top: clamp(1rem, 3vw, 2.5rem); }
+.doruva-flow > .doruva-section:not([class*="-background-color"]) + .doruva-section:not([class*="-background-color"])::before { display: none; }
+
+/* Charcoal bands: a woven texture and one warm lamp. */
+.has-deep-background-color,
+.has-abyss-background-color {
+	--wp--preset--color--contrast: #f7f3ec;
+	--wp--preset--color--base: #1b1917;
+	--wp--preset--color--surface: #242120;
+	--wp--preset--color--tint: rgba(247, 243, 236, .06);
+	--wp--preset--color--muted: #b9ae9f;
+	--wp--preset--color--line: rgba(247, 243, 236, .16);
+	--wp--preset--color--accent: #e2b85a;
+	--wp--preset--color--on-accent: #161412;
+	color: #e9e2d6;
+}
+.has-deep-background-color a:where(:not(.wp-element-button)),
+.has-abyss-background-color a:where(:not(.wp-element-button)) { color: #f7f3ec; }
+.ag-dark, .ag-footer { position: relative; isolation: isolate; overflow: hidden; }
+.ag-dark::before, .ag-footer::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background:
+		radial-gradient(55% 65% at 88% 0%, rgba(226, 184, 90, .1), rgba(226, 184, 90, 0) 70%),
+		repeating-linear-gradient(0deg, rgba(247, 243, 236, .028) 0 1px, transparent 1px 4px),
+		repeating-linear-gradient(90deg, rgba(247, 243, 236, .022) 0 1px, transparent 1px 5px);
+}
+/* The dye bath: plum seeping into charcoal. */
+.ag-dye::before {
+	background:
+		linear-gradient(160deg, rgba(110, 42, 62, .95) 0%, rgba(58, 27, 36, .85) 38%, rgba(27, 25, 23, 0) 78%),
+		repeating-linear-gradient(0deg, rgba(247, 243, 236, .03) 0 1px, transparent 1px 4px),
+		repeating-linear-gradient(90deg, rgba(247, 243, 236, .022) 0 1px, transparent 1px 5px);
+}
+
+/* Masthead ---------------------------------------------------------------- */
+.ag-masthead { padding-block: .85rem; background: color-mix(in srgb, var(--ag-cloth) 94%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .3s; }
+.wp-site-blocks > header.is-scrolled .ag-masthead { border-bottom-color: var(--ag-line); }
+.ag-masthead .wp-block-site-logo img { max-height: 40px; width: auto; }
+.ag-masthead__bar { align-items: center; }
+.ag-nav { font-size: .75rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; }
+.ag-nav .wp-block-navigation__container { gap: clamp(.9rem, 1.8vw, 2rem); }
+.ag-nav .wp-block-navigation-item__content { padding-block: .4rem; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s var(--ag-ease); }
+.ag-nav .wp-block-navigation-item__content:hover, .ag-nav .current-menu-item > .wp-block-navigation-item__content { background-size: 100% 1px; }
+.ag-masthead__cta .wp-block-button__link { min-height: 44px; padding: .5em 1.4em; font-size: .6875rem; }
+@media (min-width: 1024px) and (max-width: 1280px) {
+	.ag-nav { font-size: .6875rem; letter-spacing: .1em; }
+	.ag-nav .wp-block-navigation__container { gap: .7rem; }
+	.ag-masthead .wp-block-site-logo img { max-height: 34px; }
+	.ag-masthead__cta .wp-block-button__link { padding-inline: 1.05em; letter-spacing: .14em; }
+}
+@media (min-width: 1024px) and (max-width: 1120px) {
+	.ag-nav .wp-block-navigation__container { gap: .55rem; }
+	.ag-masthead .wp-block-site-logo img { max-height: 30px; }
+}
+@media (max-width: 599px) {
+	.ag-masthead .wp-block-site-logo img { max-height: 30px; }
+}
+
+/* Breadcrumbs */
+.ag-crumbs, .ag-crumbs a { font-size: .75rem; letter-spacing: .06em; color: var(--wp--preset--color--muted); text-decoration: none; }
+.doruva-section.is-crumbs.ag-crumbs-wrap { padding-bottom: 0; }
+
+/* Page heads --------------------------------------------------------------- */
+.ag-head { padding-bottom: clamp(2rem, 4vw, 3.5rem); }
+.ag-title, .ag-head .ag-title { margin: 0; font-size: clamp(2.75rem, 1.4rem + 5vw, 6.5rem); line-height: .96; letter-spacing: -.03em; }
+.ag-title--xl, .ag-head .ag-title--xl { font-size: clamp(4.5rem, 2rem + 11vw, 12rem); line-height: .85; letter-spacing: -.045em; }
+.ag-lead { max-width: 48ch; margin-top: clamp(1rem, 2vw, 1.75rem) !important; font-size: clamp(1.0625rem, 1rem + .35vw, 1.25rem); line-height: 1.6; color: var(--wp--preset--color--muted); }
+.ag-head__cols { gap: clamp(1.5rem, 4vw, 5rem) !important; }
+.ag-head__pic { margin: 0; }
+.ag-head__pic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.ag-head.has-pic .ag-head__pic img { max-height: 78svh; }
+.ag-credits { margin: 1.75rem 0 0; padding: 0; list-style: none; font-size: .875rem; }
+.ag-credits li { padding: .55rem 0; border-top: 1px solid var(--wp--preset--color--line); }
+.ag-credits li:last-child { border-bottom: 1px solid var(--wp--preset--color--line); }
+.ag-credits strong { display: inline-block; min-width: 9.5rem; font-weight: 500; font-size: .6875rem; letter-spacing: .2em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.ag-head .wp-block-buttons { margin-top: 1.75rem; }
+
+/* Photographs: square, a curtain that opens from the hem. */
+.ag-pic { margin: 0; }
+.ag-pic img { display: block; width: 100%; height: auto; }
+.ag-pic figcaption, .ag-hero__cap { margin-top: .65rem; font-size: .75rem; letter-spacing: .04em; line-height: 1.45; color: var(--wp--preset--color--muted); text-align: left; }
+:where(.ag-dark) .ag-pic figcaption { color: var(--ag-sand); }
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.ag-pic img, .doruva-blocks-lookbook.is-stack .doruva-blocks-lookbook__img { animation: ag-curtain linear both; animation-timeline: view(); animation-range: entry 0% cover 35%; }
+	}
+}
+@keyframes ag-curtain { from { clip-path: inset(0 0 14% 0); transform: translateY(18px); } to { clip-path: inset(0 0 0 0); transform: none; } }
+
+/* Home: campaign opening ---------------------------------------------------- */
+.ag-hero { position: relative; overflow: hidden; padding-top: clamp(1rem, 2vw, 2rem) !important; padding-bottom: clamp(2.5rem, 5vw, 4.5rem) !important; }
+.ag-hero__word {
+	position: absolute;
+	top: clamp(-1rem, -1vw, 0rem);
+	right: var(--doruva-gutter);
+	z-index: 0;
+	margin: 0 !important;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: clamp(5.5rem, 1rem + 17.5vw, 19rem);
+	line-height: .8;
+	letter-spacing: -.05em;
+	color: var(--ag-hemp);
+	pointer-events: none;
+	user-select: none;
+	white-space: nowrap;
+}
+.ag-hero__cols { position: relative; z-index: 1; gap: clamp(1.5rem, 4vw, 4.5rem) !important; margin-top: clamp(4rem, 12vw, 13rem) !important; }
+.ag-hero__title { margin: 0; font-size: clamp(2.75rem, 1.3rem + 4.4vw, 6rem); line-height: .96; letter-spacing: -.03em; }
+.ag-hero__lead { max-width: 42ch; margin-top: 1.5rem !important; font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem); line-height: 1.65; color: var(--wp--preset--color--muted); }
+.ag-hero__text .wp-block-buttons { margin-top: 2rem; }
+.ag-hero__facts { margin: 2.25rem 0 0; padding: 0; list-style: none; font-size: .875rem; color: var(--wp--preset--color--muted); }
+.ag-hero__facts li { padding: .6rem 0; border-top: 1px solid var(--wp--preset--color--line); }
+.ag-hero__facts strong { font-family: var(--wp--preset--font-family--heading); font-weight: 400; font-size: 1.125rem; color: var(--wp--preset--color--contrast); margin-right: .35em; }
+.ag-hero__media { position: relative; }
+.ag-hero__pic img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; max-height: 86svh; }
+.ag-hero__inset { position: absolute; left: clamp(-5rem, -6vw, -1.5rem); bottom: clamp(3rem, 6vw, 5rem); width: 34%; z-index: 2; box-shadow: 0 0 0 clamp(6px, .8vw, 12px) var(--ag-cloth); }
+.ag-hero__inset img { aspect-ratio: 2 / 3; object-fit: cover; }
+.ag-hero__cap { margin: .75rem 0 0 !important; text-align: right; }
+@media (max-width: 781px) {
+	.ag-hero__cols { margin-top: clamp(4.5rem, 22vw, 7rem) !important; }
+	.ag-hero__inset { left: auto; right: 1rem; bottom: 2.5rem; width: 38%; }
+	.ag-hero__pic img { max-height: none; }
+	.ag-hero__cap { text-align: left; }
+}
+
+/* The idea */
+.ag-idea { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.ag-statement { margin: 0; max-width: 28ch; font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.75rem, 1.1rem + 2.2vw, 3.25rem); line-height: 1.12; letter-spacing: -.02em; }
+.ag-idea__body > .ag-body { margin-top: 1.75rem; color: var(--wp--preset--color--muted); }
+.ag-stats { margin-top: clamp(3rem, 6vw, 5rem) !important; }
+.ag-stats .doruva-blocks-stats__item { padding-top: 1.1rem; border-top: 1px solid var(--wp--preset--color--contrast); }
+.doruva-blocks-stats__value { font-family: var(--wp--preset--font-family--heading); font-weight: 400; letter-spacing: -.03em; color: var(--wp--preset--color--contrast); }
+.doruva-blocks-stats__label { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+@media (max-width: 781px) {
+	.ag-stats .doruva-blocks-stats__list { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 1.75rem 1rem !important; }
+}
+
+/* Lookbook (brand dress) */
+.ag-look-band { overflow: hidden; }
+.ag-look-band .doruva-blocks-lookbook.alignfull { margin-top: clamp(2rem, 4vw, 3rem); }
+.doruva-blocks-lookbook__num { font-family: var(--wp--preset--font-family--heading); color: var(--ag-gauze); mix-blend-mode: normal; text-shadow: 0 1px 24px rgba(22, 20, 18, .35); }
+.doruva-blocks-lookbook__label { color: var(--ag-plum); font-weight: 500; }
+.doruva-blocks-lookbook__title { font-family: var(--wp--preset--font-family--heading); }
+.doruva-blocks-lookbook__price { font-family: var(--wp--preset--font-family--heading); color: var(--wp--preset--color--contrast); }
+.doruva-blocks-lookbook__cta { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--wp--preset--color--contrast); border-bottom: 1px solid currentColor; min-height: 40px; }
+.doruva-blocks-lookbook__btn { border-radius: 0; border-color: var(--wp--preset--color--contrast); }
+.doruva-blocks-lookbook__counter { font-family: var(--wp--preset--font-family--heading); font-size: 1.5rem; letter-spacing: 0; }
+.doruva-blocks-lookbook.is-stack .doruva-blocks-lookbook__num { font-size: clamp(4rem, 2rem + 8vw, 10rem); }
+.doruva-blocks-lookbook.is-stack .doruva-blocks-lookbook__media { max-width: 720px; }
+.doruva-blocks-lookbook.is-stack .doruva-blocks-lookbook__look:nth-child(even) .doruva-blocks-lookbook__media { justify-self: end; }
+.ag-look-band + .doruva-section .doruva-more { margin-top: 0 !important; }
+.ag-look-band .doruva-more.ag-center { margin-top: clamp(1.5rem, 3vw, 2.5rem) !important; display: flex; }
+
+/* Product cards (catalogue) */
+.ag-products .doruva-blocks-product__media { background: var(--ag-hemp); aspect-ratio: 4 / 5; }
+.ag-products .doruva-blocks-product__img { aspect-ratio: 4 / 5; object-fit: cover; }
+.doruva-blocks-product__collection { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--ag-plum); }
+.doruva-blocks-product__title { font-family: var(--wp--preset--font-family--heading); font-weight: 400; font-size: clamp(1.375rem, 1.15rem + .6vw, 1.75rem); letter-spacing: -.01em; }
+.doruva-blocks-product__title a { color: inherit; text-decoration: none; }
+.doruva-blocks-product__title a::after { content: ""; position: absolute; inset: 0; }
+.doruva-blocks-product__material { font-size: .875rem; color: var(--wp--preset--color--muted); }
+.doruva-blocks-product__price-value { font-family: var(--wp--preset--font-family--heading); font-size: 1.25rem; }
+.doruva-blocks-product__badge { border-radius: 0; background: var(--ag-ink); color: var(--ag-gauze); font-family: var(--wp--preset--font-family--label); font-size: .625rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+.doruva-blocks-product__swatches li { border-radius: 0; }
+.ag-products .doruva-blocks-products__list { row-gap: clamp(2.5rem, 5vw, 4rem); }
+@media (min-width: 1024px) {
+	.ag-products.cols-3 .doruva-blocks-product:nth-child(3n + 2) { margin-top: clamp(2rem, 5vw, 5rem); }
+}
+
+/* SS27 preview */
+.ag-preview { gap: clamp(1.5rem, 5vw, 5.5rem) !important; }
+.ag-preview__pic img { aspect-ratio: 4 / 5; object-fit: cover; max-height: 90svh; }
+.ag-preview__text .ag-h { margin-bottom: 1.25rem; }
+.ag-dates { margin: 1.75rem 0 2rem; padding: 0; list-style: none; }
+.ag-dates li { padding: .7rem 0; border-top: 1px solid var(--wp--preset--color--line); font-size: .9375rem; }
+.ag-dates li:last-child { border-bottom: 1px solid var(--wp--preset--color--line); }
+.ag-dates strong { font-family: var(--wp--preset--font-family--heading); font-weight: 400; font-size: 1.125rem; margin-right: .35em; color: var(--ag-plum); }
+
+/* Traceability (brand dress) */
+.ag-trace-band .doruva-blocks-trace { --dbk-thread: var(--ag-cehri); }
+.doruva-blocks-trace__knot { border-radius: 50%; font-family: var(--wp--preset--font-family--heading); font-weight: 400; font-size: .9375rem; }
+.ag-dark .doruva-blocks-trace__knot { background: var(--ag-charcoal); color: var(--ag-gauze); }
+.doruva-blocks-trace__stage { color: var(--wp--preset--color--accent); font-weight: 500; letter-spacing: .2em; }
+.ag-dark .doruva-blocks-trace__stage { color: var(--ag-cehri); }
+.doruva-blocks-trace__partner { font-size: 1.25rem; }
+.ag-dark .doruva-blocks-trace__detail { color: #ddd4c6; }
+.ag-dark .doruva-blocks-trace__foot { border-top-color: rgba(247, 243, 236, .16); }
+.ag-trace-item + .ag-trace-item { margin-top: clamp(2.5rem, 5vw, 4rem) !important; padding-top: clamp(2rem, 4vw, 3rem); border-top: 1px solid rgba(247, 243, 236, .16); }
+.ag-trace-band .doruva-more { margin-top: 2.5rem !important; }
+
+/* Atelier */
+.ag-atelier { gap: clamp(1.5rem, 5vw, 5.5rem) !important; }
+.ag-atelier__media { position: relative; padding-bottom: clamp(3rem, 8vw, 7rem); }
+.ag-atelier__media .ag-atelier__pic img { aspect-ratio: 4 / 5; object-fit: cover; width: 82%; }
+.ag-atelier__inset { position: absolute !important; right: 0; bottom: 0; width: 52%; box-shadow: 0 0 0 clamp(6px, .8vw, 12px) var(--ag-cloth); }
+.ag-atelier__inset img { aspect-ratio: 3 / 2; object-fit: cover; }
+.ag-atelier .ag-h { margin-bottom: 1.25rem; }
+.ag-facts { margin-top: 2rem !important; }
+.doruva-blocks-facts__item { border-top: 1px solid var(--wp--preset--color--line); }
+.doruva-blocks-facts dt { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.doruva-blocks-facts dd { font-family: var(--wp--preset--font-family--heading); font-size: 1.125rem; line-height: 1.35; }
+.ag-partners dd { font-family: var(--wp--preset--font-family--body); font-size: 1rem; line-height: 1.6; }
+.ag-partners dt { color: var(--ag-plum); }
+
+/* Cloths as swatches */
+.ag-cloth { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.doruva-blocks-swatch__chip, .doruva-blocks-swatch__img { border-radius: 0 !important; }
+.doruva-blocks-swatches__detail { border-left-color: var(--ag-plum); border-radius: 0; background: var(--ag-gauze); }
+.doruva-blocks-swatches__detail-name { font-family: var(--wp--preset--font-family--heading); font-weight: 400; }
+.doruva-blocks-swatches__legend { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+
+/* Press on night */
+.ag-press-band .doruva-blocks-quote { border-color: rgba(247, 243, 236, .14); }
+.doruva-blocks-quote__text p { font-weight: 400; font-size: clamp(1.375rem, 1rem + 1.3vw, 2.25rem); line-height: 1.2; letter-spacing: -.02em; }
+.ag-press-band .doruva-blocks-quote__text p { color: var(--ag-gauze); }
+.ag-press-band .doruva-blocks-quote__mark, .ag-press-band .doruva-blocks-quote__name { color: var(--ag-cehri); }
+.doruva-blocks-quote__mark { font-family: var(--wp--preset--font-family--heading); }
+.ag-press { margin-top: clamp(2.5rem, 5vw, 4rem) !important; }
+.ag-press .doruva-blocks-logos__label { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; letter-spacing: .2em; color: var(--wp--preset--color--muted); }
+.doruva-blocks-logos.ag-press.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ag-press .doruva-blocks-logos__item { border-color: var(--wp--preset--color--line) !important; }
+.ag-press-band .ag-press .doruva-blocks-logos__item { color: #e9e2d6; }
+.ag-press .doruva-blocks-logos__item svg { height: clamp(28px, 2.4vw, 36px); }
+.doruva-blocks-logos.ag-stock-logos.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 781px) {
+	.doruva-blocks-logos.ag-press.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.ag-press .doruva-blocks-logos__item svg { height: 24px; }
+	.doruva-blocks-logos.ag-stock-logos.is-grid .doruva-blocks-logos__track { grid-template-columns: 1fr; }
+}
+
+/* Journal cards */
+.ag-journal .wp-block-post-featured-image { margin: 0; overflow: hidden; }
+.ag-journal .wp-block-post-featured-image img { transition: transform 1.2s var(--ag-ease); }
+.ag-journal li:hover .wp-block-post-featured-image img { transform: scale(1.03); }
+.ag-journal__body { padding-top: 1.1rem; }
+.ag-journal__cat, .ag-journal__cat a, .ag-article__cat a { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--ag-plum); }
+.ag-journal__title { margin: .5rem 0 0; font-size: clamp(1.375rem, 1.15rem + .6vw, 1.875rem); line-height: 1.12; letter-spacing: -.015em; }
+.ag-journal__title a { text-decoration: none; color: inherit; }
+.ag-journal__title a:hover { color: var(--ag-plum); }
+.ag-journal__excerpt { color: var(--wp--preset--color--muted); font-size: .9375rem; }
+.ag-journal__meta { margin-top: .75rem; font-size: .8125rem; color: var(--wp--preset--color--muted); gap: .25rem 1rem; }
+.ag-journal__meta a { color: inherit; text-decoration: none; }
+.ag-journal .wp-block-post-template { row-gap: clamp(2.5rem, 5vw, 4rem); }
+@media (min-width: 782px) {
+	.ag-journal:not(.is-featured-first) .wp-block-post-template > li:nth-child(3n + 2) { margin-top: clamp(1.5rem, 4vw, 4rem); }
+}
+.ag-journal.is-featured-first .wp-block-post-template > li:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(1.5rem, 4vw, 4.5rem); align-items: end; }
+.ag-journal.is-featured-first .wp-block-post-template > li:first-child .ag-journal__title { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.5rem); }
+@media (max-width: 781px) {
+	.ag-journal.is-featured-first .wp-block-post-template > li:first-child { grid-template-columns: 1fr; }
+}
+
+/* Stockists teaser */
+.ag-stock { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.ag-stock__pic img { aspect-ratio: 3 / 2; object-fit: cover; }
+.ag-list { margin: 1.5rem 0 1.75rem; padding: 0; list-style: none; }
+.ag-list > li { padding: .75rem 0; border-top: 1px solid var(--wp--preset--color--line); font-size: .9375rem; }
+.ag-list > li:last-child { border-bottom: 1px solid var(--wp--preset--color--line); }
+.ag-list strong { display: inline-block; min-width: 7rem; font-weight: 500; font-size: .6875rem; letter-spacing: .2em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+
+/* The letter (newsletter, visual only) */
+.ag-letter { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.ag-letter-band .doruva-blocks-newsletter__input { border-radius: 0; }
+.ag-letter-band .doruva-blocks-newsletter__button { border-radius: 0; background: var(--ag-cehri); color: var(--ag-ink); font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+.ag-letter-band .doruva-blocks-newsletter__title { font-family: var(--wp--preset--font-family--heading); font-weight: 400; }
+
+/* Collections page */
+.ag-coll { gap: clamp(1.5rem, 5vw, 5.5rem) !important; }
+.ag-coll__pic img { aspect-ratio: 4 / 5; object-fit: cover; max-height: 88svh; }
+.ag-coll__name { margin: 0 0 .75rem; font-size: clamp(4rem, 2rem + 8vw, 9.5rem); line-height: .85; letter-spacing: -.045em; }
+.ag-coll .ag-body { margin-top: 1.25rem; }
+.ag-coll .ag-list { margin-bottom: 2rem; }
+@media (max-width: 781px) {
+	.ag-coll.is-reverse { flex-direction: column-reverse; }
+}
+
+/* Splits, pairs, trios */
+.ag-split { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.ag-split .ag-pic img { aspect-ratio: 4 / 3; object-fit: cover; }
+.ag-split > .wp-block-column > * + * { margin-top: 1.25rem; }
+.ag-pair { gap: clamp(1rem, 3vw, 2.5rem) !important; }
+.ag-pair .ag-pic img { aspect-ratio: 3 / 2; object-fit: cover; }
+@media (min-width: 782px) { .ag-pair > .wp-block-column:nth-child(2) { padding-top: clamp(3rem, 8vw, 8rem); } }
+.ag-trio { gap: clamp(1rem, 3vw, 2.5rem) !important; }
+.ag-trio .ag-pic img { aspect-ratio: 4 / 5; object-fit: cover; }
+@media (min-width: 782px) { .ag-trio > .wp-block-column:nth-child(3) { padding-top: clamp(3rem, 7vw, 7rem); } }
+
+/* Product page */
+.ag-product { gap: clamp(1.5rem, 4.5vw, 5rem) !important; }
+.ag-gallery > * + * { margin-top: clamp(.75rem, 1.5vw, 1.25rem); }
+.ag-gallery__main img, .ag-gallery__second img { aspect-ratio: 4 / 5; object-fit: cover; }
+.ag-gallery__second { width: 72%; margin-left: auto !important; }
+.ag-product__info > * { margin-block: 0; }
+.ag-product__info > * + * { margin-top: 1.25rem; }
+.ag-product__title { font-size: clamp(2.5rem, 1.4rem + 3.4vw, 4.75rem) !important; line-height: .96; letter-spacing: -.03em; }
+.ag-product__lead { font-size: 1.0625rem; line-height: 1.65; color: var(--wp--preset--color--muted); }
+.ag-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; padding-block: 1rem; border-block: 1px solid var(--wp--preset--color--line); }
+.ag-price__value { font-family: var(--wp--preset--font-family--heading); font-size: clamp(2rem, 1.6rem + 1.2vw, 2.75rem); line-height: 1; letter-spacing: -.02em; }
+.ag-price__note { font-size: .8125rem; color: var(--wp--preset--color--muted); }
+.ag-sizes { display: flex; flex-wrap: wrap; gap: .5rem; }
+.ag-size { display: inline-grid; place-items: center; min-width: 3.5rem; min-height: 3.25rem; padding: .35rem .5rem; border: 1px solid var(--wp--preset--color--contrast); font-family: var(--wp--preset--font-family--heading); font-size: 1.125rem; line-height: 1; }
+.ag-size small { display: block; margin-top: .25rem; font-family: var(--wp--preset--font-family--label); font-size: .5625rem; letter-spacing: .14em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.ag-size.is-low small { color: var(--ag-plum); }
+.ag-size.is-out { border-color: var(--wp--preset--color--line); color: var(--wp--preset--color--muted); background: linear-gradient(to top right, transparent calc(50% - .5px), var(--wp--preset--color--line) 50%, transparent calc(50% + .5px)); }
+.ag-product__info .ag-label + .ag-sizes { margin-top: .6rem; }
+.ag-product__facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; font-size: .875rem; }
+.ag-product__facts li { padding: .55rem 0; border-top: 1px solid var(--wp--preset--color--line); color: var(--wp--preset--color--muted); }
+.ag-product__facts strong { display: inline-block; min-width: 6.5rem; font-weight: 500; font-size: .6875rem; letter-spacing: .2em; text-transform: uppercase; color: var(--wp--preset--color--contrast); }
+.ag-product__buttons { margin-top: 1.75rem !important; }
+@media (min-width: 782px) {
+	.ag-product__info { position: sticky; top: 6.5rem; align-self: flex-start; }
+}
+.ag-notes { gap: clamp(1.5rem, 4vw, 4rem) !important; }
+.ag-note { padding-top: 1.1rem; border-top: 1px solid var(--wp--preset--color--contrast); }
+.ag-note .ag-label { color: var(--ag-plum); }
+.ag-note .ag-body { margin-top: .9rem; font-size: 1rem; }
+.ag-size-cols { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+
+/* Size guide (brand dress) */
+.doruva-blocks-size__switch { border-radius: 0; border-color: var(--wp--preset--color--contrast); }
+.doruva-blocks-size__switch button { border-radius: 0; font-family: var(--wp--preset--font-family--label); font-weight: 500; letter-spacing: .14em; text-transform: uppercase; font-size: .75rem; }
+.doruva-blocks-size__flag { border-radius: 0; background: var(--ag-plum); color: var(--ag-gauze); font-family: var(--wp--preset--font-family--label); letter-spacing: .1em; }
+.doruva-blocks-size__table tr.is-highlight > * { background: var(--ag-wash); }
+.doruva-blocks-size__measure li::before { font-family: var(--wp--preset--font-family--heading); }
+.ag-size-sheet { padding: clamp(1.25rem, 3.5vw, 3rem); background: var(--ag-gauze); box-shadow: inset 0 0 0 1px var(--ag-line); }
+.has-surface-background-color .ag-size-sheet { background: #fbf9f4; }
+
+/* Stockists (brand dress) */
+.doruva-blocks-stockists__filter button { border-radius: 0; font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+.doruva-blocks-stockists__cityname { letter-spacing: -.02em; }
+.doruva-blocks-stockist.is-own .doruva-blocks-stockist__kind { color: var(--ag-plum); }
+
+/* Reservation form (fittings) */
+.ag-fit-form .doruva-blocks-resv__form { background: #fbf9f4; border-radius: 0; box-shadow: inset 0 0 0 1px var(--ag-line); }
+.ag-fit-form .doruva-blocks-resv__title { font-family: var(--wp--preset--font-family--heading); font-weight: 400; }
+.ag-fit-form :where(input, select, textarea) { border-radius: 0 !important; }
+.ag-fit-form .doruva-blocks-resv__submit { background: none; }
+.ag-fit-form .doruva-blocks-resv__btn.is-primary { width: 100%; justify-content: center; border-radius: 0; background: var(--ag-ink); border-color: var(--ag-ink); color: var(--ag-gauze); font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
+.ag-fit-form .doruva-blocks-resv__btn.is-primary:hover, .ag-fit-form .doruva-blocks-resv__btn.is-primary:focus-visible { background: var(--ag-plum); border-color: var(--ag-plum); color: var(--ag-gauze); }
+.ag-fit-form .doruva-blocks-resv__title { font-size: clamp(2.125rem, 1.2rem + 3vw, 4.25rem); line-height: 1; letter-spacing: -.025em; }
+.ag-fit-form .doruva-blocks-resv__title em { font-style: normal; color: var(--ag-plum); }
+.ag-fit-form label { font-family: var(--wp--preset--font-family--label); font-weight: 500 !important; letter-spacing: .16em; }
+.ag-fit-steps .ag-answer { max-width: 900px; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.ag-fit-steps .doruva-blocks-process { margin-top: clamp(2rem, 4vw, 3rem); }
+
+/* Fitting band (charcoal) */
+.ag-fit { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.ag-fit .ag-h { margin-bottom: 1.25rem; }
+.ag-fit .wp-block-buttons { margin-top: 2rem; }
+.ag-fit__hours .doruva-blocks-hours { padding: clamp(1.25rem, 2.5vw, 2rem); background: rgba(247, 243, 236, .04); border: 1px solid rgba(226, 184, 90, .3); }
+.doruva-blocks-hours__title { font-family: var(--wp--preset--font-family--heading); font-weight: 400; }
+.ag-dark .doruva-blocks-hours__icon { color: var(--ag-cehri); }
+.ag-dark .doruva-blocks-hours__table tr.is-today th, .ag-dark .doruva-blocks-hours__table tr.is-today td { background: rgba(226, 184, 90, .14); }
+.ag-dark .doruva-blocks-hours__today { background: var(--ag-cehri); color: var(--ag-ink); border-radius: 0; }
+.ag-dark .doruva-blocks-hours__foot, .ag-dark .doruva-blocks-hours__note { color: var(--ag-sand); }
+.doruva-blocks-hours__table tr.is-today th, .doruva-blocks-hours__table tr.is-today td { background: var(--ag-wash); }
+.doruva-blocks-hours__today { border-radius: 0; }
+
+/* Answer box */
+.ag-answer { padding: 1.5rem 1.6rem; background: var(--ag-gauze); border-left: 2px solid var(--ag-plum); box-shadow: inset 0 0 0 1px var(--ag-line); }
+.ag-answer__label { margin: 0 0 .5rem; font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ag-plum); }
+.ag-answer__text { margin: 0; font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.125rem, 1.05rem + .3vw, 1.3125rem); line-height: 1.45; color: var(--ag-ink); }
+.ag-answer-band { padding-top: 0 !important; }
+.ag-answer-band .ag-answer { max-width: 900px; }
+.ag-answer-band.is-compact { padding-bottom: clamp(1.5rem, 3vw, 2.5rem) !important; }
+.doruva-flow > .ag-answer-band::before { display: none; }
+
+/* Ticks (what we do not do) */
+.ag-ticks { margin: 0; padding: 0; list-style: none; counter-reset: ag; }
+.ag-ticks > li { position: relative; padding: 1rem 0 1rem 3rem; border-top: 1px solid var(--wp--preset--color--line); counter-increment: ag; font-size: 1rem; }
+.ag-ticks > li::before { content: counter(ag, decimal-leading-zero); position: absolute; left: 0; top: 1rem; font-family: var(--wp--preset--font-family--heading); font-size: 1.125rem; color: var(--ag-plum); }
+.ag-ticks strong { font-weight: 500; }
+
+/* Team */
+.doruva-blocks-person__media { border-radius: 0; background: var(--ag-hemp); }
+.doruva-blocks-person__name { font-family: var(--wp--preset--font-family--heading); font-weight: 400; font-size: 1.5rem; }
+.doruva-blocks-person__role { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--ag-plum); }
+.doruva-blocks-person__bio { font-size: .9375rem; line-height: 1.6; color: var(--wp--preset--color--muted); }
+.ag-team-note { max-width: 70ch; margin-top: clamp(2rem, 4vw, 3rem) !important; }
+
+/* Process and timeline */
+.doruva-blocks-process__index, .doruva-blocks-process__label { font-family: var(--wp--preset--font-family--heading); color: var(--ag-plum); }
+.doruva-blocks-process__title { font-family: var(--wp--preset--font-family--heading); font-weight: 400; }
+
+/* Awards as a publications list */
+.doruva-blocks-awards__year { font-family: var(--wp--preset--font-family--heading); color: var(--ag-plum); }
+.doruva-blocks-awards__project { font-family: var(--wp--preset--font-family--heading); }
+
+/* Hotspots */
+.doruva-blocks-hotspots__pin { border-radius: 50%; background: var(--ag-gauze); color: var(--ag-ink); box-shadow: 0 0 0 4px rgba(247, 243, 236, .35); }
+.doruva-blocks-hotspots__title, .doruva-blocks-hotspots__name { font-family: var(--wp--preset--font-family--heading); font-weight: 400; }
+.doruva-blocks-hotspots__price { font-family: var(--wp--preset--font-family--heading); }
+
+/* FAQ */
+.ag-faq-cols { gap: clamp(1.5rem, 4vw, 4.5rem) !important; }
+.ag-faq .wp-block-details, .ag-faq details { border-top: 1px solid var(--wp--preset--color--line); }
+.ag-faq summary, .ag-faq .doruva-seo-faq__question { font-family: var(--wp--preset--font-family--heading); font-weight: 400; font-size: clamp(1.125rem, 1.05rem + .3vw, 1.3125rem); letter-spacing: -.005em; }
+
+/* Contact */
+.ag-contact-list { margin: 0 0 2rem; padding: 0; list-style: none; }
+.ag-contact-list li { padding: .75rem 0; border-top: 1px solid var(--wp--preset--color--line); }
+.ag-contact-list strong { display: inline-block; min-width: 7.5rem; font-weight: 500; font-size: .6875rem; letter-spacing: .2em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.ag-contact-band .wp-block-column > * + * { margin-top: 1.25rem; }
+
+/* Chips (journal heads, 404) */
+.ag-chips a { display: inline-block; margin: 0 .5rem .6rem 0; padding: .55rem 1rem; border: 1px solid var(--wp--preset--color--contrast); font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--wp--preset--color--contrast); text-decoration: none; }
+.ag-chips a:hover { background: var(--wp--preset--color--contrast); color: var(--ag-gauze); }
+
+/* Single article */
+.ag-article__title { font-size: clamp(2.5rem, 1.4rem + 3.8vw, 5rem); line-height: .98; letter-spacing: -.03em; margin-top: .5rem; }
+.ag-article__dek { max-width: 54ch; margin-top: 1.25rem; font-size: clamp(1.0625rem, 1rem + .4vw, 1.25rem); line-height: 1.6; color: var(--wp--preset--color--muted); }
+.ag-article__kicker { gap: .75rem; align-items: center; }
+.ag-article__kicker .ag-kicker { margin: 0; }
+.ag-byline { margin-top: 1.75rem; gap: .9rem; align-items: center; font-size: .9375rem; }
+.ag-byline__avatar img { border-radius: 50%; }
+.ag-prose { font-size: 1.125rem; line-height: 1.75; }
+.ag-prose h2 { margin-top: 2.75rem; font-size: clamp(1.625rem, 1.3rem + 1vw, 2.375rem); line-height: 1.08; letter-spacing: -.02em; }
+.ag-prose > .ag-answer { margin-bottom: 2.5rem; }
+.ag-author-card { margin-top: 3rem; padding: 1.5rem; background: var(--ag-gauze); box-shadow: inset 0 0 0 1px var(--ag-line); gap: 1.25rem; border: 0; border-radius: 0 !important; }
+.ag-author-card .wp-block-avatar img { border-radius: 50%; }
+.ag-tags a { font-size: .8125rem; }
+.ag-author-portrait img { width: 100%; height: auto; }
+.ag-head__title { margin-top: .5rem; }
+
+/* Footer: night, with the brand word as a selvedge */
+.ag-footer { padding-top: clamp(3.5rem, 7vw, 6rem); color: #ddd4c6; }
+.ag-footer__word { margin: 0 0 clamp(2.5rem, 5vw, 4rem) !important; font-family: var(--wp--preset--font-family--heading); font-size: clamp(5rem, 1rem + 20vw, 20rem); line-height: .78; letter-spacing: -.05em; color: rgba(247, 243, 236, .08); white-space: nowrap; overflow: hidden; }
+.ag-footer__logo img { max-width: 230px; height: auto; }
+.ag-footer__claim { margin-top: 1.25rem; max-width: 28ch; font-family: var(--wp--preset--font-family--heading); font-size: 1.25rem; line-height: 1.35; color: var(--ag-gauze); }
+.ag-footer .doruva-footer-title { font-family: var(--wp--preset--font-family--label); font-size: .6875rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ag-cehri); }
+.ag-footer a { color: var(--ag-gauze); }
+.ag-footer .doruva-footer-x__legal { color: var(--ag-sand); border-top-color: rgba(247, 243, 236, .14); }
+@media (min-width: 782px) and (max-width: 1199px) {
+	.ag-footer__grid { flex-wrap: wrap !important; row-gap: 2.5rem; }
+	.ag-footer__grid > .wp-block-column { flex-basis: calc(50% - 2rem) !important; flex-grow: 0 !important; }
+}
+
+/* 404 */
+.ag-404__cols { gap: clamp(1.5rem, 5vw, 5rem) !important; }
+.ag-404__title { font-size: clamp(3rem, 1.5rem + 6vw, 8rem) !important; }
+.ag-404__pic img { aspect-ratio: 4 / 5; object-fit: cover; }
+
+/* Legal */
+.ag-legal { font-size: 1.0625rem; line-height: 1.7; }
+.ag-legal h2 { margin-top: 2.5rem; font-size: clamp(1.5rem, 1.25rem + .8vw, 2rem); }
+.ag-legal h2:first-child { margin-top: 0; }
+
+/* Small screens */
+@media (max-width: 781px) {
+	.ag-title-row .wp-block-column:last-child { padding-bottom: 0; }
+	.ag-head__pic img { aspect-ratio: 4 / 5; max-height: 70svh; }
+	.ag-gallery__second { width: 100%; }
+	.ag-atelier__media .ag-atelier__pic img { width: 100%; }
+	.ag-atelier__inset { width: 58%; }
+}
+
+/* Product rails (five pieces) */
+.ag-products.is-rail { padding-bottom: 1.5rem; scrollbar-color: var(--ag-ink) transparent; }
+.ag-products.is-rail .doruva-blocks-product { width: clamp(16rem, 27vw, 24rem); }
+@media (min-width: 1024px) {
+	.ag-products.is-rail .doruva-blocks-product:nth-child(even) { margin-top: clamp(2rem, 4vw, 4rem); }
+}
+.ag-products.is-rail.alignfull { padding-inline: var(--doruva-gutter); scroll-padding-inline: var(--doruva-gutter); }
+.ag-products.is-rail.alignfull .doruva-blocks-product { scroll-snap-align: start; }
+.ag-footer p.ag-footer__word { font-size: clamp(5rem, 1rem + 19vw, 19rem) !important; line-height: .78 !important; color: rgba(247, 243, 236, .1); margin-bottom: clamp(2rem, 4vw, 3.5rem) !important; }
+.doruva-blocks-logos.ag-press.ag-five.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1023px) {
+	.doruva-blocks-logos.ag-press.ag-five.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 599px) {
+	.doruva-blocks-logos.ag-press.ag-five.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.doruva-blocks-lookbook.is-stack .doruva-blocks-lookbook__list { gap: clamp(2.5rem, 5vw, 5rem); }
+.ag-fit-form .doruva-blocks-resv__btn { border-radius: 0; }

@@ -1,0 +1,5163 @@
+# Copyright (C) 2026 Doruva
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Doruva Thema 2.13.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/doruva-thema\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18T10:51:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: doruva-thema\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/admin-page.php:20
+#: inc/admin-page.php:21
+#: inc/admin-page.php:237
+#: inc/admin-page.php:242
+msgid "Doruva Thema"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://doruva.com/en/products/wordpress-themes/doruva-thema/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A fast, editorial block theme for agencies and the businesses they build for. Thirteen carefully paired style variations (flagship management consultancy, medical clinic, furniture workshop, engineering group and culture magazine styles, personal blog, creative agency, architecture, restaurant, fashion, SaaS, photography and content creator), self-hosted variable fonts with full Turkish glyph coverage, fluid type and spacing, header and footer variants and eighty block patterns with subtle, accessible motion that never hides content. No jQuery, no page builder, just one small deferred script."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Doruva"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://doruva.com"
+msgstr ""
+
+#: inc/admin-page.php:58
+msgid "Management consultancy"
+msgstr ""
+
+#: inc/admin-page.php:59
+msgid "Corporate"
+msgstr ""
+
+#: inc/admin-page.php:60
+msgid "Editorial and confident: petrol and amber tones, Newsreader with Geist and Geist Mono, a framed hero with key figures, contour section edges, case studies and an explicit fee model."
+msgstr ""
+
+#: inc/admin-page.php:63
+msgid "Engineering and contracting group"
+msgstr ""
+
+#: inc/admin-page.php:64
+msgid "Engineering"
+msgstr ""
+
+#: inc/admin-page.php:65
+msgid "Precision and scale: concrete, steel and graphite with one signal orange, condensed Archivo with JetBrains Mono for data, blueprint grids, truss section edges, project data sheets, a filterable project grid, a safety dashboard, job listings and a drawn office map."
+msgstr ""
+
+#: inc/admin-page.php:68
+msgid "Furniture workshop"
+msgstr ""
+
+#: inc/admin-page.php:69
+msgid "Furniture"
+msgstr ""
+
+#: inc/admin-page.php:70
+msgid "Material and craft: walnut, linen and clay tones, Brygada 1918 with Instrument Sans, a measured-drawing emphasis, dovetail section edges, product cards with a second angle, finish swatches and dimension sheets."
+msgstr ""
+
+#: inc/admin-page.php:73
+msgid "Culture and ideas magazine"
+msgstr ""
+
+#: inc/admin-page.php:74
+msgid "Magazine"
+msgstr ""
+
+#: inc/admin-page.php:75
+msgid "Print heritage on the web: newsprint and ink with one duplicator violet, a condensed Noto Serif Display with Faustina for long reads and Schibsted Grotesk for kickers, a cover-story front, issue contents, a mixed-size story grid, sidenotes in the margin, issue covers, author pages and a reading-progress bar."
+msgstr ""
+
+#: inc/admin-page.php:78
+msgid "Personal blog"
+msgstr ""
+
+#: inc/admin-page.php:79
+msgid "Blog"
+msgstr ""
+
+#: inc/admin-page.php:80
+msgid "A field notebook from a small Aegean town: notebook paper and fountain-pen ink with one indigo and a red pen for handwritten notes, Alegreya with Alegreya Sans and a sparing Caveat hand, taped photos, a now page, a reading list, a year-by-year archive timeline, series and a photo diary."
+msgstr ""
+
+#: inc/admin-page.php:83
+msgid "Brand and digital product studio"
+msgstr ""
+
+#: inc/admin-page.php:84
+msgid "Creative"
+msgstr ""
+
+#: inc/admin-page.php:85
+msgid "Award-site energy, editor-safe: paper and ink with a signature lime and an ultra blue, oversized Bricolage Grotesque with DM Mono labels, a kinetic headline, a work grid with a second frame on hover and a pointer label, word and client marquees, still reels, case studies with credits, and a drawn awards list."
+msgstr ""
+
+#: inc/admin-page.php:88
+msgid "Architecture and urban design office"
+msgstr ""
+
+#: inc/admin-page.php:89
+msgid "Architecture"
+msgstr ""
+
+#: inc/admin-page.php:90
+msgid "Quiet and precise, like a gallery: lime plaster, travertine and basalt with one muted oxide, Spectral in light weights with Albert Sans, large calm photographs, hand-drafted plans and sections in a tabbed drawing viewer with scale bars and north arrows, a filterable project index table, a material palette and project data panels."
+msgstr ""
+
+#: inc/admin-page.php:93
+msgid "Restaurant and meyhane"
+msgstr ""
+
+#: inc/admin-page.php:94
+msgid "Restaurant"
+msgstr ""
+
+#: inc/admin-page.php:95
+msgid "Appetite and evening light: tahini, pepper red and aubergine night with an ember glow, Young Serif with Karla, a home page that turns from dusk to night as it scrolls, a menu set like a printed one with prices, diet and allergen markers, a reservation band with a live open-now line, a WhatsApp booking form, a sticky booking bar on phones, tasting nights and opening hours."
+msgstr ""
+
+#: inc/admin-page.php:98
+msgid "Fashion label"
+msgstr ""
+
+#: inc/admin-page.php:99
+msgid "Fashion"
+msgstr ""
+
+#: inc/admin-page.php:100
+msgid "Editorial and image-led: raw cloth, soot ink and one plum dye with a buckthorn yellow on charcoal, a sharp Gloock Didone with Jost, asymmetric campaign layouts, a lookbook viewer with look numbers, product pages with fabric, fit and care, a size guide with a cm / inch switch, a traceability panel and a stockists list."
+msgstr ""
+
+#: inc/admin-page.php:103
+msgid "B2B software product"
+msgstr ""
+
+#: inc/admin-page.php:104
+msgid "Technology"
+msgstr ""
+
+#: inc/admin-page.php:105
+msgid "A modern product site: chalk and forest ink with one emerald and a vermilion \"now line\", wide Funnel Display with Funnel Sans and Martian Mono timestamps, time-ruler section edges, drawn SVG product screens in browser and phone frames, a tabbed product tour, a price table with a monthly / yearly switch that works without JavaScript, a feature comparison matrix, filterable integrations, a changelog and a status strip."
+msgstr ""
+
+#: inc/admin-page.php:108
+msgid "Photographer and photography studio"
+msgstr ""
+
+#: inc/admin-page.php:109
+msgid "Portfolio"
+msgstr ""
+
+#: inc/admin-page.php:110
+msgid "The photographs are the hero: near-monochrome paper and graphite with one chinagraph red, light Host Grotesk with Fragment Mono captions like wall labels, square corners, paper and darkroom viewing modes that meet in a band of haze, series as paced sequences with a full-screen viewer (arrow keys, Esc) and a contact-sheet view that works without JavaScript, grease-pencil contact sheets and a print editions table with enquiry links."
+msgstr ""
+
+#: inc/admin-page.php:113
+msgid "Content creator and influencer"
+msgstr ""
+
+#: inc/admin-page.php:114
+msgid "Influencer & content creator"
+msgstr ""
+
+#: inc/admin-page.php:115
+msgid "Clean, airy and confident: a white base with one rose-to-coral signature gradient, navy ink, Plus Jakarta Sans with DM Sans, people photos in arch and circle frames with floating stat chips, white cards with soft shadows, a followers-per-platform strip, a vertical reels rail, a feed grid with a lightbox, discount codes with a copy button, media kit progress bars, a separate link-in-bio page and a navy footer."
+msgstr ""
+
+#: inc/admin-page.php:118
+msgid "Medical clinic"
+msgstr ""
+
+#: inc/admin-page.php:119
+msgid "Health"
+msgstr ""
+
+#: inc/admin-page.php:120
+msgid "Warm and calm: olive and linen tones, a soft serif with 18 px body text, a split hero, doctor profiles, opening hours and a transparent package comparison."
+msgstr ""
+
+#: inc/admin-page.php:202
+msgid "Open Starter Sites"
+msgstr ""
+
+#: inc/admin-page.php:208
+msgid "Activate Doruva Starter Sites"
+msgstr ""
+
+#: inc/admin-page.php:214
+msgid "Install Doruva Starter Sites"
+msgstr ""
+
+#: inc/admin-page.php:245
+msgid "Theme resources"
+msgstr ""
+
+#: inc/admin-page.php:246
+msgid "https://doruva.com/en/products/wordpress-themes/doruva-thema/docs/"
+msgstr ""
+
+#: inc/admin-page.php:246
+msgid "Documentation"
+msgstr ""
+
+#: inc/admin-page.php:246
+#: inc/admin-page.php:247
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: inc/admin-page.php:247
+msgid "Support"
+msgstr ""
+
+#: inc/admin-page.php:253
+msgid "Welcome"
+msgstr ""
+
+#: inc/admin-page.php:254
+msgid "One theme, thirteen distinct personalities."
+msgstr ""
+
+#: inc/admin-page.php:255
+msgid "Doruva Thema is a block theme. Everything — header, footer, colours, fonts and page layouts — is edited visually in the Site Editor. Pick a style variation to change the whole look in one click, then start from the patterns."
+msgstr ""
+
+#: inc/admin-page.php:257
+msgid "Open the Site Editor"
+msgstr ""
+
+#: inc/admin-page.php:258
+msgid "Browse styles"
+msgstr ""
+
+#: inc/admin-page.php:259
+msgid "View patterns"
+msgstr ""
+
+#: inc/admin-page.php:263
+msgid "Choose a style"
+msgstr ""
+
+#: inc/admin-page.php:263
+msgid "Site Editor → Styles → pick one of the thirteen variations."
+msgstr ""
+
+#: inc/admin-page.php:264
+msgid "Set your identity"
+msgstr ""
+
+#: inc/admin-page.php:264
+msgid "Add a logo and site icon, then adjust the accent colour."
+msgstr ""
+
+#: inc/admin-page.php:265
+msgid "Build pages from patterns"
+msgstr ""
+
+#: inc/admin-page.php:265
+msgid "Heroes, services, team, pricing, FAQ and more — all under “Doruva”."
+msgstr ""
+
+#: inc/admin-page.php:272
+msgid "Starter sites"
+msgstr ""
+
+#: inc/admin-page.php:273
+msgid "Style variations and their starter sites"
+msgstr ""
+
+#: inc/admin-page.php:275
+msgid "Each style variation has a matching starter site with pages, posts, menus and images. Style variations work without any plugin; importing the full starter site uses the optional Doruva Starter Sites plugin."
+msgstr ""
+
+#: inc/admin-page.php:325
+msgid "Style variations"
+msgstr ""
+
+#: inc/admin-page.php:326
+msgid "How variations work"
+msgstr ""
+
+#: inc/admin-page.php:327
+msgid "A style variation changes colours, font pairing, type scale and a few details such as button shape. Your content stays exactly where it is, so you can try them all safely."
+msgstr ""
+
+#: inc/admin-page.php:329
+msgid "Open Appearance → Editor → Styles and click a variation."
+msgstr ""
+
+#: inc/admin-page.php:330
+msgid "Fine-tune colours and typography; changes are saved as your own global styles."
+msgstr ""
+
+#: inc/admin-page.php:331
+msgid "All fonts are self-hosted and include Turkish characters. Nothing is loaded from external servers."
+msgstr ""
+
+#: inc/admin-page.php:333
+msgid "Open Styles"
+msgstr ""
+
+#: inc/admin-page.php:336
+msgid "Optional companion plugin"
+msgstr ""
+
+#: inc/admin-page.php:337
+msgid "Import a complete starter site"
+msgstr ""
+
+#: inc/admin-page.php:338
+msgid "Doruva Starter Sites imports the pages, posts, menus, images and matching style of any starter site in one click — and can remove the imported content again. The theme works perfectly without it."
+msgstr ""
+
+#: inc/admin-page.php:343
+msgid "The plugin is active."
+msgstr ""
+
+#: inc/admin-page.php:349
+msgid "Shortcuts"
+msgstr ""
+
+#: inc/admin-page.php:351
+msgid "Headers & footers"
+msgstr ""
+
+#: inc/admin-page.php:351
+msgid "Four headers and three footers ready to swap."
+msgstr ""
+
+#: inc/admin-page.php:352
+msgid "Templates"
+msgstr ""
+
+#: inc/admin-page.php:352
+msgid "Blog, single post, landing page, 404 and more."
+msgstr ""
+
+#: inc/admin-page.php:353
+msgid "Navigation"
+msgstr ""
+
+#: inc/admin-page.php:353
+msgid "Edit menus visually."
+msgstr ""
+
+#: inc/admin-page.php:354
+msgid "Homepage settings"
+msgstr ""
+
+#: inc/admin-page.php:354
+msgid "Choose a static front page and a posts page."
+msgstr ""
+
+#: inc/block-styles.php:16
+msgid "Card"
+msgstr ""
+
+#: inc/block-styles.php:17
+msgid "Hairline on top"
+msgstr ""
+
+#: inc/block-styles.php:18
+msgid "Sticky (desktop)"
+msgstr ""
+
+#: inc/block-styles.php:21
+msgid "Divided by hairlines"
+msgstr ""
+
+#: inc/block-styles.php:24
+#: inc/block-styles.php:29
+msgid "Eyebrow label"
+msgstr ""
+
+#: inc/block-styles.php:25
+msgid "Lead"
+msgstr ""
+
+#: inc/block-styles.php:26
+msgid "Section number"
+msgstr ""
+
+#: inc/block-styles.php:32
+msgid "With arrow"
+msgstr ""
+
+#: inc/block-styles.php:33
+msgid "Text link"
+msgstr ""
+
+#: inc/block-styles.php:36
+msgid "Arch"
+msgstr ""
+
+#: inc/block-styles.php:37
+msgid "Soft corners"
+msgstr ""
+
+#: inc/block-styles.php:40
+msgid "Check marks"
+msgstr ""
+
+#: inc/block-styles.php:41
+msgid "Divided rows"
+msgstr ""
+
+#: inc/block-styles.php:44
+msgid "Large statement"
+msgstr ""
+
+#: inc/block-styles.php:47
+msgid "Pill"
+msgstr ""
+
+#: inc/block-styles.php:50
+msgid "Strong"
+msgstr ""
+
+#: inc/setup.php:56
+msgid "Previous"
+msgstr ""
+
+#: inc/setup.php:57
+msgid "Next"
+msgstr ""
+
+#. translators: 1: current slide number, 2: number of slides.
+#: inc/setup.php:59
+#, php-format
+msgid "Slide %1$s of %2$s"
+msgstr ""
+
+#: inc/setup.php:60
+msgid "Close"
+msgstr ""
+
+#: inc/setup.php:61
+msgid "Image gallery"
+msgstr ""
+
+#: inc/setup.php:125
+msgid "Doruva: Heroes"
+msgstr ""
+
+#: inc/setup.php:125
+msgid "Opening sections for landing pages."
+msgstr ""
+
+#: inc/setup.php:126
+msgid "Doruva: Sections"
+msgstr ""
+
+#: inc/setup.php:126
+msgid "Features, services, stats, team and more."
+msgstr ""
+
+#: inc/setup.php:127
+msgid "Doruva: Social proof"
+msgstr ""
+
+#: inc/setup.php:127
+msgid "Testimonials, logos and numbers."
+msgstr ""
+
+#: inc/setup.php:128
+msgid "Doruva: Posts"
+msgstr ""
+
+#: inc/setup.php:128
+msgid "Blog grids and lists."
+msgstr ""
+
+#: inc/setup.php:129
+msgid "Doruva: Page layouts"
+msgstr ""
+
+#: inc/setup.php:129
+msgid "Full page compositions."
+msgstr ""
+
+#: patterns/about-layered.php
+msgctxt "Pattern title"
+msgid "About: layered images and points"
+msgstr ""
+
+#: patterns/about-layered.php
+msgctxt "Pattern description"
+msgid "Two overlapping images with a floating badge beside a heading and icon points."
+msgstr ""
+
+#: patterns/about-layered.php:34
+#: patterns/hero-split.php:46
+msgid "12 years"
+msgstr ""
+
+#: patterns/about-layered.php:37
+msgid "of measurable work"
+msgstr ""
+
+#: patterns/about-layered.php:54
+#: patterns/page-header.php:20
+#: patterns/page-hero.php:26
+msgid "About us"
+msgstr ""
+
+#: patterns/about-layered.php:57
+#: patterns/split-image-text.php:33
+msgid "Small enough to care, senior enough to matter."
+msgstr ""
+
+#: patterns/about-layered.php:60
+#: patterns/split-image-text.php:36
+msgid "Write two or three sentences here about the way you work. Keep it concrete: who the reader will talk to, how long it takes and what changes afterwards."
+msgstr ""
+
+#: patterns/about-layered.php:72
+#: patterns/features-numbered.php:51
+msgid "Start with the numbers"
+msgstr ""
+
+#: patterns/about-layered.php:75
+msgid "Before a workshop, we read the data."
+msgstr ""
+
+#: patterns/about-layered.php:91
+#: patterns/features-numbered.php:65
+msgid "Design with the people who do the work"
+msgstr ""
+
+#: patterns/about-layered.php:94
+#: patterns/features-numbered.php:68
+msgid "Plans written far from the front line rarely survive Monday morning."
+msgstr ""
+
+#: patterns/about-layered.php:110
+#: patterns/features-numbered.php:79
+msgid "Leave capability behind"
+msgstr ""
+
+#: patterns/about-layered.php:113
+#: patterns/features-numbered.php:82
+msgid "Every project ends with a team that can run the new routine without us."
+msgstr ""
+
+#: patterns/about-layered.php:127
+#: patterns/about-story.php:30
+msgid "Our story"
+msgstr ""
+
+#: patterns/about-story.php
+msgctxt "Pattern title"
+msgid "About: story and timeline"
+msgstr ""
+
+#: patterns/about-story.php
+msgctxt "Pattern description"
+msgid "Image beside a short story and a timeline."
+msgstr ""
+
+#: patterns/about-story.php:22
+#: patterns/cards-grid.php:48
+#: patterns/cards-grid.php:70
+#: patterns/cards-grid.php:92
+#: patterns/contact.php:125
+#: patterns/gallery-asymmetric.php:40
+#: patterns/gallery-asymmetric.php:48
+#: patterns/gallery-asymmetric.php:51
+#: patterns/gallery-asymmetric.php:67
+#: patterns/hero-collage.php:66
+#: patterns/hero-kinetic.php:81
+#: patterns/hscroll-cases.php:45
+#: patterns/hscroll-cases.php:70
+#: patterns/hscroll-cases.php:95
+#: patterns/hscroll-cases.php:120
+#: patterns/lookbook.php:48
+#: patterns/masonry-lightbox.php:46
+#: patterns/masonry-lightbox.php:49
+#: patterns/masonry-lightbox.php:52
+#: patterns/masonry-lightbox.php:55
+#: patterns/masonry-lightbox.php:58
+#: patterns/masonry-lightbox.php:61
+#: patterns/menu-tabs.php:83
+#: patterns/menu-tabs.php:137
+#: patterns/menu-tabs.php:177
+#: patterns/product-swap.php:50
+#: patterns/product-swap.php:53
+#: patterns/product-swap.php:83
+#: patterns/product-swap.php:113
+#: patterns/product-swap.php:143
+#: patterns/project-index.php:71
+#: patterns/project-index.php:113
+#: patterns/project-index.php:155
+#: patterns/stack-cards.php:80
+#: patterns/stack-cards.php:126
+#: patterns/stack-cards.php:169
+#: patterns/wipe-split.php:24
+msgid "Placeholder artwork"
+msgstr ""
+
+#: patterns/about-story.php:33
+msgid "It started with a single client and a whiteboard."
+msgstr ""
+
+#: patterns/about-story.php:36
+msgid "Tell the story in two short paragraphs: why you started, what you learned, and what you refuse to compromise on."
+msgstr ""
+
+#: patterns/about-story.php:39
+msgid "Readers trust specifics. A year, a place, a name — they make the story believable."
+msgstr ""
+
+#: patterns/about-story.php:44
+msgid "Founded in a two-room office."
+msgstr ""
+
+#: patterns/about-story.php:47
+msgid "First international project."
+msgstr ""
+
+#: patterns/about-story.php:50
+msgid "Team of twenty-five."
+msgstr ""
+
+#: patterns/about-story.php:53
+msgid "Opened our second studio."
+msgstr ""
+
+#: patterns/bento-grid.php
+msgctxt "Pattern title"
+msgid "Bento: image tiles"
+msgstr ""
+
+#: patterns/bento-grid.php
+msgctxt "Pattern description"
+msgid "Asymmetric grid of image tiles with captions and one coloured text tile."
+msgstr ""
+
+#: patterns/bento-grid.php:24
+msgid "Projects"
+msgstr ""
+
+#: patterns/bento-grid.php:27
+msgid "Selected work"
+msgstr ""
+
+#: patterns/bento-grid.php:35
+msgid "A few projects from the last three years."
+msgstr ""
+
+#: patterns/bento-grid.php:48
+msgid "Logistics · 2025"
+msgstr ""
+
+#: patterns/bento-grid.php:51
+#: patterns/bento-grid.php:79
+#: patterns/bento-grid.php:90
+#: patterns/bento-grid.php:101
+#: patterns/hscroll-cases.php:59
+#: patterns/hscroll-cases.php:84
+#: patterns/hscroll-cases.php:109
+#: patterns/hscroll-cases.php:134
+#: patterns/project-index.php:55
+#: patterns/project-index.php:97
+#: patterns/project-index.php:139
+msgid "Project name"
+msgstr ""
+
+#: patterns/bento-grid.php:54
+msgid "One line about the result."
+msgstr ""
+
+#: patterns/bento-grid.php:65
+msgid "days early"
+msgstr ""
+
+#: patterns/bento-grid.php:68
+msgid "A short note about what made the difference."
+msgstr ""
+
+#: patterns/bento-grid.php:76
+msgid "Interior · 2024"
+msgstr ""
+
+#: patterns/bento-grid.php:87
+msgid "Energy · 2026"
+msgstr ""
+
+#: patterns/bento-grid.php:98
+msgid "Retail · 2025"
+msgstr ""
+
+#: patterns/cards-grid.php
+msgctxt "Pattern title"
+msgid "Collections: image cards"
+msgstr ""
+
+#: patterns/cards-grid.php
+msgctxt "Pattern description"
+msgid "Three image cards with titles, text and links — for collections, departments or projects."
+msgstr ""
+
+#: patterns/cards-grid.php:24
+msgid "Collections"
+msgstr ""
+
+#: patterns/cards-grid.php:27
+msgid "A few pieces for every room."
+msgstr ""
+
+#: patterns/cards-grid.php:35
+msgid "Use these cards for collections, departments, projects or locations."
+msgstr ""
+
+#: patterns/cards-grid.php:51
+msgid "Living"
+msgstr ""
+
+#: patterns/cards-grid.php:54
+msgid "Sofas, armchairs and modular seating in linen and wool."
+msgstr ""
+
+#: patterns/cards-grid.php:59
+#: patterns/cards-grid.php:81
+#: patterns/cards-grid.php:103
+msgid "View collection"
+msgstr ""
+
+#: patterns/cards-grid.php:73
+msgid "Dining"
+msgstr ""
+
+#: patterns/cards-grid.php:76
+msgid "Solid oak and walnut tables for six to twelve people."
+msgstr ""
+
+#: patterns/cards-grid.php:95
+msgid "Bedroom"
+msgstr ""
+
+#: patterns/cards-grid.php:98
+msgid "Quiet lines, hidden joints and breathable materials."
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contact: details and image"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern description"
+msgid "Contact details with icons beside an image."
+msgstr ""
+
+#: patterns/contact.php:22
+#: patterns/footer-default.php:51
+#: patterns/footer-default.php:75
+#: patterns/footer-mega.php:85
+#: patterns/footer-mega.php:109
+#: patterns/footer-statement.php:77
+#: patterns/footer-statement.php:101
+msgid "Contact"
+msgstr ""
+
+#: patterns/contact.php:25
+msgid "Come and see us."
+msgstr ""
+
+#: patterns/contact.php:28
+msgid "Drop by for a coffee or send us a note. We reply within one working day."
+msgstr ""
+
+#: patterns/contact.php:40
+#: patterns/map-contact.php:55
+msgid "Address"
+msgstr ""
+
+#: patterns/contact.php:43
+#: patterns/map-contact.php:58
+#: patterns/map-contact.php:100
+msgid "Street and number, City"
+msgstr ""
+
+#: patterns/contact.php:59
+#: patterns/map-contact.php:27
+msgid "Phone"
+msgstr ""
+
+#: patterns/contact.php:62
+#: patterns/footer-default.php:81
+#: patterns/footer-mega.php:115
+#: patterns/footer-statement.php:107
+#: patterns/header-bar.php:29
+#: patterns/map-contact.php:30
+msgid "+90 212 000 00 00"
+msgstr ""
+
+#: patterns/contact.php:78
+#: patterns/hidden-share.php:28
+#: patterns/map-contact.php:41
+msgid "Email"
+msgstr ""
+
+#: patterns/contact.php:81
+#: patterns/footer-default.php:78
+#: patterns/footer-mega.php:112
+#: patterns/footer-statement.php:104
+#: patterns/header-bar.php:40
+#: patterns/map-contact.php:44
+msgid "hello@example.com"
+msgstr ""
+
+#: patterns/contact.php:97
+#: patterns/map-contact.php:69
+msgid "Hours"
+msgstr ""
+
+#: patterns/contact.php:100
+#: patterns/footer-default.php:67
+#: patterns/footer-mega.php:101
+#: patterns/footer-statement.php:93
+#: patterns/map-contact.php:72
+msgid "Mon–Fri, 09:00–18:00"
+msgstr ""
+
+#: patterns/contact.php:114
+#: patterns/map-contact.php:130
+msgid "Write to us"
+msgstr ""
+
+#: patterns/corporate-answer-first.php
+msgctxt "Pattern title"
+msgid "Corporate: short answer first"
+msgstr ""
+
+#: patterns/corporate-answer-first.php
+msgctxt "Pattern description"
+msgid "A question as the heading and a one-sentence answer, then the detail. Written for readers and for search and AI answers that quote the first sentence."
+msgstr ""
+
+#: patterns/corporate-answer-first.php:22
+msgid "Short answer"
+msgstr ""
+
+#: patterns/corporate-answer-first.php:25
+msgid "What does this service <em>change</em>?"
+msgstr ""
+
+#: patterns/corporate-answer-first.php:32
+msgid "Answer the question in one sentence a reader could quote: what changes, for whom, and by how much."
+msgstr ""
+
+#: patterns/corporate-answer-first.php:35
+msgid "Then give the detail: how long it takes, what it costs or how it is priced, and how the result is measured. Numbers with a time frame and a source are more convincing than adjectives."
+msgstr ""
+
+#: patterns/corporate-faq.php
+msgctxt "Pattern title"
+msgid "Corporate: questions with a side heading"
+msgstr ""
+
+#: patterns/corporate-faq.php
+msgctxt "Pattern description"
+msgid "Expandable questions (core Details blocks) next to a heading."
+msgstr ""
+
+#: patterns/corporate-faq.php:22
+msgid "Questions"
+msgstr ""
+
+#: patterns/corporate-faq.php:25
+msgid "What clients ask <em>before</em> the first meeting"
+msgstr ""
+
+#: patterns/corporate-faq.php:34
+msgid "How long does a project take?"
+msgstr ""
+
+#: patterns/corporate-faq.php:36
+msgid "Give a range and what it depends on, in two or three sentences."
+msgstr ""
+
+#: patterns/corporate-faq.php:41
+msgid "How is the work priced?"
+msgstr ""
+
+#: patterns/corporate-faq.php:43
+msgid "Explain the fee model plainly. Readers trust a price range more than “contact us”."
+msgstr ""
+
+#: patterns/corporate-faq.php:48
+msgid "Who will we work with?"
+msgstr ""
+
+#: patterns/corporate-faq.php:50
+msgid "Name the roles on the team and how much of their time the client gets."
+msgstr ""
+
+#: patterns/corporate-figures-band.php
+msgctxt "Pattern title"
+msgid "Corporate: dark band with sourced figures"
+msgstr ""
+
+#: patterns/corporate-figures-band.php
+msgctxt "Pattern description"
+msgid "A deep-tone section with contour artwork and a warm glow, a heading and four figures, each with the context that makes it credible."
+msgstr ""
+
+#: patterns/corporate-figures-band.php:20
+#: patterns/counters-image.php:24
+#: patterns/stats.php:24
+msgid "In numbers"
+msgstr ""
+
+#: patterns/corporate-figures-band.php:23
+msgid "We do not claim what we <em>have not measured.</em>"
+msgstr ""
+
+#: patterns/corporate-figures-band.php:33
+msgid "Projects completed, with the period they cover."
+msgstr ""
+
+#: patterns/corporate-figures-band.php:43
+msgid "Clients who came back, and how that is counted."
+msgstr ""
+
+#: patterns/corporate-figures-band.php:53
+msgid "The average result, the sample and when it was measured."
+msgstr ""
+
+#: patterns/corporate-figures-band.php:63
+msgid "Weeks from first call to decision, on average."
+msgstr ""
+
+#: patterns/corporate-insights.php
+msgctxt "Pattern title"
+msgid "Corporate: latest insights"
+msgstr ""
+
+#: patterns/corporate-insights.php
+msgctxt "Pattern description"
+msgid "The three latest posts with image, category, date and excerpt under a section heading."
+msgstr ""
+
+#: patterns/corporate-insights.php:21
+msgid "Insights"
+msgstr ""
+
+#: patterns/corporate-insights.php:24
+msgid "Notes from the <em>field</em>"
+msgstr ""
+
+#: patterns/counters-image.php
+msgctxt "Pattern title"
+msgid "Numbers: counters over an image"
+msgstr ""
+
+#: patterns/counters-image.php
+msgctxt "Pattern description"
+msgid "Animated counters on a darkened, grainy image band."
+msgstr ""
+
+#: patterns/counters-image.php:27
+#: patterns/stats.php:32
+msgid "Twelve years of measurable work."
+msgstr ""
+
+#: patterns/counters-image.php:48
+#: patterns/hero-cover-stats.php:74
+#: patterns/stats.php:48
+msgid "completed projects"
+msgstr ""
+
+#: patterns/counters-image.php:59
+#: patterns/hero-layered.php:97
+#: patterns/stats.php:59
+msgid "clients who return"
+msgstr ""
+
+#: patterns/counters-image.php:70
+#: patterns/stats.php:70
+msgid "sectors served"
+msgstr ""
+
+#: patterns/counters-image.php:81
+#: patterns/stats.php:81
+msgid "average project rating"
+msgstr ""
+
+#: patterns/cta-accent.php
+msgctxt "Pattern title"
+msgid "Call to action: accent band"
+msgstr ""
+
+#: patterns/cta-accent.php
+msgctxt "Pattern description"
+msgid "Call to action on the accent colour."
+msgstr ""
+
+#: patterns/cta-accent.php:22
+msgid "Appointments"
+msgstr ""
+
+#: patterns/cta-accent.php:25
+msgid "Book your visit in under a minute."
+msgstr ""
+
+#: patterns/cta-accent.php:33
+msgid "Choose a department and a time that suits you. We will confirm by text message."
+msgstr ""
+
+#: patterns/cta-accent.php:38
+msgid "Book an appointment"
+msgstr ""
+
+#: patterns/cta-accent.php:41
+msgid "Call us"
+msgstr ""
+
+#: patterns/cta-band.php
+msgctxt "Pattern title"
+msgid "Call to action: dark band"
+msgstr ""
+
+#: patterns/cta-band.php
+msgctxt "Pattern description"
+msgid "Large statement and buttons on a contrasting band."
+msgstr ""
+
+#: patterns/cta-band.php:22
+#: patterns/cta-cover.php:24
+#: patterns/footer-mega.php:22
+msgid "Next step"
+msgstr ""
+
+#: patterns/cta-band.php:25
+#: patterns/cta-cover.php:27
+msgid "Tell us where it hurts. We will tell you honestly if we can help."
+msgstr ""
+
+#: patterns/cta-band.php:33
+#: patterns/cta-cover.php:30
+msgid "A thirty-minute call, no slides, no obligation."
+msgstr ""
+
+#: patterns/cta-band.php:38
+#: patterns/cta-cover.php:35
+#: patterns/pricing-toggle.php:100
+#: patterns/pricing.php:65
+msgid "Book a call"
+msgstr ""
+
+#: patterns/cta-band.php:41
+#: patterns/cta-cover.php:38
+msgid "Send an email"
+msgstr ""
+
+#: patterns/cta-cover.php
+msgctxt "Pattern title"
+msgid "Call to action: image with badge"
+msgstr ""
+
+#: patterns/cta-cover.php
+msgctxt "Pattern description"
+msgid "Large call to action over an image with a rotating badge."
+msgstr ""
+
+#: patterns/cta-cover.php:51
+msgid "Free first call • 30 minutes • "
+msgstr ""
+
+#: patterns/faq-image.php
+msgctxt "Pattern title"
+msgid "FAQ: with image and card"
+msgstr ""
+
+#: patterns/faq-image.php
+msgctxt "Pattern description"
+msgid "Accordion questions beside an image with a floating contact card."
+msgstr ""
+
+#: patterns/faq-image.php:36
+msgid "Still curious?"
+msgstr ""
+
+#: patterns/faq-image.php:39
+msgid "We reply within one working day."
+msgstr ""
+
+#: patterns/faq-image.php:59
+#: patterns/faq.php:24
+msgid "FAQ"
+msgstr ""
+
+#: patterns/faq-image.php:62
+#: patterns/faq.php:27
+msgid "Questions we hear every week."
+msgstr ""
+
+#: patterns/faq-image.php:67
+#: patterns/faq.php:51
+msgid "How long does a typical project take?"
+msgstr ""
+
+#: patterns/faq-image.php:69
+#: patterns/faq.php:53
+msgid "Most projects run between six and twelve weeks. We agree the scope and the end date before we start."
+msgstr ""
+
+#: patterns/faq-image.php:74
+#: patterns/faq.php:58
+msgid "Do you work with small companies?"
+msgstr ""
+
+#: patterns/faq-image.php:76
+#: patterns/faq.php:60
+msgid "Yes. About a third of our clients have fewer than fifty employees."
+msgstr ""
+
+#: patterns/faq-image.php:81
+#: patterns/faq.php:65
+msgid "How are your fees calculated?"
+msgstr ""
+
+#: patterns/faq-image.php:83
+#: patterns/faq.php:67
+msgid "We work with fixed fees per phase, so you always know the cost in advance."
+msgstr ""
+
+#: patterns/faq-image.php:93
+#: patterns/faq.php:35
+msgid "Contact us"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "FAQ: questions and answers"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern description"
+msgid "Accordion-style questions beside a sticky introduction."
+msgstr ""
+
+#: patterns/faq.php:30
+msgid "Cannot find your answer? Write to us — a real person replies within one working day."
+msgstr ""
+
+#: patterns/faq.php:72
+msgid "Can we start with a small engagement?"
+msgstr ""
+
+#: patterns/faq.php:74
+msgid "Our two-week diagnosis is designed exactly for that."
+msgstr ""
+
+#: patterns/features-icons.php
+msgctxt "Pattern title"
+msgid "Features: icon grid"
+msgstr ""
+
+#: patterns/features-icons.php
+msgctxt "Pattern description"
+msgid "Grid of features with line icons."
+msgstr ""
+
+#: patterns/features-icons.php:22
+msgid "What you get"
+msgstr ""
+
+#: patterns/features-icons.php:25
+msgid "Everything in one accountable team."
+msgstr ""
+
+#: patterns/features-icons.php:28
+msgid "Swap the icons by changing the doruva-icon--name class in the block settings."
+msgstr ""
+
+#: patterns/features-icons.php:41
+#: patterns/marquee-words.php:20
+#: patterns/stack-cards.php:63
+msgid "Strategy"
+msgstr ""
+
+#: patterns/features-icons.php:44
+msgid "Market analysis, positioning and a roadmap the whole company understands."
+msgstr ""
+
+#: patterns/features-icons.php:55
+#: patterns/marquee-words.php:26
+msgid "Operations"
+msgstr ""
+
+#: patterns/features-icons.php:58
+msgid "Process design, KPIs and the routines that keep them on track."
+msgstr ""
+
+#: patterns/features-icons.php:69
+#: patterns/marquee-words.php:32
+msgid "Organisation"
+msgstr ""
+
+#: patterns/features-icons.php:72
+msgid "Roles, responsibilities and leadership development."
+msgstr ""
+
+#: patterns/features-icons.php:83
+#: patterns/marquee-words.php:44
+msgid "Finance"
+msgstr ""
+
+#: patterns/features-icons.php:86
+msgid "Budgeting, pricing and investment cases that survive scrutiny."
+msgstr ""
+
+#: patterns/features-icons.php:97
+msgid "Risk & compliance"
+msgstr ""
+
+#: patterns/features-icons.php:100
+msgid "Controls that protect the business without slowing it down."
+msgstr ""
+
+#: patterns/features-icons.php:111
+msgid "Innovation"
+msgstr ""
+
+#: patterns/features-icons.php:114
+msgid "Small experiments, quick evidence and the discipline to stop."
+msgstr ""
+
+#: patterns/features-numbered.php
+msgctxt "Pattern title"
+msgid "Principles: numbered columns"
+msgstr ""
+
+#: patterns/features-numbered.php
+msgctxt "Pattern description"
+msgid "Numbered columns divided by hairlines, with an introduction."
+msgstr ""
+
+#: patterns/features-numbered.php:24
+#: patterns/manifesto.php:28
+msgid "How we work"
+msgstr ""
+
+#: patterns/features-numbered.php:27
+msgid "Three habits behind every engagement."
+msgstr ""
+
+#: patterns/features-numbered.php:35
+msgid "Methods change from project to project. These principles do not, and they are the reason clients come back."
+msgstr ""
+
+#: patterns/features-numbered.php:54
+msgid "Before a workshop, we read the data. Opinions are welcome, evidence is required."
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Footer: columns"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern description"
+msgid "Footer with brand, link columns and a bottom bar."
+msgstr ""
+
+#: patterns/footer-default.php:29
+#: patterns/footer-mega.php:58
+#: patterns/footer-statement.php:55
+msgid "A short sentence about who you are, what you do and where you do it."
+msgstr ""
+
+#: patterns/footer-default.php:37
+#: patterns/footer-mega.php:71
+#: patterns/footer-statement.php:63
+msgid "Explore"
+msgstr ""
+
+#: patterns/footer-default.php:42
+#: patterns/footer-mega.php:76
+#: patterns/footer-minimal.php:25
+#: patterns/footer-statement.php:68
+#: patterns/hero-fullbleed.php:45
+msgid "About"
+msgstr ""
+
+#: patterns/footer-default.php:45
+#: patterns/footer-mega.php:79
+#: patterns/footer-statement.php:71
+#: patterns/service-cards.php:24
+#: patterns/services-list.php:24
+#: patterns/stack-cards.php:24
+msgid "Services"
+msgstr ""
+
+#: patterns/footer-default.php:48
+#: patterns/footer-mega.php:82
+#: patterns/footer-statement.php:74
+#: patterns/posts-grid.php:24
+#: patterns/template-home.php:18
+msgid "Journal"
+msgstr ""
+
+#: patterns/footer-default.php:61
+#: patterns/footer-mega.php:95
+#: patterns/footer-statement.php:87
+msgid "Visit"
+msgstr ""
+
+#: patterns/footer-default.php:64
+#: patterns/footer-mega.php:98
+#: patterns/footer-statement.php:90
+msgid "Office address, street and number<br>Postal code and city"
+msgstr ""
+
+#: patterns/footer-default.php:92
+#: patterns/footer-mega.php:126
+#: patterns/footer-statement.php:118
+msgid "Your Company. All rights reserved."
+msgstr ""
+
+#: patterns/footer-default.php:95
+#: patterns/footer-mega.php:129
+#: patterns/footer-minimal.php:20
+#: patterns/footer-statement.php:121
+msgid "Built with <a href=\"https://doruva.com/en/products/wordpress-themes/doruva-thema/\">Doruva Thema</a>"
+msgstr ""
+
+#: patterns/footer-mega.php
+msgctxt "Pattern title"
+msgid "Footer: mega with statement"
+msgstr ""
+
+#: patterns/footer-mega.php
+msgctxt "Pattern description"
+msgid "Large footer with a statement, button, social icons, three link columns and a bottom bar."
+msgstr ""
+
+#: patterns/footer-mega.php:25
+#: patterns/footer-statement.php:22
+msgid "Have a project in mind? Let’s talk it through."
+msgstr ""
+
+#: patterns/footer-mega.php:35
+#: patterns/footer-statement.php:32
+msgid "Start a conversation"
+msgstr ""
+
+#: patterns/footer-minimal.php
+msgctxt "Pattern title"
+msgid "Footer: minimal"
+msgstr ""
+
+#: patterns/footer-minimal.php
+msgctxt "Pattern description"
+msgid "One-line footer with copyright and a few links."
+msgstr ""
+
+#: patterns/footer-minimal.php:20
+msgid "Your Name"
+msgstr ""
+
+#: patterns/footer-minimal.php:28
+#: patterns/newsletter-band.php:22
+msgid "Newsletter"
+msgstr ""
+
+#: patterns/footer-minimal.php:31
+msgid "RSS"
+msgstr ""
+
+#: patterns/footer-statement.php
+msgctxt "Pattern title"
+msgid "Footer: large statement"
+msgstr ""
+
+#: patterns/footer-statement.php
+msgctxt "Pattern description"
+msgid "Dark footer opening with a large statement and a button."
+msgstr ""
+
+#: patterns/gallery-asymmetric.php
+msgctxt "Pattern title"
+msgid "Gallery: asymmetric"
+msgstr ""
+
+#: patterns/gallery-asymmetric.php
+msgctxt "Pattern description"
+msgid "Four images in an asymmetric, editorial arrangement."
+msgstr ""
+
+#: patterns/gallery-asymmetric.php:22
+msgid "Made in our workshop."
+msgstr ""
+
+#: patterns/gallery-asymmetric.php:27
+msgid "View all work"
+msgstr ""
+
+#: patterns/gallery-asymmetric.php:40
+msgid "Caption for the first image."
+msgstr ""
+
+#: patterns/gallery-asymmetric.php:70
+msgid "A short note that adds context to the images."
+msgstr ""
+
+#: patterns/header-bar.php
+msgctxt "Pattern title"
+msgid "Header: with info bar"
+msgstr ""
+
+#: patterns/header-bar.php
+msgctxt "Pattern description"
+msgid "Two-row header with a contact bar above the navigation."
+msgstr ""
+
+#: patterns/header-bar.php:51
+msgid "Mon–Fri 08:30–18:00"
+msgstr ""
+
+#: patterns/header-bar.php:60
+msgid "Istanbul · Ankara · Izmir"
+msgstr ""
+
+#: patterns/header-bar.php:85
+#: patterns/header-overlay.php:32
+msgid "Request a quote"
+msgstr ""
+
+#: patterns/header-centered.php
+msgctxt "Pattern title"
+msgid "Header: centered masthead"
+msgstr ""
+
+#: patterns/header-centered.php
+msgctxt "Pattern description"
+msgid "Magazine masthead with a large centered title and navigation row."
+msgstr ""
+
+#: patterns/header-centered.php:24
+msgid "Independent stories, published weekly"
+msgstr ""
+
+#: patterns/header-centered.php:40
+#: patterns/newsletter-band.php:36
+#: patterns/newsletter.php:31
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header: logo, navigation and button"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern description"
+msgid "Sticky header with logo, site title, navigation and a call to action."
+msgstr ""
+
+#: patterns/header-default.php:32
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/header-minimal.php
+msgctxt "Pattern title"
+msgid "Header: minimal"
+msgstr ""
+
+#: patterns/header-minimal.php
+msgctxt "Pattern description"
+msgid "Quiet header for personal sites and blogs."
+msgstr ""
+
+#: patterns/header-overlay.php
+msgctxt "Pattern title"
+msgid "Header: transparent over the hero"
+msgstr ""
+
+#: patterns/header-overlay.php
+msgctxt "Pattern description"
+msgid "Transparent header on the front page that turns solid after scrolling. Use it with a full-screen image hero."
+msgstr ""
+
+#: patterns/hero-collage.php
+msgctxt "Pattern title"
+msgid "Hero: editorial collage"
+msgstr ""
+
+#: patterns/hero-collage.php
+msgctxt "Pattern description"
+msgid "Big serif headline beside an asymmetric two-image collage with vertical text."
+msgstr ""
+
+#: patterns/hero-collage.php:24
+msgid "Autumn — Winter 2026"
+msgstr ""
+
+#: patterns/hero-collage.php:27
+msgid "Quiet <em>luxury</em>, handmade."
+msgstr ""
+
+#: patterns/hero-collage.php:30
+msgid "A timeless label designed and sewn in small series."
+msgstr ""
+
+#: patterns/hero-collage.php:35
+msgid "Explore the collection"
+msgstr ""
+
+#: patterns/hero-collage.php:38
+#: patterns/lookbook.php:24
+msgid "Lookbook"
+msgstr ""
+
+#: patterns/hero-collage.php:56
+msgid "Atelier — City"
+msgstr ""
+
+#: patterns/hero-collage.php:77
+msgid "Look 02"
+msgstr ""
+
+#: patterns/hero-cover-stats.php
+msgctxt "Pattern title"
+msgid "Hero: full screen with stat cards"
+msgstr ""
+
+#: patterns/hero-cover-stats.php
+msgctxt "Pattern description"
+msgid "Full-screen image hero with a gradient, grain and four animated number cards. Pair it with the overlay header."
+msgstr ""
+
+#: patterns/hero-cover-stats.php:22
+#: patterns/hero-cover.php:20
+msgid "Engineering since 1998"
+msgstr ""
+
+#: patterns/hero-cover-stats.php:25
+#: patterns/hero-cover.php:23
+msgid "Built for load. Designed for decades."
+msgstr ""
+
+#: patterns/hero-cover-stats.php:28
+#: patterns/hero-cover.php:30
+msgid "Structural steel, process plants and automation — engineered, manufactured and commissioned by one accountable team."
+msgstr ""
+
+#: patterns/hero-cover-stats.php:33
+#: patterns/hero-cover.php:40
+msgid "Our capabilities"
+msgstr ""
+
+#: patterns/hero-cover-stats.php:36
+#: patterns/hero-cover.php:43
+msgid "Reference projects"
+msgstr ""
+
+#: patterns/hero-cover-stats.php:52
+#: patterns/stats-dark.php:27
+msgid "years in operation"
+msgstr ""
+
+#: patterns/hero-cover-stats.php:63
+#: patterns/stats-dark.php:38
+msgid "engineers and technicians"
+msgstr ""
+
+#: patterns/hero-cover-stats.php:85
+msgid "countries"
+msgstr ""
+
+#: patterns/hero-cover.php
+msgctxt "Pattern title"
+msgid "Hero: full-bleed image"
+msgstr ""
+
+#: patterns/hero-cover.php
+msgctxt "Pattern description"
+msgid "Full-screen image hero with text anchored bottom left."
+msgstr ""
+
+#: patterns/hero-editorial.php
+msgctxt "Pattern title"
+msgid "Hero: editorial headline"
+msgstr ""
+
+#: patterns/hero-editorial.php
+msgctxt "Pattern description"
+msgid "Very large headline with a hairline meta row, lead text, buttons and a wide image."
+msgstr ""
+
+#: patterns/hero-editorial.php:22
+#: patterns/hero-layered.php:24
+#: patterns/page-home-studio.php:23
+msgid "Strategy & operations studio"
+msgstr ""
+
+#: patterns/hero-editorial.php:25
+#: patterns/page-home-studio.php:26
+msgid "Est. 2012 — Istanbul"
+msgstr ""
+
+#: patterns/hero-editorial.php:31
+#: patterns/hero-layered.php:27
+#: patterns/page-home-studio.php:32
+msgid "Clear decisions for <em>complex</em> organisations."
+msgstr ""
+
+#: patterns/hero-editorial.php:38
+#: patterns/hero-layered.php:30
+#: patterns/page-home-studio.php:39
+msgid "We help leadership teams turn ambitious plans into routines people can actually follow — with fewer meetings and better numbers."
+msgstr ""
+
+#: patterns/hero-editorial.php:48
+#: patterns/hero-layered.php:35
+#: patterns/page-home-studio.php:49
+msgid "See how we work"
+msgstr ""
+
+#: patterns/hero-editorial.php:51
+#: patterns/page-home-studio.php:52
+msgid "Selected cases"
+msgstr ""
+
+#: patterns/hero-editorial.php:69
+#: patterns/page-hero.php:49
+#: patterns/page-home-studio.php:70
+msgid "Abstract composition of arches and a sun"
+msgstr ""
+
+#: patterns/hero-editorial.php:69
+msgid "Fig. 1 — Placeholder artwork. Replace with your own image."
+msgstr ""
+
+#: patterns/hero-fullbleed.php
+msgctxt "Pattern title"
+msgid "Hero: full-bleed photograph"
+msgstr ""
+
+#: patterns/hero-fullbleed.php
+msgctxt "Pattern description"
+msgid "Full-screen photograph with a giant name and a gentle parallax."
+msgstr ""
+
+#: patterns/hero-fullbleed.php:22
+msgid "Name Surname — Photography"
+msgstr ""
+
+#: patterns/hero-fullbleed.php:25
+msgid "Waiting for the <em>light</em>."
+msgstr ""
+
+#: patterns/hero-fullbleed.php:32
+msgid "Editorial, brand and documentary photography."
+msgstr ""
+
+#: patterns/hero-fullbleed.php:42
+msgid "Open the gallery"
+msgstr ""
+
+#: patterns/hero-intro.php
+msgctxt "Pattern title"
+msgid "Hero: personal introduction"
+msgstr ""
+
+#: patterns/hero-intro.php
+msgctxt "Pattern description"
+msgid "Narrow, personal introduction with a round portrait."
+msgstr ""
+
+#: patterns/hero-intro.php:20
+msgid "Abstract portrait illustration"
+msgstr ""
+
+#: patterns/hero-intro.php:23
+msgid "Hi, I’m Ada. I write about slow living, small kitchens and long walks."
+msgstr ""
+
+#: patterns/hero-intro.php:26
+msgid "Notes from a quieter life, every other Sunday. No ads, no tracking — just essays and the occasional recipe."
+msgstr ""
+
+#: patterns/hero-intro.php:31
+msgid "Read the latest"
+msgstr ""
+
+#: patterns/hero-kinetic.php
+msgctxt "Pattern title"
+msgid "Hero: kinetic headline"
+msgstr ""
+
+#: patterns/hero-kinetic.php
+msgctxt "Pattern description"
+msgid "Giant headline whose words rise one by one, with magnetic buttons, a rotating badge and an image that wipes open."
+msgstr ""
+
+#: patterns/hero-kinetic.php:22
+msgid "(01) Studio name — since 2014"
+msgstr ""
+
+#: patterns/hero-kinetic.php:25
+msgid "Brand · Digital · Motion"
+msgstr ""
+
+#: patterns/hero-kinetic.php:31
+msgid "We give brands a <em>rhythm</em>."
+msgstr ""
+
+#: patterns/hero-kinetic.php:38
+msgid "An independent design studio. Identities, digital experiences and campaigns — memorable and useful."
+msgstr ""
+
+#: patterns/hero-kinetic.php:48
+msgid "See our work"
+msgstr ""
+
+#: patterns/hero-kinetic.php:51
+msgid "Studio"
+msgstr ""
+
+#: patterns/hero-kinetic.php:64
+msgid "Taking new projects • 2026 • "
+msgstr ""
+
+#: patterns/hero-layered.php
+msgctxt "Pattern title"
+msgid "Hero: layered composition"
+msgstr ""
+
+#: patterns/hero-layered.php
+msgctxt "Pattern description"
+msgid "Headline with avatars beside a framed image, an inset photo, a floating number card and a rotating badge."
+msgstr ""
+
+#: patterns/hero-layered.php:38
+#: patterns/split-image-text.php:54
+msgid "Meet the team"
+msgstr ""
+
+#: patterns/hero-layered.php:65
+msgid "Trusted by 140+ leadership teams"
+msgstr ""
+
+#: patterns/hero-layered.php:84
+#: patterns/split-image-text.php:22
+msgid "Abstract composition of stacked shapes"
+msgstr ""
+
+#: patterns/hero-layered.php:108
+msgid "Strategy • Operations • Since 2012 • "
+msgstr ""
+
+#: patterns/hero-split.php
+msgctxt "Pattern title"
+msgid "Hero: split with image"
+msgstr ""
+
+#: patterns/hero-split.php
+msgctxt "Pattern description"
+msgid "Two-column hero with headline, facts and a portrait image."
+msgstr ""
+
+#: patterns/hero-split.php:22
+msgid "New collection"
+msgstr ""
+
+#: patterns/hero-split.php:25
+msgid "Furniture made to be lived with, not looked at."
+msgstr ""
+
+#: patterns/hero-split.php:28
+msgid "Solid wood, honest joints and fabrics that age gracefully. Designed in our studio, built in our workshop."
+msgstr ""
+
+#: patterns/hero-split.php:33
+msgid "Browse the collection"
+msgstr ""
+
+#: patterns/hero-split.php:36
+msgid "Visit the showroom"
+msgstr ""
+
+#: patterns/hero-split.php:49
+msgid "warranty on frames"
+msgstr ""
+
+#: patterns/hero-split.php:57
+msgid "100%"
+msgstr ""
+
+#: patterns/hero-split.php:60
+msgid "solid oak & walnut"
+msgstr ""
+
+#: patterns/hero-split.php:68
+msgid "4 weeks"
+msgstr ""
+
+#: patterns/hero-split.php:71
+msgid "average delivery"
+msgstr ""
+
+#: patterns/hero-split.php:85
+msgid "Abstract interior composition with a table and pendant lamp"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404 content"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "404 page content."
+msgstr ""
+
+#: patterns/hidden-404.php:21
+msgid "This page took a different route."
+msgstr ""
+
+#: patterns/hidden-404.php:24
+msgid "The link may be old, or the page has moved. Try a search, or start again from the home page."
+msgstr ""
+
+#: patterns/hidden-404.php:26
+#: patterns/hidden-search-title.php:14
+#: patterns/hidden-search-title.php:17
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php:26
+#: patterns/hidden-search-title.php:17
+msgid "Search the site…"
+msgstr ""
+
+#: patterns/hidden-404.php:30
+msgid "Back to home"
+msgstr ""
+
+#: patterns/hidden-author-box.php
+msgctxt "Pattern title"
+msgid "Author box"
+msgstr ""
+
+#: patterns/hidden-author-box.php
+msgctxt "Pattern description"
+msgid "Author name and biography below a post."
+msgstr ""
+
+#: patterns/hidden-author-box.php:16
+msgid "About the author"
+msgstr ""
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern description"
+msgid "Comments area."
+msgstr ""
+
+#: patterns/hidden-comments.php:16
+msgid "Comments"
+msgstr ""
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern title"
+msgid "No results"
+msgstr ""
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern description"
+msgid "Message shown when a query has no posts."
+msgstr ""
+
+#: patterns/hidden-no-results.php:14
+#: patterns/template-home.php:47
+msgid "Nothing matched. Try different words or browse the latest posts."
+msgstr ""
+
+#: patterns/hidden-post-footer.php
+msgctxt "Pattern title"
+msgid "Post footer"
+msgstr ""
+
+#: patterns/hidden-post-footer.php
+msgctxt "Pattern description"
+msgid "Tags and author below a post."
+msgstr ""
+
+#: patterns/hidden-post-footer.php:19
+msgid "Written by"
+msgstr ""
+
+#: patterns/hidden-related.php
+msgctxt "Pattern title"
+msgid "More posts"
+msgstr ""
+
+#: patterns/hidden-related.php
+msgctxt "Pattern description"
+msgid "Three recent posts below an article."
+msgstr ""
+
+#: patterns/hidden-related.php:18
+msgid "Keep reading"
+msgstr ""
+
+#: patterns/hidden-search-title.php
+msgctxt "Pattern title"
+msgid "Search title"
+msgstr ""
+
+#: patterns/hidden-search-title.php
+msgctxt "Pattern description"
+msgid "Search results heading."
+msgstr ""
+
+#: patterns/hidden-share.php
+msgctxt "Pattern title"
+msgid "Share links"
+msgstr ""
+
+#: patterns/hidden-share.php
+msgctxt "Pattern description"
+msgid "Share links (completed by the theme script)."
+msgstr ""
+
+#: patterns/hidden-share.php:16
+msgid "Share"
+msgstr ""
+
+#: patterns/hscroll-cases.php
+msgctxt "Pattern title"
+msgid "Work: horizontal scroll strip"
+msgstr ""
+
+#: patterns/hscroll-cases.php
+msgctxt "Pattern description"
+msgid "Case cards that scroll sideways while the page scrolls down (desktop); a swipeable row on phones."
+msgstr ""
+
+#: patterns/hscroll-cases.php:26
+msgid "(02) Selected work"
+msgstr ""
+
+#: patterns/hscroll-cases.php:29
+msgid "Recent projects"
+msgstr ""
+
+#: patterns/hscroll-cases.php:35
+msgid "Keep scrolling →"
+msgstr ""
+
+#: patterns/hscroll-cases.php:50
+#: patterns/stack-cards.php:147
+#: patterns/stack-cards.php:155
+msgid "Packaging"
+msgstr ""
+
+#: patterns/hscroll-cases.php:62
+#: patterns/hscroll-cases.php:87
+#: patterns/hscroll-cases.php:112
+#: patterns/hscroll-cases.php:137
+msgid "One sentence about the problem and the idea that solved it."
+msgstr ""
+
+#: patterns/hscroll-cases.php:75
+msgid "Campaign"
+msgstr ""
+
+#: patterns/hscroll-cases.php:100
+msgid "Identity"
+msgstr ""
+
+#: patterns/hscroll-cases.php:125
+msgid "Digital"
+msgstr ""
+
+#: patterns/integrations.php
+msgctxt "Pattern title"
+msgid "Integrations grid"
+msgstr ""
+
+#: patterns/integrations.php
+msgctxt "Pattern description"
+msgid "A grid of tool names in tiles."
+msgstr ""
+
+#: patterns/integrations.php:24
+msgid "Integrations"
+msgstr ""
+
+#: patterns/integrations.php:30
+msgid "Works with the tools you use"
+msgstr ""
+
+#: patterns/integrations.php:38
+#: patterns/integrations.php:41
+#: patterns/integrations.php:44
+#: patterns/integrations.php:47
+#: patterns/integrations.php:50
+#: patterns/integrations.php:53
+msgid "Tool"
+msgstr ""
+
+#: patterns/logos.php
+msgctxt "Pattern title"
+msgid "Logos: client wordmarks"
+msgstr ""
+
+#: patterns/logos.php
+msgctxt "Pattern description"
+msgid "A row of client names set as wordmarks."
+msgstr ""
+
+#: patterns/logos.php:24
+#: patterns/page-home-studio.php:84
+msgid "Trusted by teams at"
+msgstr ""
+
+#: patterns/logos.php:34
+#: patterns/marquee-logos.php:20
+#: patterns/page-home-studio.php:94
+msgid "Northwind"
+msgstr ""
+
+#: patterns/logos.php:37
+#: patterns/marquee-logos.php:26
+#: patterns/page-home-studio.php:97
+msgid "Halden & Co."
+msgstr ""
+
+#: patterns/logos.php:40
+#: patterns/marquee-logos.php:32
+#: patterns/page-home-studio.php:100
+msgid "Meridian"
+msgstr ""
+
+#: patterns/logos.php:43
+#: patterns/marquee-logos.php:38
+#: patterns/page-home-studio.php:103
+msgid "Arkstone"
+msgstr ""
+
+#: patterns/logos.php:46
+#: patterns/marquee-logos.php:44
+#: patterns/page-home-studio.php:106
+msgid "Lumen Labs"
+msgstr ""
+
+#: patterns/lookbook.php
+msgctxt "Pattern title"
+msgid "Lookbook: tall image carousel"
+msgstr ""
+
+#: patterns/lookbook.php
+msgctxt "Pattern description"
+msgid "Tall editorial images in an accessible carousel."
+msgstr ""
+
+#: patterns/lookbook.php:27
+msgid "Six notes on <em>autumn</em>"
+msgstr ""
+
+#: patterns/lookbook.php:35
+msgid "Swipe or use the arrows."
+msgstr ""
+
+#: patterns/lookbook.php:56
+#: patterns/lookbook.php:75
+#: patterns/lookbook.php:94
+#: patterns/lookbook.php:113
+msgid "Look description"
+msgstr ""
+
+#: patterns/manifesto.php
+msgctxt "Pattern title"
+msgid "Statement: large manifesto"
+msgstr ""
+
+#: patterns/manifesto.php
+msgctxt "Pattern description"
+msgid "One large sentence that reveals word by word."
+msgstr ""
+
+#: patterns/manifesto.php:20
+msgid "(03) Approach"
+msgstr ""
+
+#: patterns/manifesto.php:23
+msgid "Not everything beautiful works, and not everything that works is beautiful. We design brands that do both."
+msgstr ""
+
+#: patterns/map-contact.php
+msgctxt "Pattern title"
+msgid "Contact: cards, map and hours"
+msgstr ""
+
+#: patterns/map-contact.php
+msgctxt "Pattern description"
+msgid "Four contact cards, a stylised map placeholder with a pin and an opening-hours card."
+msgstr ""
+
+#: patterns/map-contact.php:87
+msgid "Stylised map placeholder"
+msgstr ""
+
+#: patterns/map-contact.php:97
+msgid "Your Company"
+msgstr ""
+
+#: patterns/map-contact.php:119
+#: patterns/opening-hours.php:22
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/map-contact.php:122
+#: patterns/opening-hours.php:25
+msgid "Monday – Friday"
+msgstr ""
+
+#: patterns/map-contact.php:122
+#: patterns/opening-hours.php:25
+msgid "08:30 – 20:00"
+msgstr ""
+
+#: patterns/map-contact.php:122
+#: patterns/opening-hours.php:25
+msgid "Saturday"
+msgstr ""
+
+#: patterns/map-contact.php:122
+#: patterns/opening-hours.php:25
+msgid "09:00 – 16:00"
+msgstr ""
+
+#: patterns/map-contact.php:122
+#: patterns/opening-hours.php:25
+msgid "Sunday"
+msgstr ""
+
+#: patterns/map-contact.php:122
+#: patterns/opening-hours.php:25
+msgid "Closed"
+msgstr ""
+
+#: patterns/marquee-logos.php
+msgctxt "Pattern title"
+msgid "Marquee: client names"
+msgstr ""
+
+#: patterns/marquee-logos.php
+msgctxt "Pattern description"
+msgid "Client names scrolling in a soft band."
+msgstr ""
+
+#: patterns/marquee-words.php
+msgctxt "Pattern title"
+msgid "Marquee: scrolling words"
+msgstr ""
+
+#: patterns/marquee-words.php
+msgctxt "Pattern description"
+msgid "A slowly scrolling band of large words. Pauses on hover; static for reduced motion."
+msgstr ""
+
+#: patterns/marquee-words.php:38
+msgid "Transformation"
+msgstr ""
+
+#: patterns/masonry-lightbox.php
+msgctxt "Pattern title"
+msgid "Gallery: masonry with lightbox"
+msgstr ""
+
+#: patterns/masonry-lightbox.php
+msgctxt "Pattern description"
+msgid "Masonry gallery; images open in an accessible lightbox with arrow-key navigation."
+msgstr ""
+
+#: patterns/masonry-lightbox.php:24
+msgid "Selection"
+msgstr ""
+
+#: patterns/masonry-lightbox.php:27
+msgid "Recent work"
+msgstr ""
+
+#: patterns/masonry-lightbox.php:35
+msgid "Click a photo to view it large."
+msgstr ""
+
+#: patterns/masonry-lightbox.php:46
+#: patterns/masonry-lightbox.php:49
+#: patterns/masonry-lightbox.php:52
+#: patterns/masonry-lightbox.php:55
+#: patterns/masonry-lightbox.php:58
+#: patterns/masonry-lightbox.php:61
+msgid "Caption"
+msgstr ""
+
+#: patterns/menu-tabs.php
+msgctxt "Pattern title"
+msgid "Menu: tabs with prices"
+msgstr ""
+
+#: patterns/menu-tabs.php
+msgctxt "Pattern description"
+msgid "Restaurant menu in tabs with dotted rows, prices and an image per tab."
+msgstr ""
+
+#: patterns/menu-tabs.php:24
+msgid "Menu"
+msgstr ""
+
+#: patterns/menu-tabs.php:30
+msgid "A menu that changes with the season"
+msgstr ""
+
+#: patterns/menu-tabs.php:33
+msgid "Our menu is renewed every month."
+msgstr ""
+
+#: patterns/menu-tabs.php:43
+msgid "Starters"
+msgstr ""
+
+#: patterns/menu-tabs.php:52
+#: patterns/menu-tabs.php:66
+#: patterns/menu-tabs.php:106
+#: patterns/menu-tabs.php:120
+#: patterns/menu-tabs.php:160
+msgid "Dish name"
+msgstr ""
+
+#: patterns/menu-tabs.php:55
+msgid "$12"
+msgstr ""
+
+#: patterns/menu-tabs.php:58
+#: patterns/menu-tabs.php:72
+#: patterns/menu-tabs.php:112
+#: patterns/menu-tabs.php:126
+#: patterns/menu-tabs.php:166
+msgid "Three ingredients, briefly"
+msgstr ""
+
+#: patterns/menu-tabs.php:69
+msgid "$14"
+msgstr ""
+
+#: patterns/menu-tabs.php:97
+msgid "Mains"
+msgstr ""
+
+#: patterns/menu-tabs.php:109
+msgid "$28"
+msgstr ""
+
+#: patterns/menu-tabs.php:123
+msgid "$32"
+msgstr ""
+
+#: patterns/menu-tabs.php:151
+msgid "Desserts"
+msgstr ""
+
+#: patterns/menu-tabs.php:163
+msgid "$9"
+msgstr ""
+
+#: patterns/newsletter-band.php
+msgctxt "Pattern title"
+msgid "Newsletter: rounded band"
+msgstr ""
+
+#: patterns/newsletter-band.php
+msgctxt "Pattern description"
+msgid "Centred newsletter invitation in a rounded, decorated band."
+msgstr ""
+
+#: patterns/newsletter-band.php:28
+#: patterns/newsletter.php:23
+msgid "Get the next essay by email."
+msgstr ""
+
+#: patterns/newsletter-band.php:31
+#: patterns/newsletter.php:26
+msgid "One email every other Sunday. Unsubscribe with a single click."
+msgstr ""
+
+#: patterns/newsletter-band.php:42
+#: patterns/newsletter.php:37
+msgid "Connect this button to your newsletter service."
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter invitation"
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern description"
+msgid "Card inviting readers to subscribe."
+msgstr ""
+
+#: patterns/numbers-gridlines.php
+msgctxt "Pattern title"
+msgid "Numbers: giant figures on grid lines"
+msgstr ""
+
+#: patterns/numbers-gridlines.php
+msgctxt "Pattern description"
+msgid "Three giant counting numbers on a background of visible grid lines."
+msgstr ""
+
+#: patterns/numbers-gridlines.php:24
+msgid "Completed projects"
+msgstr ""
+
+#: patterns/numbers-gridlines.php:35
+msgid "Awards"
+msgstr ""
+
+#: patterns/numbers-gridlines.php:46
+msgid "Years"
+msgstr ""
+
+#: patterns/opening-hours.php
+msgctxt "Pattern title"
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/opening-hours.php
+msgctxt "Pattern description"
+msgid "Card with a table of opening hours."
+msgstr ""
+
+#: patterns/opening-hours.php:28
+msgid "Emergency line open 24/7."
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern title"
+msgid "Page header"
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern description"
+msgid "Title area for inner pages with a lead paragraph."
+msgstr ""
+
+#: patterns/page-header.php:27
+#: patterns/page-hero.php:29
+msgid "A small team with a long memory."
+msgstr ""
+
+#: patterns/page-header.php:35
+#: patterns/page-hero.php:40
+msgid "Two sentences that explain what this page is about and why the reader should keep going."
+msgstr ""
+
+#: patterns/page-hero.php
+msgctxt "Pattern title"
+msgid "Page hero with image"
+msgstr ""
+
+#: patterns/page-hero.php
+msgctxt "Pattern description"
+msgid "Inner page title with a chip, lead text and a wide rounded image on a soft gradient."
+msgstr ""
+
+#: patterns/page-home-studio.php
+msgctxt "Pattern title"
+msgid "Home: studio (hero and logos)"
+msgstr ""
+
+#: patterns/page-home-studio.php
+msgctxt "Pattern description"
+msgid "Opening of a studio home page. Add more sections below."
+msgstr ""
+
+#: patterns/posts-featured.php
+msgctxt "Pattern title"
+msgid "Posts: featured story with list"
+msgstr ""
+
+#: patterns/posts-featured.php
+msgctxt "Pattern description"
+msgid "Magazine layout with one featured story and a list of recent posts."
+msgstr ""
+
+#: patterns/posts-featured.php:45
+msgid "Also new"
+msgstr ""
+
+#: patterns/posts-grid.php
+msgctxt "Pattern title"
+msgid "Posts: three-column grid"
+msgstr ""
+
+#: patterns/posts-grid.php
+msgctxt "Pattern description"
+msgid "Latest posts in a three-column grid."
+msgstr ""
+
+#: patterns/posts-grid.php:27
+msgid "Latest writing"
+msgstr ""
+
+#: patterns/posts-grid.php:35
+msgid "All posts"
+msgstr ""
+
+#: patterns/posts-grid.php:59
+#: patterns/posts-list.php:36
+msgid "No posts yet."
+msgstr ""
+
+#: patterns/posts-list.php
+msgctxt "Pattern title"
+msgid "Posts: minimal list"
+msgstr ""
+
+#: patterns/posts-list.php
+msgctxt "Pattern description"
+msgid "A quiet list of posts with dates and excerpts."
+msgstr ""
+
+#: patterns/posts-list.php:20
+msgid "Recent notes"
+msgstr ""
+
+#: patterns/pricing-toggle.php
+msgctxt "Pattern title"
+msgid "Pricing: with switch"
+msgstr ""
+
+#: patterns/pricing-toggle.php
+msgctxt "Pattern description"
+msgid "Three plans with a two-option switch (for example monthly / yearly)."
+msgstr ""
+
+#: patterns/pricing-toggle.php:24
+#: patterns/pricing.php:22
+msgid "Pricing"
+msgstr ""
+
+#: patterns/pricing-toggle.php:30
+#: patterns/pricing.php:25
+msgid "Simple, fixed fees."
+msgstr ""
+
+#: patterns/pricing-toggle.php:33
+#: patterns/pricing.php:28
+msgid "Every plan starts with a free thirty-minute call. Prices exclude VAT."
+msgstr ""
+
+#: patterns/pricing-toggle.php:43
+msgid "Per project"
+msgstr ""
+
+#: patterns/pricing-toggle.php:46
+msgid "Yearly"
+msgstr ""
+
+#: patterns/pricing-toggle.php:52
+msgid "Save 15% with a yearly agreement"
+msgstr ""
+
+#: patterns/pricing-toggle.php:64
+#: patterns/pricing.php:38
+msgid "Diagnosis"
+msgstr ""
+
+#: patterns/pricing-toggle.php:70
+#: patterns/pricing.php:41
+msgid "$2,400"
+msgstr ""
+
+#: patterns/pricing-toggle.php:73
+msgid "$2,040"
+msgstr ""
+
+#: patterns/pricing-toggle.php:76
+#: patterns/pricing.php:44
+msgid "one-off, two weeks"
+msgstr ""
+
+#: patterns/pricing-toggle.php:79
+msgid "per round, two rounds a year"
+msgstr ""
+
+#: patterns/pricing-toggle.php:87
+#: patterns/pricing.php:52
+msgid "Data review and interviews"
+msgstr ""
+
+#: patterns/pricing-toggle.php:90
+#: patterns/pricing.php:55
+msgid "Findings report"
+msgstr ""
+
+#: patterns/pricing-toggle.php:93
+#: patterns/pricing.php:58
+msgid "Prioritised action list"
+msgstr ""
+
+#: patterns/pricing-toggle.php:113
+#: patterns/pricing.php:76
+msgid "Programme"
+msgstr ""
+
+#: patterns/pricing-toggle.php:116
+msgid "Most popular"
+msgstr ""
+
+#: patterns/pricing-toggle.php:122
+#: patterns/pricing.php:79
+msgid "$9,800"
+msgstr ""
+
+#: patterns/pricing-toggle.php:125
+msgid "$8,330"
+msgstr ""
+
+#: patterns/pricing-toggle.php:128
+#: patterns/pricing.php:82
+msgid "per month, 3 months minimum"
+msgstr ""
+
+#: patterns/pricing-toggle.php:131
+#: patterns/pricing-toggle.php:183
+msgid "per month, 12-month agreement"
+msgstr ""
+
+#: patterns/pricing-toggle.php:139
+#: patterns/pricing.php:90
+msgid "Everything in Diagnosis"
+msgstr ""
+
+#: patterns/pricing-toggle.php:142
+#: patterns/pricing.php:93
+msgid "Weekly working sessions"
+msgstr ""
+
+#: patterns/pricing-toggle.php:145
+#: patterns/pricing.php:96
+msgid "KPI dashboard and routines"
+msgstr ""
+
+#: patterns/pricing-toggle.php:148
+#: patterns/pricing.php:99
+msgid "Partner-led delivery"
+msgstr ""
+
+#: patterns/pricing-toggle.php:155
+#: patterns/pricing.php:106
+msgid "Start a programme"
+msgstr ""
+
+#: patterns/pricing-toggle.php:168
+#: patterns/pricing.php:117
+msgid "Advisory"
+msgstr ""
+
+#: patterns/pricing-toggle.php:174
+#: patterns/pricing.php:120
+msgid "$1,600"
+msgstr ""
+
+#: patterns/pricing-toggle.php:177
+msgid "$1,360"
+msgstr ""
+
+#: patterns/pricing-toggle.php:180
+#: patterns/pricing.php:123
+msgid "per month"
+msgstr ""
+
+#: patterns/pricing-toggle.php:191
+#: patterns/pricing.php:131
+msgid "Monthly board preparation"
+msgstr ""
+
+#: patterns/pricing-toggle.php:194
+#: patterns/pricing.php:134
+msgid "On-call senior advice"
+msgstr ""
+
+#: patterns/pricing-toggle.php:197
+#: patterns/pricing.php:137
+msgid "Quarterly review"
+msgstr ""
+
+#: patterns/pricing-toggle.php:204
+#: patterns/pricing.php:144
+msgid "Ask about advisory"
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern title"
+msgid "Pricing: three plans"
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern description"
+msgid "Three pricing cards with a highlighted plan."
+msgstr ""
+
+#: patterns/process-steps.php
+msgctxt "Pattern title"
+msgid "Process: steps with connector"
+msgstr ""
+
+#: patterns/process-steps.php
+msgctxt "Pattern description"
+msgid "Numbered steps joined by a dashed line."
+msgstr ""
+
+#: patterns/process-steps.php:24
+msgid "Process"
+msgstr ""
+
+#: patterns/process-steps.php:30
+msgid "Four steps to a finished project."
+msgstr ""
+
+#: patterns/process-steps.php:33
+msgid "You always know what happens next."
+msgstr ""
+
+#: patterns/process-steps.php:46
+msgid "Listen"
+msgstr ""
+
+#: patterns/process-steps.php:49
+msgid "Data request, interviews and a day on site."
+msgstr ""
+
+#: patterns/process-steps.php:60
+msgid "Diagnose"
+msgstr ""
+
+#: patterns/process-steps.php:63
+msgid "Findings, root causes and prioritised opportunities."
+msgstr ""
+
+#: patterns/process-steps.php:74
+msgid "Design and pilot"
+msgstr ""
+
+#: patterns/process-steps.php:77
+msgid "New routines are tested in one unit and measured."
+msgstr ""
+
+#: patterns/process-steps.php:88
+msgid "Roll out"
+msgstr ""
+
+#: patterns/process-steps.php:91
+msgid "Hand-over, training and a twelve-month measurement plan."
+msgstr ""
+
+#: patterns/product-swap.php
+msgctxt "Pattern title"
+msgid "Products: hover image swap"
+msgstr ""
+
+#: patterns/product-swap.php
+msgctxt "Pattern description"
+msgid "Four product cards; the second image fades in on hover."
+msgstr ""
+
+#: patterns/product-swap.php:24
+msgid "New arrivals"
+msgstr ""
+
+#: patterns/product-swap.php:27
+msgid "Fresh from the atelier"
+msgstr ""
+
+#: patterns/product-swap.php:35
+msgid "Hover to see the other side."
+msgstr ""
+
+#: patterns/product-swap.php:61
+#: patterns/product-swap.php:91
+#: patterns/product-swap.php:121
+#: patterns/product-swap.php:151
+msgid "Product name"
+msgstr ""
+
+#: patterns/product-swap.php:64
+msgid "$180"
+msgstr ""
+
+#: patterns/product-swap.php:70
+#: patterns/product-swap.php:100
+#: patterns/product-swap.php:130
+#: patterns/product-swap.php:160
+msgid "Material, colour"
+msgstr ""
+
+#: patterns/product-swap.php:94
+msgid "$120"
+msgstr ""
+
+#: patterns/product-swap.php:124
+msgid "$240"
+msgstr ""
+
+#: patterns/product-swap.php:154
+msgid "$95"
+msgstr ""
+
+#: patterns/project-index.php
+msgctxt "Pattern title"
+msgid "Projects: index rows"
+msgstr ""
+
+#: patterns/project-index.php
+msgctxt "Pattern description"
+msgid "Numbered project rows with title, type and a small image."
+msgstr ""
+
+#: patterns/project-index.php:24
+msgid "Index"
+msgstr ""
+
+#: patterns/project-index.php:27
+msgid "Selected projects"
+msgstr ""
+
+#: patterns/project-index.php:63
+msgid "Residential — City, 2025"
+msgstr ""
+
+#: patterns/project-index.php:105
+msgid "Interior — City, 2024"
+msgstr ""
+
+#: patterns/project-index.php:147
+msgid "Cultural — City, 2023"
+msgstr ""
+
+#: patterns/saas-hero.php
+msgctxt "Pattern title"
+msgid "Hero: product with interface mock-up"
+msgstr ""
+
+#: patterns/saas-hero.php
+msgctxt "Pattern description"
+msgid "Centred headline above an interface mock-up built from HTML and CSS, with a floating notification and stat card."
+msgstr ""
+
+#: patterns/saas-hero.php:22
+msgid "New: 90-day forecast"
+msgstr ""
+
+#: patterns/saas-hero.php:28
+msgid "Your cash flow, <em>on one screen</em>."
+msgstr ""
+
+#: patterns/saas-hero.php:31
+msgid "Connect banks, invoices and collections. Know your balance before the month ends."
+msgstr ""
+
+#: patterns/saas-hero.php:36
+msgid "Start free trial"
+msgstr ""
+
+#: patterns/saas-hero.php:39
+msgid "Watch demo"
+msgstr ""
+
+#: patterns/saas-hero.php:45
+msgid "14 days free · No credit card"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Example dashboard"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Overview"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Cash flow"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Invoices"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Reports"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Balance"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Receivables"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Avg. days"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Customer A"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Customer B"
+msgstr ""
+
+#: patterns/saas-hero.php:53
+msgid "Customer C"
+msgstr ""
+
+#: patterns/saas-hero.php:58
+msgid "Invoice paid — $18,450"
+msgstr ""
+
+#: patterns/saas-hero.php:71
+msgid "days to get paid"
+msgstr ""
+
+#: patterns/service-cards.php
+msgctxt "Pattern title"
+msgid "Services: numbered cards"
+msgstr ""
+
+#: patterns/service-cards.php
+msgctxt "Pattern description"
+msgid "Cards with icon badges, outlined numbers and a lift on hover."
+msgstr ""
+
+#: patterns/service-cards.php:27
+#: patterns/services-list.php:27
+msgid "Where we can help."
+msgstr ""
+
+#: patterns/service-cards.php:35
+#: patterns/services-list.php:30
+msgid "Four practice areas, one senior team. Every engagement is led by a partner from day one."
+msgstr ""
+
+#: patterns/service-cards.php:59
+#: patterns/services-list.php:63
+msgid "Growth strategy"
+msgstr ""
+
+#: patterns/service-cards.php:62
+msgid "Where to play, how to win and what to stop doing."
+msgstr ""
+
+#: patterns/service-cards.php:67
+#: patterns/service-cards.php:97
+#: patterns/service-cards.php:127
+#: patterns/service-cards.php:157
+msgid "Details"
+msgstr ""
+
+#: patterns/service-cards.php:89
+#: patterns/services-list.php:95
+msgid "Operational excellence"
+msgstr ""
+
+#: patterns/service-cards.php:92
+msgid "Leaner processes and KPIs your managers actually use."
+msgstr ""
+
+#: patterns/service-cards.php:119
+#: patterns/services-list.php:127
+msgid "Organisation design"
+msgstr ""
+
+#: patterns/service-cards.php:122
+#: patterns/services-list.php:130
+msgid "Structures, roles and decision rights that match the strategy."
+msgstr ""
+
+#: patterns/service-cards.php:149
+#: patterns/services-list.php:159
+msgid "Transformation office"
+msgstr ""
+
+#: patterns/service-cards.php:152
+msgid "A small, senior team that keeps a large programme on schedule."
+msgstr ""
+
+#: patterns/services-list.php
+msgctxt "Pattern title"
+msgid "Services: sticky title with list"
+msgstr ""
+
+#: patterns/services-list.php
+msgctxt "Pattern description"
+msgid "Large numbered service list beside a sticky introduction."
+msgstr ""
+
+#: patterns/services-list.php:35
+msgid "All services"
+msgstr ""
+
+#: patterns/services-list.php:66
+msgid "Where to play, how to win and what to stop doing. A plan built around evidence, not slogans."
+msgstr ""
+
+#: patterns/services-list.php:69
+msgid "8–12 weeks"
+msgstr ""
+
+#: patterns/services-list.php:98
+msgid "Leaner processes, clearer handovers and KPIs your managers actually use."
+msgstr ""
+
+#: patterns/services-list.php:101
+msgid "3–6 months"
+msgstr ""
+
+#: patterns/services-list.php:133
+msgid "6–10 weeks"
+msgstr ""
+
+#: patterns/services-list.php:162
+msgid "A small, senior team that keeps a large programme honest and on schedule."
+msgstr ""
+
+#: patterns/services-list.php:165
+msgid "Ongoing"
+msgstr ""
+
+#: patterns/split-image-text.php
+msgctxt "Pattern title"
+msgid "Image and text"
+msgstr ""
+
+#: patterns/split-image-text.php
+msgctxt "Pattern description"
+msgid "Image beside text with a checklist and button."
+msgstr ""
+
+#: patterns/split-image-text.php:30
+msgid "Our approach"
+msgstr ""
+
+#: patterns/split-image-text.php:41
+msgid "A partner leads every project"
+msgstr ""
+
+#: patterns/split-image-text.php:44
+msgid "Fixed scope and transparent fees"
+msgstr ""
+
+#: patterns/split-image-text.php:47
+msgid "Results measured after twelve months"
+msgstr ""
+
+#: patterns/stack-cards.php
+msgctxt "Pattern title"
+msgid "Services: sticky stacking cards"
+msgstr ""
+
+#: patterns/stack-cards.php
+msgctxt "Pattern description"
+msgid "Large cards that stack on top of each other while scrolling."
+msgstr ""
+
+#: patterns/stack-cards.php:27
+msgid "Four disciplines, one table."
+msgstr ""
+
+#: patterns/stack-cards.php:35
+msgid "Strategy, design and technology in one team."
+msgstr ""
+
+#: patterns/stack-cards.php:55
+msgid "Brand identity"
+msgstr ""
+
+#: patterns/stack-cards.php:58
+msgid "From name to logo, from typeface to tone of voice."
+msgstr ""
+
+#: patterns/stack-cards.php:66
+msgid "Logo"
+msgstr ""
+
+#: patterns/stack-cards.php:69
+msgid "Typography"
+msgstr ""
+
+#: patterns/stack-cards.php:101
+msgid "Digital experience"
+msgstr ""
+
+#: patterns/stack-cards.php:104
+msgid "Websites, product interfaces and campaign pages."
+msgstr ""
+
+#: patterns/stack-cards.php:109
+msgid "UX"
+msgstr ""
+
+#: patterns/stack-cards.php:112
+msgid "Web"
+msgstr ""
+
+#: patterns/stack-cards.php:115
+msgid "App"
+msgstr ""
+
+#: patterns/stack-cards.php:150
+msgid "Packaging that stands out on the shelf and feels good in the hand."
+msgstr ""
+
+#: patterns/stack-cards.php:158
+msgid "Label"
+msgstr ""
+
+#: patterns/stats-dark.php
+msgctxt "Pattern title"
+msgid "Numbers: dark band"
+msgstr ""
+
+#: patterns/stats-dark.php
+msgctxt "Pattern description"
+msgid "Statistics on a contrasting background."
+msgstr ""
+
+#: patterns/stats-dark.php:49
+msgid "tonnes of steel installed"
+msgstr ""
+
+#: patterns/stats-dark.php:60
+msgid "certified quality system"
+msgstr ""
+
+#: patterns/stats.php
+msgctxt "Pattern title"
+msgid "Numbers: four statistics"
+msgstr ""
+
+#: patterns/stats.php
+msgctxt "Pattern description"
+msgid "Four large numbers with labels and hairlines."
+msgstr ""
+
+#: patterns/tabs-sectors.php
+msgctxt "Pattern title"
+msgid "Tabs: image and text panels"
+msgstr ""
+
+#: patterns/tabs-sectors.php
+msgctxt "Pattern description"
+msgid "Accessible tabs; each panel has an image, a heading, text and a checklist. Without JavaScript the panels simply stack."
+msgstr ""
+
+#: patterns/tabs-sectors.php:24
+msgid "Sectors"
+msgstr ""
+
+#: patterns/tabs-sectors.php:27
+msgid "We speak your industry’s language."
+msgstr ""
+
+#: patterns/tabs-sectors.php:45
+#: patterns/tabs-sectors.php:60
+msgid "Manufacturing"
+msgstr ""
+
+#: patterns/tabs-sectors.php:63
+msgid "From line efficiency to supply planning."
+msgstr ""
+
+#: patterns/tabs-sectors.php:66
+msgid "A performance board that plant managers read in five minutes at the start of every shift."
+msgstr ""
+
+#: patterns/tabs-sectors.php:71
+msgid "OEE and loss analysis"
+msgstr ""
+
+#: patterns/tabs-sectors.php:74
+msgid "S&OP process"
+msgstr ""
+
+#: patterns/tabs-sectors.php:77
+msgid "Maintenance routines"
+msgstr ""
+
+#: patterns/tabs-sectors.php:93
+#: patterns/tabs-sectors.php:108
+msgid "Retail"
+msgstr ""
+
+#: patterns/tabs-sectors.php:111
+msgid "Store, channel and category profitability."
+msgstr ""
+
+#: patterns/tabs-sectors.php:114
+msgid "Price, promotion and stock decisions brought together in one weekly meeting."
+msgstr ""
+
+#: patterns/tabs-sectors.php:119
+msgid "Category management"
+msgstr ""
+
+#: patterns/tabs-sectors.php:122
+msgid "Promotion effectiveness"
+msgstr ""
+
+#: patterns/tabs-sectors.php:125
+msgid "Store performance model"
+msgstr ""
+
+#: patterns/tabs-sectors.php:141
+#: patterns/tabs-sectors.php:156
+msgid "Energy"
+msgstr ""
+
+#: patterns/tabs-sectors.php:159
+msgid "Clear governance for long-term investments."
+msgstr ""
+
+#: patterns/tabs-sectors.php:162
+msgid "Project portfolios managed by schedule, risk and return in one table."
+msgstr ""
+
+#: patterns/tabs-sectors.php:167
+msgid "Portfolio prioritisation"
+msgstr ""
+
+#: patterns/tabs-sectors.php:170
+msgid "Project management office"
+msgstr ""
+
+#: patterns/tabs-sectors.php:173
+msgid "Investment committee"
+msgstr ""
+
+#: patterns/team-grid.php
+msgctxt "Pattern title"
+msgid "Team: portrait grid"
+msgstr ""
+
+#: patterns/team-grid.php
+msgctxt "Pattern description"
+msgid "Four portraits with names and roles."
+msgstr ""
+
+#: patterns/team-grid.php:24
+#: patterns/team-hover.php:24
+msgid "People"
+msgstr ""
+
+#: patterns/team-grid.php:27
+#: patterns/team-hover.php:27
+msgid "The team you will work with."
+msgstr ""
+
+#: patterns/team-grid.php:35
+msgid "No hand-offs to juniors after the pitch. These are the people in the room."
+msgstr ""
+
+#: patterns/team-grid.php:48
+#: patterns/team-grid.php:62
+#: patterns/team-grid.php:76
+#: patterns/team-grid.php:90
+#: patterns/team-hover.php:48
+#: patterns/team-hover.php:62
+#: patterns/team-hover.php:76
+#: patterns/team-hover.php:90
+msgid "Portrait placeholder"
+msgstr ""
+
+#: patterns/team-grid.php:51
+#: patterns/team-grid.php:65
+#: patterns/team-grid.php:79
+#: patterns/team-grid.php:93
+#: patterns/team-hover.php:51
+#: patterns/team-hover.php:65
+#: patterns/team-hover.php:79
+#: patterns/team-hover.php:93
+#: patterns/testimonials-carousel.php:63
+#: patterns/testimonials-carousel.php:98
+#: patterns/testimonials-carousel.php:133
+#: patterns/testimonials-carousel.php:168
+#: patterns/testimonials-grid.php:35
+#: patterns/testimonials-grid.php:54
+#: patterns/testimonials-grid.php:73
+msgid "Name Surname"
+msgstr ""
+
+#: patterns/team-grid.php:54
+#: patterns/team-hover.php:54
+msgid "Managing partner"
+msgstr ""
+
+#: patterns/team-grid.php:68
+#: patterns/team-hover.php:68
+msgid "Partner, operations"
+msgstr ""
+
+#: patterns/team-grid.php:82
+#: patterns/team-hover.php:82
+msgid "Principal, finance"
+msgstr ""
+
+#: patterns/team-grid.php:96
+#: patterns/team-hover.php:96
+msgid "Senior consultant"
+msgstr ""
+
+#: patterns/team-hover.php
+msgctxt "Pattern title"
+msgid "Team: portraits with hover details"
+msgstr ""
+
+#: patterns/team-hover.php
+msgctxt "Pattern description"
+msgid "Portrait grid; a caption slides up on hover."
+msgstr ""
+
+#: patterns/team-hover.php:35
+msgid "No hand-offs to juniors after the pitch."
+msgstr ""
+
+#: patterns/team-hover.php:48
+msgid "18 years · Retail, logistics"
+msgstr ""
+
+#: patterns/team-hover.php:62
+msgid "15 years · Manufacturing"
+msgstr ""
+
+#: patterns/team-hover.php:76
+msgid "12 years · Insurance"
+msgstr ""
+
+#: patterns/team-hover.php:90
+msgid "20 years · Family business"
+msgstr ""
+
+#: patterns/template-home.php
+msgctxt "Pattern title"
+msgid "Blog index"
+msgstr ""
+
+#: patterns/template-home.php
+msgctxt "Pattern description"
+msgid "Layout of the posts page."
+msgstr ""
+
+#: patterns/template-home.php:21
+msgid "Notes, essays and news from the team."
+msgstr ""
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern title"
+msgid "Testimonial: large statement"
+msgstr ""
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern description"
+msgid "One large quote with attribution."
+msgstr ""
+
+#: patterns/testimonial-large.php:22
+msgid "Client voice"
+msgstr ""
+
+#: patterns/testimonial-large.php:35
+#: patterns/testimonials-carousel.php:161
+msgid "They spent the first two weeks listening. By the end of the quarter our planning meeting took forty minutes instead of a day."
+msgstr ""
+
+#: patterns/testimonial-large.php:37
+msgid "Name Surname, COO — Company name"
+msgstr ""
+
+#: patterns/testimonials-carousel.php
+msgctxt "Pattern title"
+msgid "Testimonials: carousel"
+msgstr ""
+
+#: patterns/testimonials-carousel.php
+msgctxt "Pattern description"
+msgid "Swipeable testimonial cards with keyboard-accessible arrows and autoplay that pauses on hover."
+msgstr ""
+
+#: patterns/testimonials-carousel.php:24
+#: patterns/testimonials-grid.php:20
+msgid "Reviews"
+msgstr ""
+
+#: patterns/testimonials-carousel.php:27
+#: patterns/testimonials-grid.php:23
+msgid "What clients say after the invoice."
+msgstr ""
+
+#: patterns/testimonials-carousel.php:56
+#: patterns/testimonials-grid.php:30
+msgid "Clear, calm and remarkably practical. The plan is still on our wall a year later."
+msgstr ""
+
+#: patterns/testimonials-carousel.php:66
+#: patterns/testimonials-grid.php:38
+msgid "CEO, Company"
+msgstr ""
+
+#: patterns/testimonials-carousel.php:91
+#: patterns/testimonials-grid.php:49
+msgid "They challenged our assumptions without ever making it personal."
+msgstr ""
+
+#: patterns/testimonials-carousel.php:101
+#: patterns/testimonials-grid.php:57
+msgid "Founder, Company"
+msgstr ""
+
+#: patterns/testimonials-carousel.php:126
+#: patterns/testimonials-grid.php:68
+msgid "The first consultants our plant managers asked to keep."
+msgstr ""
+
+#: patterns/testimonials-carousel.php:136
+#: patterns/testimonials-grid.php:76
+msgid "Operations director, Company"
+msgstr ""
+
+#: patterns/testimonials-carousel.php:171
+msgid "COO, Company"
+msgstr ""
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern title"
+msgid "Testimonials: three cards"
+msgstr ""
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern description"
+msgid "Three testimonial cards."
+msgstr ""
+
+#: patterns/wipe-split.php
+msgctxt "Pattern title"
+msgid "Image wipe with text"
+msgstr ""
+
+#: patterns/wipe-split.php
+msgctxt "Pattern description"
+msgid "A large image that wipes open beside a heading, text and a fact list."
+msgstr ""
+
+#: patterns/wipe-split.php:35
+msgid "Featured — 001"
+msgstr ""
+
+#: patterns/wipe-split.php:38
+msgid "Project name, City"
+msgstr ""
+
+#: patterns/wipe-split.php:41
+msgid "Two short sentences about the idea, the site and the materials."
+msgstr ""
+
+#: patterns/wipe-split.php:46
+msgid "Year — 2025"
+msgstr ""
+
+#: patterns/wipe-split.php:49
+msgid "Area — 240 m²"
+msgstr ""
+
+#: patterns/wipe-split.php:52
+msgid "Material — Stone, lime, chestnut"
+msgstr ""
+
+#: patterns/wipe-split.php:59
+msgid "View project"
+msgstr ""
+
+#: theme.json
+msgctxt "Style variation name"
+msgid "Doruva"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Line"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "On accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "8"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "Extra small"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "2X large"
+msgstr ""
+
+#: theme.json
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/civil.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/mevsimlik.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Hanken Grotesk"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Instrument Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Hanken Grotesk (labels)"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header: centered masthead"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header: with info bar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header: minimal"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header: transparent over the hero"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer: large statement"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer: minimal"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer: mega"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Landing page (no title, full width)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with wide content"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post with large featured image"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Style variation name"
+msgid "Aheste"
+msgstr ""
+
+#: styles/aheste.json
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Linen"
+msgstr ""
+
+#: styles/aheste.json
+#: styles/civil.json
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Sage tint"
+msgstr ""
+
+#: styles/aheste.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Stone"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Olive"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Olive light"
+msgstr ""
+
+#: styles/aheste.json
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/cira.json
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/kerte.json
+#: styles/mesnet.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Hairline"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "On olive"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Pine"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Night pine"
+msgstr ""
+
+#: styles/aheste.json
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Apricot"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Apricot ink"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Color name"
+msgid "Apricot light"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Gradient name"
+msgid "Aegean morning"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Gradient name"
+msgid "Pine dusk"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Duotone name"
+msgid "Pine and linen"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Font family name"
+msgid "Fraunces"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Font family name"
+msgid "Figtree"
+msgstr ""
+
+#: styles/aheste.json
+msgctxt "Font family name"
+msgid "Figtree (labels)"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Style variation name"
+msgid "Argaç"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Raw cloth"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Gauze"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Hemp"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Soot ink"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Plum dye"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Plum wash"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "On plum"
+msgstr ""
+
+#: styles/argac.json
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Charcoal"
+msgstr ""
+
+#: styles/argac.json
+#: styles/ayar.json
+#: styles/hamle.json
+#: styles/kerte.json
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Night"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Buckthorn yellow"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Color name"
+msgid "Sand"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Gradient name"
+msgid "Selvedge (raw cloth to hemp)"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Gradient name"
+msgid "Dye bath (plum into charcoal)"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Gradient name"
+msgid "Atelier lamp on charcoal"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Gradient name"
+msgid "Buckthorn light"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Duotone name"
+msgid "Ink and raw cloth"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Duotone name"
+msgid "Plum and raw cloth"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Font family name"
+msgid "Gloock"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Font family name"
+msgid "Jost"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Font family name"
+msgid "Jost (labels)"
+msgstr ""
+
+#: styles/argac.json
+msgctxt "Font family name"
+msgid "Jost (figures)"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Style variation name"
+msgid "Ayar"
+msgstr ""
+
+#: styles/ayar.json
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Chalk"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Screen"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Sage"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Forest ink"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Moss"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Ayar green"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Mint wash"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "On green"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Forest night"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Mint"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Lichen"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Color name"
+msgid "Now"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Gradient name"
+msgid "Dawn (forest night into deep emerald)"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Gradient name"
+msgid "Mint glow on forest night"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Gradient name"
+msgid "Chalk to sage"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Gradient name"
+msgid "Screen light"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Duotone name"
+msgid "Forest ink and chalk"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Duotone name"
+msgid "Ayar green and chalk"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Font family name"
+msgid "Funnel Display"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Font family name"
+msgid "Funnel Sans"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Font family name"
+msgid "Martian Mono (labels)"
+msgstr ""
+
+#: styles/ayar.json
+msgctxt "Font family name"
+msgid "Martian Mono"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Style variation name"
+msgid "Çıra"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Tahini"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Menu paper"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Flour"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Dusk apricot"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Soot"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Tobacco"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Pepper"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Pepper wash"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Samphire"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "On pepper"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Aubergine night"
+msgstr ""
+
+#: styles/cira.json
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Midnight"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Ember"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Color name"
+msgid "Smoke"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Gradient name"
+msgid "Dusk (tahini to aubergine)"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Gradient name"
+msgid "Lamp light on aubergine"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Gradient name"
+msgid "Ember glow"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Gradient name"
+msgid "Menu paper"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Duotone name"
+msgid "Soot and tahini"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Duotone name"
+msgid "Night and ember"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Font family name"
+msgid "Young Serif"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Font family name"
+msgid "Karla"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Font family name"
+msgid "Karla (labels)"
+msgstr ""
+
+#: styles/cira.json
+msgctxt "Font family name"
+msgid "Karla (figures)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Style variation name"
+msgid "Cıvıl"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Blush mist"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Navy ink"
+msgstr ""
+
+#: styles/civil.json
+#: styles/kerte.json
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Slate"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Kordon rose"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Blush"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Lavender line"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Night navy"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Footer navy"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Lavender grey"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Peach tint"
+msgstr ""
+
+#: styles/civil.json
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Mist"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Peach tint (legacy slug)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Blush (legacy slug)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Mist (legacy slug)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Lavender tint (legacy slug)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Apricot tint (legacy slug)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Success green"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Color name"
+msgid "Rose on navy"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Gradient name"
+msgid "Kordon (signature, for white text)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Gradient name"
+msgid "Kordon bright (shapes only)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Gradient name"
+msgid "Kordon mist (soft band)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Gradient name"
+msgid "Night navy"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Duotone name"
+msgid "Navy and white"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Duotone name"
+msgid "Rose and peach"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Font family name"
+msgid "Plus Jakarta Sans"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Font family name"
+msgid "DM Sans"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Font family name"
+msgid "Plus Jakarta Sans (labels)"
+msgstr ""
+
+#: styles/civil.json
+msgctxt "Font family name"
+msgid "System mono"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Style variation name"
+msgid "Hamle"
+msgstr ""
+
+#: styles/hamle.json
+#: styles/pus.json
+#: styles/revak.json
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Studio white"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Paper dark"
+msgstr ""
+
+#: styles/hamle.json
+#: styles/pus.json
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Graphite"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Ultra"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Ultra light"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "On ultra"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Pitch"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Hamle lime"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Lime"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Lime ink"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Color name"
+msgid "Ultra on dark"
+msgstr ""
+
+#: styles/hamle.json
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Graphite on dark"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Gradient name"
+msgid "Night with ultra glow"
+msgstr ""
+
+#: styles/hamle.json
+#: styles/mevsimlik.json
+msgctxt "Gradient name"
+msgid "Paper"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Gradient name"
+msgid "Lime to ultra"
+msgstr ""
+
+#: styles/hamle.json
+#: styles/hasiye.json
+#: styles/mevsimlik.json
+msgctxt "Duotone name"
+msgid "Ink and paper"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Duotone name"
+msgid "Ink and lime"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Font family name"
+msgid "Bricolage Grotesque"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Font family name"
+msgid "Bricolage Grotesque (text)"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Font family name"
+msgid "DM Mono"
+msgstr ""
+
+#: styles/hamle.json
+msgctxt "Font family name"
+msgid "DM Mono (data)"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Style variation name"
+msgid "Haşiye"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Newsprint"
+msgstr ""
+
+#: styles/hasiye.json
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Paper white"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Proof grey"
+msgstr ""
+
+#: styles/hasiye.json
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Pencil"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Teksir violet"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Violet wash"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "On violet"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Night press"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Ink black"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Violet on dark"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Teksir bright"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Section: Deneme (brick)"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Section: Kent (sea)"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Section: Söyleşi (mustard)"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Section: Mutfak (olive)"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Color name"
+msgid "Section: Tasarım (indigo)"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Gradient name"
+msgid "Newsprint"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Gradient name"
+msgid "Night press"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Font family name"
+msgid "Noto Serif Display"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Font family name"
+msgid "Faustina"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Font family name"
+msgid "Schibsted Grotesk"
+msgstr ""
+
+#: styles/hasiye.json
+msgctxt "Font family name"
+msgid "Schibsted Grotesk (figures)"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Style variation name"
+msgid "Kerte"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Petrol tint"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Petrol"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Petrol light"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "On petrol"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Deep petrol"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Amber"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Color name"
+msgid "Amber ink"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Gradient name"
+msgid "Blue hour"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Gradient name"
+msgid "Mist fade"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Duotone name"
+msgid "Petrol"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Font family name"
+msgid "Newsreader"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Font family name"
+msgid "Geist"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Font family name"
+msgid "Geist Mono"
+msgstr ""
+
+#: styles/kerte.json
+msgctxt "Font family name"
+msgid "Geist Mono (data)"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Style variation name"
+msgid "Mesnet"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Concrete"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Drawing white"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Steel light"
+msgstr ""
+
+#: styles/mesnet.json
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Graphite ink"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Graphite grey"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Steel blue"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Steel blue light"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "On steel blue"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Night shift"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Graphite black"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Signal on dark"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Safety orange"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Signal ink"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Signal light"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Color name"
+msgid "Blueprint"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Gradient name"
+msgid "Concrete"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Gradient name"
+msgid "Night shift"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Duotone name"
+msgid "Graphite and concrete"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Font family name"
+msgid "Archivo Condensed"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Font family name"
+msgid "Archivo"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Font family name"
+msgid "JetBrains Mono"
+msgstr ""
+
+#: styles/mesnet.json
+msgctxt "Font family name"
+msgid "JetBrains Mono (data)"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Style variation name"
+msgid "Mevsimlik"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Notebook paper"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Clean page"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Kraft light"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Kraft"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Fountain-pen ink"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Indigo (çivit)"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Indigo wash"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Ruled line"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "On indigo"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Red pen"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Highlighter"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Night blue"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Lamp light"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Series: Zeytin Yılı (olive)"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Series: Kasaba Notları (indigo)"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Series: Mutfak Defteri (pomegranate)"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Color name"
+msgid "Series: Yürüyüş Defteri (sea)"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Gradient name"
+msgid "Evening"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Font family name"
+msgid "Alegreya"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Font family name"
+msgid "Alegreya Sans"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Font family name"
+msgid "Caveat"
+msgstr ""
+
+#: styles/mevsimlik.json
+msgctxt "Font family name"
+msgid "Alegreya Sans (figures)"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Style variation name"
+msgid "Pus"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Sheet"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Fog"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Haze"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Darkroom"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Pearl"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Silver"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Chinagraph"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Color name"
+msgid "Safelight"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Gradient name"
+msgid "Haze: paper into darkroom"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Gradient name"
+msgid "Haze: darkroom into paper"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Gradient name"
+msgid "Paper to fog"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Gradient name"
+msgid "Darkroom with a safelight glow"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Duotone name"
+msgid "Graphite and paper"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Duotone name"
+msgid "Night and pearl"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Font family name"
+msgid "Host Grotesk"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Font family name"
+msgid "Host Grotesk (text)"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Font family name"
+msgid "Fragment Mono (captions)"
+msgstr ""
+
+#: styles/pus.json
+msgctxt "Font family name"
+msgid "Fragment Mono"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Style variation name"
+msgid "Revak"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Lime plaster"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Travertine"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Oxide"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Oxide wash"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "On oxide"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Basalt"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Night basalt"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Color name"
+msgid "Oxide on dark"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Gradient name"
+msgid "Plaster to travertine"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Gradient name"
+msgid "Basalt"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Gradient name"
+msgid "Daylight on plaster"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Duotone name"
+msgid "Charcoal and plaster"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Duotone name"
+msgid "Basalt and travertine"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Font family name"
+msgid "Spectral"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Font family name"
+msgid "Albert Sans"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Font family name"
+msgid "Albert Sans (labels)"
+msgstr ""
+
+#: styles/revak.json
+msgctxt "Font family name"
+msgid "Spectral (figures)"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Style variation name"
+msgid "Zıvana"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Walnut ink"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Walnut"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Walnut light"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "On walnut"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Smoked walnut"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Charred oak"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Oak"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Clay ink"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Clay light"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Color name"
+msgid "Clay"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Gradient name"
+msgid "Afternoon"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Gradient name"
+msgid "Walnut dusk"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Duotone name"
+msgid "Walnut and paper"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Font family name"
+msgid "Brygada 1918"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Font family name"
+msgid "Instrument Sans"
+msgstr ""
+
+#: styles/zivana.json
+msgctxt "Font family name"
+msgid "Instrument Sans (labels)"
+msgstr ""

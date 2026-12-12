@@ -1,0 +1,408 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Ayar",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Chalk",
+                    "color": "#F2F4F0"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Screen",
+                    "color": "#FBFCFA"
+                },
+                {
+                    "slug": "tint",
+                    "name": "Sage",
+                    "color": "#E4EBE5"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Forest ink",
+                    "color": "#0E1A17"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Moss",
+                    "color": "#4B5A55"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Ayar green",
+                    "color": "#0A7556"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Mint wash",
+                    "color": "#D3EDE1"
+                },
+                {
+                    "slug": "line",
+                    "name": "Hairline",
+                    "color": "#D2DBD4"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "On green",
+                    "color": "#FFFFFF"
+                },
+                {
+                    "slug": "deep",
+                    "name": "Forest night",
+                    "color": "#0C1F1A"
+                },
+                {
+                    "slug": "abyss",
+                    "name": "Night",
+                    "color": "#07120F"
+                },
+                {
+                    "slug": "glow",
+                    "name": "Mint",
+                    "color": "#74F0BE"
+                },
+                {
+                    "slug": "muted-dark",
+                    "name": "Lichen",
+                    "color": "#A9BDB5"
+                },
+                {
+                    "slug": "signal",
+                    "name": "Now",
+                    "color": "#FF5B35"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "dawn",
+                    "name": "Dawn (forest night into deep emerald)",
+                    "gradient": "linear-gradient(160deg, #0C1F1A 0%, #0B3B2E 70%, #0E4A39 100%)"
+                },
+                {
+                    "slug": "mint-glow",
+                    "name": "Mint glow on forest night",
+                    "gradient": "radial-gradient(70% 80% at 85% 0%, #1A3F33 0%, #0C1F1A 55%, #07120F 100%)"
+                },
+                {
+                    "slug": "sage-fade",
+                    "name": "Chalk to sage",
+                    "gradient": "linear-gradient(180deg, #F2F4F0 0%, #E4EBE5 100%)"
+                },
+                {
+                    "slug": "screen",
+                    "name": "Screen light",
+                    "gradient": "linear-gradient(180deg, #FBFCFA 0%, #F2F4F0 100%)"
+                }
+            ],
+            "duotone": [
+                {
+                    "slug": "forest-chalk",
+                    "name": "Forest ink and chalk",
+                    "colors": [
+                        "#0E1A17",
+                        "#F2F4F0"
+                    ]
+                },
+                {
+                    "slug": "green-chalk",
+                    "name": "Ayar green and chalk",
+                    "colors": [
+                        "#0A3B2E",
+                        "#E4F5EC"
+                    ]
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "720px",
+            "wideSize": "1280px"
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "x-small",
+                    "name": "Extra small",
+                    "size": "0.8125rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "0.9375rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.0625rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "1.375rem",
+                    "fluid": {
+                        "min": "1.1875rem",
+                        "max": "1.375rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "name": "Extra large",
+                    "size": "2.875rem",
+                    "fluid": {
+                        "min": "2rem",
+                        "max": "2.875rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "2X large",
+                    "size": "4.5rem",
+                    "fluid": {
+                        "min": "2.5rem",
+                        "max": "4.5rem"
+                    }
+                },
+                {
+                    "slug": "display",
+                    "name": "Display",
+                    "size": "6rem",
+                    "fluid": {
+                        "min": "3rem",
+                        "max": "6rem"
+                    }
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Funnel Display",
+                    "fontFamily": "\"Funnel Display\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Funnel Display",
+                            "fontStyle": "normal",
+                            "fontWeight": "300 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/funnel-display.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "Funnel Sans",
+                    "fontFamily": "\"Funnel Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Funnel Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "300 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/funnel-sans.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Funnel Sans",
+                            "fontStyle": "italic",
+                            "fontWeight": "300 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/funnel-sans-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "label",
+                    "name": "Martian Mono (labels)",
+                    "fontFamily": "\"Martian Mono\", ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Martian Mono",
+                            "fontStyle": "normal",
+                            "fontWeight": "400 500",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/martian-mono.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "mono",
+                    "name": "Martian Mono",
+                    "fontFamily": "\"Martian Mono\", ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "small": "6px",
+                "medium": "10px",
+                "large": "20px",
+                "button": "10px",
+                "card": "14px"
+            },
+            "heading": {
+                "weight": "600",
+                "tracking": "-0.025em",
+                "leading": "1.04"
+            },
+            "label": {
+                "tracking": "0.06em",
+                "transform": "uppercase",
+                "size": "0.75rem",
+                "weight": "500"
+            },
+            "doruva": {
+                "variation": "ayar",
+                "eyebrowRule": "0px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.6",
+            "fontWeight": "400"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--contrast)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "600"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "lineHeight": "1.02",
+                    "letterSpacing": "-0.03em",
+                    "fontWeight": "600"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "lineHeight": "1.06",
+                    "letterSpacing": "-0.025em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem)",
+                    "lineHeight": "1.2",
+                    "letterSpacing": "-0.015em"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontSize": "1rem",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--contrast)",
+                    "text": "var(--wp--preset--color--surface)"
+                },
+                "border": {
+                    "radius": "10px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "0.85em",
+                        "bottom": "0.85em",
+                        "left": "1.35em",
+                        "right": "1.35em"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "fontSize": "0.9375rem",
+                    "letterSpacing": "0",
+                    "textTransform": "none"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--accent)",
+                        "text": "var(--wp--preset--color--on-accent)"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/navigation": {
+                "typography": {
+                    "fontSize": "0.9375rem",
+                    "fontWeight": "500",
+                    "letterSpacing": "0",
+                    "textTransform": "none"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--wp--preset--color--accent)",
+                        "width": "3px",
+                        "style": "solid"
+                    }
+                }
+            },
+            "core/post-terms": {
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--muted)"
+                        }
+                    }
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "text": "var(--wp--preset--color--line)"
+                }
+            }
+        }
+    }
+}

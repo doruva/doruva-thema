@@ -1,0 +1,399 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Revak",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Lime plaster",
+                    "color": "#F2EFE9"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Paper",
+                    "color": "#FAF8F4"
+                },
+                {
+                    "slug": "tint",
+                    "name": "Travertine",
+                    "color": "#E6E1D7"
+                },
+                {
+                    "slug": "stone",
+                    "name": "Stone",
+                    "color": "#CFC7B8"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Charcoal",
+                    "color": "#1F1E1B"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Graphite",
+                    "color": "#5E5A52"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Oxide",
+                    "color": "#9A4B35"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Oxide wash",
+                    "color": "#EBD9CF"
+                },
+                {
+                    "slug": "line",
+                    "name": "Hairline",
+                    "color": "#D9D3C7"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "On oxide",
+                    "color": "#FFFFFF"
+                },
+                {
+                    "slug": "deep",
+                    "name": "Basalt",
+                    "color": "#262421"
+                },
+                {
+                    "slug": "abyss",
+                    "name": "Night basalt",
+                    "color": "#1A1917"
+                },
+                {
+                    "slug": "glow",
+                    "name": "Oxide on dark",
+                    "color": "#D99A82"
+                },
+                {
+                    "slug": "muted-dark",
+                    "name": "Graphite on dark",
+                    "color": "#A9A397"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "plaster-travertine",
+                    "name": "Plaster to travertine",
+                    "gradient": "linear-gradient(180deg, #F2EFE9 0%, #E6E1D7 100%)"
+                },
+                {
+                    "slug": "basalt",
+                    "name": "Basalt",
+                    "gradient": "radial-gradient(120% 90% at 20% 0%, #34312C 0%, #262421 50%, #1A1917 100%)"
+                },
+                {
+                    "slug": "daylight",
+                    "name": "Daylight on plaster",
+                    "gradient": "linear-gradient(115deg, #FAF8F4 0%, #F2EFE9 45%, #E6E1D7 100%)"
+                }
+            ],
+            "duotone": [
+                {
+                    "slug": "charcoal-plaster",
+                    "name": "Charcoal and plaster",
+                    "colors": [
+                        "#1F1E1B",
+                        "#F2EFE9"
+                    ]
+                },
+                {
+                    "slug": "basalt-travertine",
+                    "name": "Basalt and travertine",
+                    "colors": [
+                        "#262421",
+                        "#E6E1D7"
+                    ]
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "680px",
+            "wideSize": "1360px"
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "x-small",
+                    "name": "Extra small",
+                    "size": "0.8125rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "0.9375rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.0625rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "1.5rem",
+                    "fluid": {
+                        "min": "1.25rem",
+                        "max": "1.5rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "name": "Extra large",
+                    "size": "3.25rem",
+                    "fluid": {
+                        "min": "2.125rem",
+                        "max": "3.25rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "2X large",
+                    "size": "5rem",
+                    "fluid": {
+                        "min": "2.75rem",
+                        "max": "5rem"
+                    }
+                },
+                {
+                    "slug": "display",
+                    "name": "Display",
+                    "size": "8rem",
+                    "fluid": {
+                        "min": "3.25rem",
+                        "max": "8rem"
+                    }
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Spectral",
+                    "fontFamily": "Spectral, \"Iowan Old Style\", Georgia, serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Spectral",
+                            "fontStyle": "normal",
+                            "fontWeight": "200",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/spectral-200.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Spectral",
+                            "fontStyle": "normal",
+                            "fontWeight": "300",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/spectral-300.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Spectral",
+                            "fontStyle": "italic",
+                            "fontWeight": "300",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/spectral-300-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "Albert Sans",
+                    "fontFamily": "\"Albert Sans\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Albert Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "300 700",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/albert-sans.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "label",
+                    "name": "Albert Sans (labels)",
+                    "fontFamily": "\"Albert Sans\", ui-sans-serif, system-ui, sans-serif"
+                },
+                {
+                    "slug": "mono",
+                    "name": "Spectral (figures)",
+                    "fontFamily": "Spectral, Georgia, serif"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "small": "0px",
+                "medium": "0px",
+                "large": "0px",
+                "button": "0px",
+                "card": "0px"
+            },
+            "heading": {
+                "weight": "300",
+                "tracking": "-0.01em",
+                "leading": "1.08"
+            },
+            "label": {
+                "tracking": "0.14em",
+                "transform": "uppercase",
+                "size": "0.6875rem",
+                "weight": "500"
+            },
+            "doruva": {
+                "variation": "revak",
+                "eyebrowRule": "0px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.65",
+            "fontWeight": "400"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--contrast)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--accent)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "300"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "lineHeight": "1.02",
+                    "letterSpacing": "-0.02em",
+                    "fontWeight": "200"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "lineHeight": "1.08",
+                    "letterSpacing": "-0.015em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.375rem, 1.15rem + 0.6vw, 1.75rem)",
+                    "lineHeight": "1.2",
+                    "letterSpacing": "-0.005em"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontSize": "1rem",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "600",
+                    "letterSpacing": "0"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--contrast)",
+                    "text": "var(--wp--preset--color--base)"
+                },
+                "border": {
+                    "radius": "0px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "0.95em",
+                        "bottom": "0.95em",
+                        "left": "1.6em",
+                        "right": "1.6em"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--body)",
+                    "fontWeight": "500",
+                    "fontSize": "0.8125rem",
+                    "letterSpacing": "0.12em",
+                    "textTransform": "uppercase"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--accent)",
+                        "text": "var(--wp--preset--color--on-accent)"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/navigation": {
+                "typography": {
+                    "fontSize": "0.9375rem",
+                    "fontWeight": "400"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--wp--preset--color--accent)",
+                        "width": "1px",
+                        "style": "solid"
+                    }
+                }
+            },
+            "core/post-terms": {
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--muted)"
+                        }
+                    }
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "text": "var(--wp--preset--color--line)"
+                }
+            }
+        }
+    }
+}

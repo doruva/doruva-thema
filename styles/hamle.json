@@ -1,0 +1,115 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Hamle",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Paper", "color": "#F4F3EE" },
+				{ "slug": "surface", "name": "Studio white", "color": "#FBFAF7" },
+				{ "slug": "tint", "name": "Paper dark", "color": "#E7E5DD" },
+				{ "slug": "contrast", "name": "Ink", "color": "#0E0D12" },
+				{ "slug": "muted", "name": "Graphite", "color": "#55535C" },
+				{ "slug": "accent", "name": "Ultra", "color": "#4B36F0" },
+				{ "slug": "accent-soft", "name": "Ultra light", "color": "#E6E2FF" },
+				{ "slug": "line", "name": "Hairline", "color": "#D3D0C6" },
+				{ "slug": "on-accent", "name": "On ultra", "color": "#FFFFFF" },
+				{ "slug": "deep", "name": "Night", "color": "#121119" },
+				{ "slug": "abyss", "name": "Pitch", "color": "#08070C" },
+				{ "slug": "glow", "name": "Hamle lime", "color": "#C8F031" },
+				{ "slug": "signal", "name": "Lime", "color": "#C8F031" },
+				{ "slug": "signal-ink", "name": "Lime ink", "color": "#4A6200" },
+				{ "slug": "ultra-glow", "name": "Ultra on dark", "color": "#A99BFF" },
+				{ "slug": "muted-dark", "name": "Graphite on dark", "color": "#A6A3AE" }
+			],
+			"gradients": [
+				{ "slug": "night-ultra", "name": "Night with ultra glow", "gradient": "radial-gradient(120% 90% at 85% 0%, #2A1F7A 0%, #121119 55%, #08070C 100%)" },
+				{ "slug": "paper", "name": "Paper", "gradient": "linear-gradient(180deg, #F4F3EE 0%, #E7E5DD 100%)" },
+				{ "slug": "lime-ultra", "name": "Lime to ultra", "gradient": "linear-gradient(120deg, #C8F031 0%, #C8F031 45%, #4B36F0 45%, #4B36F0 100%)" }
+			],
+			"duotone": [
+				{ "slug": "ink-paper", "name": "Ink and paper", "colors": [ "#0E0D12", "#F4F3EE" ] },
+				{ "slug": "ink-lime", "name": "Ink and lime", "colors": [ "#0E0D12", "#C8F031" ] }
+			]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1440px"
+		},
+		"typography": {
+			"fontSizes": [
+				{ "slug": "x-small", "name": "Extra small", "size": "0.8125rem", "fluid": false },
+				{ "slug": "small", "name": "Small", "size": "0.9375rem", "fluid": false },
+				{ "slug": "medium", "name": "Medium", "size": "1.0625rem", "fluid": false },
+				{ "slug": "large", "name": "Large", "size": "1.375rem", "fluid": { "min": "1.1875rem", "max": "1.375rem" } },
+				{ "slug": "x-large", "name": "Extra large", "size": "4rem", "fluid": { "min": "2.375rem", "max": "4rem" } },
+				{ "slug": "xx-large", "name": "2X large", "size": "6.5rem", "fluid": { "min": "3rem", "max": "6.5rem" } },
+				{ "slug": "display", "name": "Display", "size": "11rem", "fluid": { "min": "3.5rem", "max": "11rem" } }
+			],
+			"fontFamilies": [
+				{
+					"slug": "heading",
+					"name": "Bricolage Grotesque",
+					"fontFamily": "\"Bricolage Grotesque\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Bricolage Grotesque", "fontStyle": "normal", "fontWeight": "200 800", "fontStretch": "75% 100%", "fontDisplay": "swap", "src": [ "file:./assets/fonts/bricolage-grotesque.woff2" ] }
+					]
+				},
+				{
+					"slug": "body",
+					"name": "Bricolage Grotesque (text)",
+					"fontFamily": "\"Bricolage Grotesque\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+				},
+				{
+					"slug": "label",
+					"name": "DM Mono",
+					"fontFamily": "\"DM Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+					"fontFace": [
+						{ "fontFamily": "DM Mono", "fontStyle": "normal", "fontWeight": "400", "fontDisplay": "swap", "src": [ "file:./assets/fonts/dm-mono-400.woff2" ] },
+						{ "fontFamily": "DM Mono", "fontStyle": "normal", "fontWeight": "500", "fontDisplay": "swap", "src": [ "file:./assets/fonts/dm-mono-500.woff2" ] }
+					]
+				},
+				{
+					"slug": "mono",
+					"name": "DM Mono (data)",
+					"fontFamily": "\"DM Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+				}
+			]
+		},
+		"custom": {
+			"radius": { "small": "4px", "medium": "8px", "large": "14px", "button": "999px", "card": "6px" },
+			"heading": { "weight": "760", "tracking": "-0.035em", "leading": "0.92" },
+			"label": { "tracking": "0.02em", "transform": "uppercase", "size": "0.75rem", "weight": "500" },
+			"doruva": { "variation": "hamle", "eyebrowRule": "0px" }
+		}
+	},
+	"styles": {
+		"color": { "background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)" },
+		"typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.6", "fontWeight": "400" },
+		"elements": {
+			"link": {
+				"color": { "text": "var(--wp--preset--color--accent)" },
+				":hover": { "color": { "text": "var(--wp--preset--color--contrast)" } }
+			},
+			"heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--heading)", "fontWeight": "760" } },
+			"h1": { "typography": { "fontSize": "var(--wp--preset--font-size--xx-large)", "lineHeight": "0.9", "letterSpacing": "-0.04em" } },
+			"h2": { "typography": { "fontSize": "var(--wp--preset--font-size--x-large)", "lineHeight": "0.95", "letterSpacing": "-0.035em" } },
+			"h3": { "typography": { "fontSize": "clamp(1.5rem, 1.2rem + 0.9vw, 2.125rem)", "lineHeight": "1.05", "letterSpacing": "-0.02em" } },
+			"h4": { "typography": { "fontSize": "1.25rem", "fontWeight": "650", "letterSpacing": "-0.01em" } },
+			"h5": { "typography": { "fontWeight": "650", "letterSpacing": "0" } },
+			"h6": { "typography": { "fontWeight": "650", "letterSpacing": "0" } },
+			"button": {
+				"color": { "background": "var(--wp--preset--color--contrast)", "text": "var(--wp--preset--color--base)" },
+				"border": { "radius": "999px" },
+				"spacing": { "padding": { "top": "1em", "bottom": "1em", "left": "1.7em", "right": "1.7em" } },
+				"typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontWeight": "600", "fontSize": "1rem", "letterSpacing": "-0.005em" },
+				":hover": { "color": { "background": "var(--wp--preset--color--glow)", "text": "var(--wp--preset--color--contrast)" } }
+			}
+		},
+		"blocks": {
+			"core/navigation": { "typography": { "fontSize": "1rem", "fontWeight": "500" } },
+			"core/quote": { "border": { "left": { "color": "var(--wp--preset--color--accent)", "width": "4px", "style": "solid" } } },
+			"core/post-terms": { "elements": { "link": { "color": { "text": "var(--wp--preset--color--contrast)" } } } }
+		}
+	}
+}

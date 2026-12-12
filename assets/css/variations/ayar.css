@@ -1,0 +1,523 @@
+/*
+ * Doruva Thema – "Ayar" style variation (B2B software product, field-service management).
+ *
+ * Loaded only while the Ayar variation is active (see
+ * doruva_thema_variation_stylesheet()), so nothing here can change another
+ * variation. A modern product site: chalk and forest ink with one emerald,
+ * a vermilion "now line" and mint on dark; wide Funnel Display headings,
+ * Funnel Sans text and Martian Mono timestamps. Light bands change tone at a
+ * time ruler (a hairline with hour ticks and one vermilion "now" tick); dark
+ * bands are forest night with a mint glow and faint schedule bars. Product
+ * screens are drawn SVGs in browser and phone frames. Motion is optional and
+ * nothing is hidden waiting for a script.
+ */
+
+:root {
+	--ay-chalk: #f2f4f0;
+	--ay-screen: #fbfcfa;
+	--ay-sage: #e4ebe5;
+	--ay-ink: #0e1a17;
+	--ay-moss: #4b5a55;
+	--ay-green: #0a7556;
+	--ay-green-deep: #0b3b2e;
+	--ay-wash: #d3ede1;
+	--ay-line: #d2dbd4;
+	--ay-forest: #0c1f1a;
+	--ay-night: #07120f;
+	--ay-mint: #74f0be;
+	--ay-lichen: #a9bdb5;
+	--ay-now: #ff5b35;
+	--ay-now-ink: #c2391a;
+	--ay-ease: cubic-bezier(.2, .7, .1, 1);
+	--ay-now-at: 63.2%;
+	--doruva-section-y: clamp(3rem, 5vw, 4.5rem);
+	--doruva-section-y-compact: clamp(2.5rem, 4.5vw, 4rem);
+	--doruva-gutter: clamp(1rem, 4vw, 3rem);
+	--wp--custom--radius--card: 14px;
+}
+
+body { -webkit-font-smoothing: antialiased; font-feature-settings: "kern", "liga"; font-variant-numeric: tabular-nums; }
+::selection { background: var(--ay-wash); color: var(--ay-ink); }
+:where(h1, h2, h3, .doruva-page-title) { text-wrap: balance; }
+:where(p, li) { text-wrap: pretty; }
+:where(h1, h2, h3) em { font-style: normal; color: var(--ay-green); }
+:where(.has-deep-background-color, .has-abyss-background-color) :where(h1, h2, h3, p) em { color: var(--ay-mint); }
+
+:where(a, button, summary, input, select, textarea, label, [tabindex]):focus-visible { outline: 2px solid var(--ay-green); outline-offset: 3px; }
+:where(.has-deep-background-color, .has-abyss-background-color) :where(a, button, summary, input, select, [tabindex]):focus-visible { outline-color: var(--ay-mint); }
+
+/* Kicker: a mono timestamp-like label with a small live dot. -------------- */
+.ay-kicker {
+	display: inline-flex;
+	align-items: center;
+	gap: .6em;
+	margin: 0 0 1.1rem;
+	font-family: var(--wp--preset--font-family--label);
+	font-size: .75rem;
+	font-weight: 500;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--ay-green);
+}
+.ay-kicker::before { content: ""; flex: none; width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 18%, transparent); }
+:where(.has-deep-background-color, .has-abyss-background-color, .is-on-dark) .ay-kicker { color: var(--ay-mint); }
+
+.ay-small { font-size: .875rem; color: var(--wp--preset--color--muted); }
+.ay-small a, .ay-list a, .doruva-prose a, .ay-footer a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+.ay-small a:hover, .ay-list a:hover, .doruva-prose a:hover { color: var(--ay-green); }
+.ay-lead { max-width: 46ch; font-size: clamp(1.0625rem, 1rem + .3vw, 1.25rem); line-height: 1.6; color: var(--wp--preset--color--muted); }
+.ay-proof { margin-top: 1.25rem !important; font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .02em; color: var(--wp--preset--color--muted); }
+.ay-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.ay-chips a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 1rem; border: 1px solid var(--ay-line); border-radius: 999px; background: var(--ay-screen); color: var(--ay-ink); font-size: .9375rem; font-weight: 500; text-decoration: none; transition: border-color .2s, background-color .2s; }
+.ay-chips a:hover { border-color: var(--ay-ink); }
+
+/* More link */
+.doruva-more { margin-top: 2rem !important; font-weight: 600; }
+.doruva-more a { display: inline-flex; align-items: center; gap: .55em; min-height: 44px; color: var(--ay-ink); text-decoration: none; }
+.doruva-more a::after { content: "→"; content: "→" / ""; font-family: var(--wp--preset--font-family--label); transition: transform .3s var(--ay-ease); }
+.doruva-more a:hover { color: var(--ay-green); }
+.doruva-more a:hover::after { transform: translateX(4px); }
+:where(.has-deep-background-color, .has-abyss-background-color) .doruva-more a { color: var(--ay-mint); }
+
+/* Buttons: 10 px corners, ink; green on hover; outline is a hairline. ----- */
+.wp-block-button__link { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: .5em; transition: background-color .25s var(--ay-ease), color .25s, border-color .25s, transform .25s var(--ay-ease); }
+.wp-block-button__link:hover { transform: translateY(-1px); }
+.wp-block-button.is-style-outline > .wp-block-button__link { border: 1px solid color-mix(in srgb, var(--ay-ink) 30%, transparent); background: var(--ay-screen); color: var(--ay-ink); }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { border-color: var(--ay-ink); background: var(--ay-screen); color: var(--ay-ink); }
+:where(.has-deep-background-color, .has-abyss-background-color) .wp-block-button:not(.is-style-outline) > .wp-block-button__link { background: var(--ay-mint); color: var(--ay-ink); }
+:where(.has-deep-background-color, .has-abyss-background-color) .wp-block-button:not(.is-style-outline) > .wp-block-button__link:hover { background: #fff; color: var(--ay-ink); }
+:where(.has-deep-background-color, .has-abyss-background-color) .wp-block-button.is-style-outline > .wp-block-button__link { background: transparent; color: #f2f4f0; border-color: rgba(242, 244, 240, .35); }
+:where(.has-deep-background-color, .has-abyss-background-color) .wp-block-button.is-style-outline > .wp-block-button__link:hover { border-color: #f2f4f0; }
+.wp-block-buttons { gap: .65rem; }
+.ay-actions { margin-top: 1.75rem !important; }
+
+/* Section rhythm ----------------------------------------------------------- */
+.doruva-flow > .doruva-section { position: relative; }
+.doruva-section > .ay-title-row + *, .doruva-section > .ay-title-row + .wp-block-group { margin-block-start: clamp(2rem, 4vw, 3.25rem); }
+.ay-title-row .wp-block-column:last-child { padding-bottom: .4em; }
+.ay-h { margin: 0; font-size: clamp(2rem, 1.25rem + 2.6vw, 3.5rem); font-weight: 600; line-height: 1.04; letter-spacing: -.03em; }
+.ay-title-lead { max-width: 42ch; margin: 0; color: var(--wp--preset--color--muted); font-size: 1.0625rem; line-height: 1.6; }
+.is-on-dark .ay-title-lead { color: var(--ay-lichen); }
+
+/* The time ruler: a hairline with hour ticks and one vermilion "now" tick. */
+.doruva-flow > .ay-ruler:not(:first-child)::before,
+.doruva-flow > .ay-ruler:not(:first-child)::after { content: ""; position: absolute; top: 0; pointer-events: none; }
+.doruva-flow > .ay-ruler:not(:first-child)::before {
+	left: var(--doruva-gutter);
+	right: var(--doruva-gutter);
+	height: 11px;
+	color: color-mix(in srgb, var(--ay-ink) 22%, transparent);
+	background:
+		linear-gradient(currentColor, currentColor) 0 0 / 100% 1px no-repeat,
+		repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 10%) 0 0 / calc(100% + 1px) 6px no-repeat,
+		repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 50%) 0 0 / calc(100% + 1px) 11px no-repeat;
+}
+.doruva-flow > .ay-ruler:not(:first-child)::after {
+	left: calc(var(--doruva-gutter) + (100% - 2 * var(--doruva-gutter)) * .632);
+	width: 2px;
+	height: 15px;
+	border-radius: 0 0 2px 2px;
+	background: var(--ay-now);
+}
+.doruva-flow > .ay-ruler.has-tint-background-color { background-image: linear-gradient(180deg, var(--ay-chalk) 0, transparent clamp(3rem, 6vw, 5rem)); }
+.doruva-flow > .ay-ruler.has-surface-background-color { background-image: linear-gradient(180deg, var(--ay-chalk) 0, transparent clamp(3rem, 6vw, 5rem)); }
+.doruva-flow > .doruva-section:not([class*="-background-color"]) + .doruva-section:not([class*="-background-color"]) { padding-top: clamp(1.5rem, 3.5vw, 3rem); }
+.doruva-flow > .doruva-section:not([class*="-background-color"]) + .doruva-section:not([class*="-background-color"])::before,
+.doruva-flow > .doruva-section:not([class*="-background-color"]) + .doruva-section:not([class*="-background-color"])::after { display: none; }
+.doruva-flow > .is-flush-top { padding-top: 0 !important; }
+.doruva-flow > .is-flush-top::before, .doruva-flow > .is-flush-top::after { display: none; }
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.doruva-flow > .ay-ruler:not(:first-child)::after { animation: ay-now-tick linear both; animation-timeline: view(); animation-range: entry 0% cover 30%; }
+	}
+}
+@keyframes ay-now-tick { from { height: 4px; opacity: .4; } to { height: 15px; opacity: 1; } }
+
+/* Forest night bands: preset overrides, one mint glow, faint schedule bars. */
+.has-deep-background-color,
+.has-abyss-background-color {
+	--wp--preset--color--contrast: #f2f4f0;
+	--wp--preset--color--base: #0c1f1a;
+	--wp--preset--color--surface: #10291f;
+	--wp--preset--color--tint: rgba(242, 244, 240, .06);
+	--wp--preset--color--muted: #a9bdb5;
+	--wp--preset--color--line: rgba(242, 244, 240, .16);
+	--wp--preset--color--accent: #74f0be;
+	--wp--preset--color--on-accent: #0e1a17;
+	color: #dde7e2;
+}
+.has-deep-background-color a:where(:not(.wp-element-button)), .has-abyss-background-color a:where(:not(.wp-element-button)) { color: #f2f4f0; }
+.ay-night, .ay-dawn, .ay-footer { position: relative; isolation: isolate; overflow: hidden; }
+.ay-night::before, .ay-footer::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background:
+		radial-gradient(50% 60% at 88% 0%, rgba(116, 240, 190, .13), rgba(116, 240, 190, 0) 70%),
+		radial-gradient(40% 50% at 0% 100%, rgba(10, 117, 86, .22), rgba(10, 117, 86, 0) 70%);
+}
+.ay-night::after {
+	content: "";
+	position: absolute;
+	left: var(--doruva-gutter);
+	right: var(--doruva-gutter);
+	bottom: 0;
+	height: 52px;
+	z-index: -1;
+	pointer-events: none;
+	opacity: .55;
+	background:
+		linear-gradient(90deg, transparent 4%, rgba(116, 240, 190, .1) 4% 19%, transparent 19% 22%, rgba(116, 240, 190, .07) 22% 41%, transparent 41% 47%, rgba(255, 91, 53, .14) 47% 55%, transparent 55% 61%, rgba(116, 240, 190, .08) 61% 83%, transparent 83%) 0 6px / 100% 12px no-repeat,
+		linear-gradient(90deg, transparent 0, rgba(116, 240, 190, .06) 0 12%, transparent 12% 16%, rgba(116, 240, 190, .09) 16% 34%, transparent 34% 38%, rgba(116, 240, 190, .06) 38% 70%, transparent 70% 74%, rgba(116, 240, 190, .1) 74% 96%, transparent 96%) 0 26px / 100% 12px no-repeat;
+	-webkit-mask-image: linear-gradient(180deg, transparent, #000 60%);
+	mask-image: linear-gradient(180deg, transparent, #000 60%);
+}
+.is-on-dark .ay-h, .has-deep-background-color .ay-h { color: #f2f4f0; }
+
+/* Dawn: forest night into deep emerald with the now line crossing it. */
+.ay-dawn { background: linear-gradient(160deg, #0c1f1a 0%, #0b3b2e 68%, #0e4a39 100%) !important; }
+.ay-dawn::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background:
+		radial-gradient(45% 70% at 92% 10%, rgba(116, 240, 190, .16), rgba(116, 240, 190, 0) 70%),
+		repeating-linear-gradient(90deg, rgba(242, 244, 240, .05) 0 1px, transparent 1px 10%) 0 0 / 100% 14px no-repeat;
+}
+.ay-dawn::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: var(--ay-now-at);
+	width: 2px;
+	z-index: -1;
+	background: linear-gradient(180deg, var(--ay-now), rgba(255, 91, 53, .25));
+}
+.ay-cta__inner { position: relative; }
+.ay-cta__title { font-size: clamp(2.25rem, 1.4rem + 3vw, 4.25rem); }
+.ay-cta__text { max-width: 52ch; margin-top: 1.25rem !important; color: #c9d8d1; font-size: 1.125rem; line-height: 1.6; }
+.ay-cta__proof { margin-top: 1.5rem !important; font-family: var(--wp--preset--font-family--label); font-size: .75rem; color: var(--ay-lichen); }
+@media (prefers-reduced-motion: no-preference) {
+	@supports (animation-timeline: view()) {
+		.ay-dawn::after { animation: ay-sweep linear both; animation-timeline: view(); animation-range: entry 10% cover 55%; }
+	}
+}
+@keyframes ay-sweep { from { left: 8%; } to { left: var(--ay-now-at); } }
+
+/* Masthead ----------------------------------------------------------------- */
+.ay-masthead { padding-block: .7rem; background: color-mix(in srgb, var(--ay-chalk) 88%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border-bottom: 1px solid transparent; transition: border-color .3s; }
+.wp-site-blocks > header.is-scrolled .ay-masthead { border-bottom-color: var(--ay-line); }
+.ay-masthead .wp-block-site-logo img { max-height: 40px; width: auto; }
+.ay-masthead__bar { align-items: center; gap: 1.25rem; }
+.ay-nav { font-size: .9375rem; font-weight: 500; }
+.ay-nav .wp-block-navigation__container { gap: clamp(.9rem, 1.9vw, 1.9rem); }
+.ay-nav .wp-block-navigation-item__content { padding-block: .45rem; color: var(--ay-ink); }
+.ay-nav .wp-block-navigation-item__content:hover, .ay-nav .current-menu-item > .wp-block-navigation-item__content { color: var(--ay-green); }
+.ay-nav .wp-block-navigation__submenu-container { min-width: 260px !important; padding: .5rem !important; border: 1px solid var(--ay-line) !important; border-radius: 14px; background: var(--ay-screen) !important; box-shadow: 0 24px 48px -28px rgba(14, 26, 23, .45); }
+.ay-nav .wp-block-navigation__submenu-container .wp-block-navigation-item__content { padding: .6rem .8rem !important; border-radius: 9px; }
+.ay-nav .wp-block-navigation__submenu-container .wp-block-navigation-item__content:hover { background: var(--ay-chalk); }
+.ay-masthead__end { gap: 1.1rem; align-items: center; }
+.ay-masthead__login { margin: 0; font-size: .9375rem; font-weight: 500; }
+.ay-masthead__login a { color: var(--ay-ink); text-decoration: none; }
+.ay-masthead__login a:hover { color: var(--ay-green); }
+.ay-masthead__cta .wp-block-button__link { min-height: 42px; padding: .4em 1.1em; font-size: .9375rem; }
+@media (min-width: 1024px) and (max-width: 1240px) {
+	.ay-nav { font-size: .875rem; }
+	.ay-nav .wp-block-navigation__container { gap: .8rem; }
+	.ay-masthead .wp-block-site-logo img { max-height: 34px; }
+}
+@media (max-width: 1023px) {
+	.ay-masthead__login { display: none; }
+}
+@media (max-width: 599px) {
+	.ay-masthead .wp-block-site-logo img { max-height: 32px; }
+	.ay-masthead__cta .wp-block-button__link { min-height: 40px; padding-inline: .9em; font-size: .875rem; }
+}
+
+/* Breadcrumbs */
+.ay-crumbs, .ay-crumbs a { font-family: var(--wp--preset--font-family--label); font-size: .75rem; color: var(--wp--preset--color--muted); text-decoration: none; }
+.doruva-section.is-crumbs.ay-crumbs-wrap { padding-bottom: 0; }
+
+/* Page heads --------------------------------------------------------------- */
+.ay-head { overflow: hidden; }
+.ay-title { margin: 0; font-size: clamp(2.5rem, 1.4rem + 4vw, 4.75rem); font-weight: 600; line-height: 1.02; letter-spacing: -.035em; }
+.ay-head .ay-lead { margin-top: 1.5rem; }
+.ay-head.has-aside .ay-head__cols { gap: clamp(2rem, 5vw, 4.5rem); }
+.ay-head__pic img, .ay-pic img { border-radius: 16px; }
+.ay-head__pic img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.ay-pic { margin: 0; }
+.ay-pic figcaption { margin-top: .75rem; font-family: var(--wp--preset--font-family--label); font-size: .75rem; color: var(--wp--preset--color--muted); }
+
+/* Hero --------------------------------------------------------------------- */
+.ay-hero { padding-top: clamp(2.5rem, 6vw, 5.5rem); padding-bottom: 0 !important; background: radial-gradient(60% 50% at 80% 0%, rgba(116, 240, 190, .16), rgba(116, 240, 190, 0) 70%), linear-gradient(180deg, var(--ay-chalk) 0, var(--ay-chalk) 70%, var(--ay-sage) 100%); }
+.ay-hero__title { margin: 0; font-size: clamp(3rem, 1.4rem + 6.4vw, 6.25rem); font-weight: 650; line-height: .96; letter-spacing: -.045em; }
+.ay-hero__title em { display: inline-block; }
+.ay-hero__cols { gap: clamp(1.5rem, 4vw, 4rem); }
+.ay-hero__cols .ay-lead { margin-top: 0; }
+.ay-hero__stage { position: relative; margin-top: clamp(2.5rem, 5vw, 4rem) !important; padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.ay-hero__stage::before { content: ""; position: absolute; inset: 12% -4% 0; z-index: 0; border-radius: 40px 40px 0 0; background: linear-gradient(180deg, rgba(10, 117, 86, .08), rgba(10, 117, 86, 0)); pointer-events: none; }
+.ay-hero__screen { position: relative; z-index: 1; }
+@media (prefers-reduced-motion: no-preference) {
+	.ay-hero__screen .doruva-blocks-tour__frame.is-browser { animation: ay-rise 1s var(--ay-ease) .1s both; }
+	.ay-hero__screen .doruva-blocks-tour__frame.is-phone { animation: ay-rise 1s var(--ay-ease) .45s both; }
+}
+@keyframes ay-rise { from { opacity: .001; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+
+/* Product screens ---------------------------------------------------------- */
+.ay-screen .doruva-blocks-tour__frame.is-browser { border-color: color-mix(in srgb, var(--ay-ink) 16%, transparent); }
+.ay-screen .doruva-blocks-tour__chrome { background: #eef2ee; }
+.ay-screen .doruva-blocks-tour__caption { font-family: var(--wp--preset--font-family--label); font-size: .75rem; }
+.ay-phone-solo .doruva-blocks-tour__frame.is-phone { width: min(100%, 320px); transform: rotate(-2deg); }
+.ay-screen.is-diagram .doruva-blocks-tour__frame { border-radius: 18px; box-shadow: none; }
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.ay-feature__screen .doruva-blocks-tour__frame, .ay-screen.is-wide .doruva-blocks-tour__frame { animation: ay-screen-in linear both; animation-timeline: view(); animation-range: entry 0% cover 28%; }
+	}
+}
+@keyframes ay-screen-in { from { opacity: .35; transform: translateY(36px) scale(.985); } to { opacity: 1; transform: none; } }
+
+/* Tour tabs: a schedule row of pills. */
+.ay-tour .doruva-blocks-tour__tab { background: var(--ay-screen); }
+.ay-tour .doruva-blocks-tour__tab[aria-selected="true"] { background: var(--ay-ink); }
+.ay-tour .doruva-blocks-tour__tab[aria-selected="true"] .doruva-blocks-tour__index { color: var(--ay-mint); opacity: 1; }
+.ay-tour .doruva-blocks-tour__kicker { color: var(--ay-green); }
+.ay-tour .doruva-blocks-tour__title { font-weight: 600; letter-spacing: -.02em; }
+.ay-tour .doruva-blocks-tour__panel.has-body { align-items: center; }
+.ay-tour.is-stacked .doruva-blocks-tour__media { max-width: 1120px; }
+.ay-tour .doruva-blocks-tour__frame.is-phone { width: min(100%, 320px); }
+
+/* Feature rows */
+.ay-feature { gap: clamp(2rem, 5vw, 5rem); }
+.ay-feature + .ay-feature { margin-top: clamp(3.5rem, 7vw, 6rem) !important; }
+.ay-feature__title { margin: 0 0 1rem; font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.5rem); font-weight: 600; line-height: 1.08; letter-spacing: -.025em; }
+.ay-feature__text { color: var(--wp--preset--color--muted); font-size: 1.0625rem; }
+.ay-feature__screen .doruva-blocks-tour__frame.is-phone { width: min(100%, 300px); }
+.ay-checks { margin: 1.25rem 0 0; padding: 0; list-style: none; display: grid; gap: .6rem; }
+.ay-checks li { position: relative; padding-left: 1.85rem; line-height: 1.45; }
+.ay-checks li::before { content: ""; position: absolute; left: 0; top: .15em; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--ay-wash) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.4l2.6 2.6L14 7.4' fill='none' stroke='%230a7556' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat; }
+
+/* Cards: three breaking points of a service day */
+.ay-cards { gap: 1rem !important; }
+.ay-card { padding: clamp(1.4rem, 2.5vw, 2rem); border: 1px solid var(--ay-line); border-radius: 16px; background: var(--ay-screen); }
+.ay-card p:last-child { margin-bottom: 0; color: var(--wp--preset--color--muted); }
+.ay-card__title { margin: .75rem 0 .75rem; font-size: 1.375rem; font-weight: 600; line-height: 1.2; }
+.ay-clock { display: inline-flex; margin: 0; padding: .3em .7em; border-radius: 8px; background: var(--ay-wash); color: #0a5c44; font-family: var(--wp--preset--font-family--label); font-size: .8125rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.ay-clock.is-now { background: #ffe3da; color: var(--ay-now-ink); }
+@media (min-width: 782px) { .ay-cards.is-four > .wp-block-column { flex-basis: 0 !important; } }
+
+/* Logos */
+.ay-logos-band { padding-top: clamp(1.5rem, 3vw, 2.5rem) !important; padding-bottom: clamp(1.5rem, 3vw, 2.5rem) !important; background: var(--ay-sage); }
+.ay-logos .doruva-blocks-logos__label { font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .03em; color: var(--wp--preset--color--muted); }
+.ay-logos .doruva-blocks-logos__logo svg { height: 40px; width: auto; }
+.ay-logos.is-grid { gap: 0; border: 1px solid var(--ay-line); border-radius: 16px; overflow: hidden; background: var(--ay-screen); }
+.ay-logos.is-grid .doruva-blocks-logos__item { border: 0 !important; box-shadow: 0 0 0 .5px var(--ay-line); }
+
+/* Stats on forest night */
+.ay-stats .doruva-blocks-stats__value, .ay-stats .doruva-blocks-stats__num { font-family: var(--wp--preset--font-family--heading); font-weight: 600; letter-spacing: -.03em; }
+.has-deep-background-color .ay-stats .doruva-blocks-stats__value { color: #f2f4f0; }
+.has-deep-background-color .ay-stats .doruva-blocks-stats__affix { color: var(--ay-mint); }
+.ay-stats .doruva-blocks-stats__note { font-family: var(--wp--preset--font-family--label); font-size: .75rem; }
+
+/* Story highlight and before → after */
+.ay-story { gap: clamp(2rem, 5vw, 4.5rem); }
+.ay-story__pic img { aspect-ratio: 4 / 3.4; object-fit: cover; width: 100%; }
+.ay-story__text { color: var(--wp--preset--color--muted); font-size: 1.0625rem; }
+.ay-ba { gap: .75rem !important; margin-top: 1.5rem !important; }
+.ay-ba .doruva-blocks-facts__item { padding: 1rem 1.1rem; border: 1px solid var(--ay-line); border-radius: 12px; background: var(--ay-screen); }
+.ay-ba dt { font-size: .8125rem; color: var(--wp--preset--color--muted); }
+.ay-ba dd { margin: .35rem 0 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: .35em; }
+.ay-ba__before { font-family: var(--wp--preset--font-family--label); font-size: .875rem; color: var(--wp--preset--color--muted); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--ay-now) 70%, transparent); }
+.ay-ba__arrow { font-family: var(--wp--preset--font-family--label); color: var(--wp--preset--color--muted); }
+.ay-ba__after { font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); font-weight: 650; letter-spacing: -.02em; color: var(--ay-green); }
+
+/* Split (customer tracking) */
+.ay-split { gap: clamp(2rem, 5vw, 5rem); }
+
+/* Integrations */
+.ay-integrations .doruva-blocks-integration { border-radius: 14px; }
+.ay-integrations .doruva-blocks-integration__icon { background: var(--ay-wash); color: var(--ay-green); }
+.ay-integrations.is-teaser .doruva-blocks-integration__text { display: none; }
+.ay-integrations.is-teaser .doruva-blocks-integrations__grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+
+/* Facts */
+.ay-facts { gap: 1px !important; border: 1px solid var(--ay-line); border-radius: 16px; overflow: hidden; background: var(--ay-line); }
+.ay-facts .doruva-blocks-facts__item { margin: 0; padding: 1.2rem 1.25rem; background: var(--ay-screen); }
+.ay-facts dt { font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .03em; text-transform: uppercase; color: var(--ay-green); }
+.ay-facts dd { margin: .4rem 0 0; line-height: 1.5; }
+.ay-facts dd a { color: inherit; }
+.ay-facts.is-side dd { font-size: .9375rem; }
+.ay-security .ay-facts { margin-bottom: 1rem; }
+.has-deep-background-color .ay-facts { background: rgba(242, 244, 240, .12); border-color: rgba(242, 244, 240, .12); }
+.has-deep-background-color .ay-facts .doruva-blocks-facts__item { background: #10291f; }
+
+/* Status strip */
+.ay-status { --dbk-up: #1a9a6f; border-radius: 16px; }
+.ay-status .doruva-blocks-status__period { color: var(--wp--preset--color--muted); }
+
+/* Price table and comparison */
+.ay-pricing-band .ay-title-row + * { margin-top: 2.5rem !important; }
+.ay-plans .doruva-blocks-ptable__plan { border-radius: 18px; }
+.ay-plans .doruva-blocks-ptable__plan.is-featured { position: relative; border-color: var(--ay-ink); background: linear-gradient(180deg, #fff, var(--ay-screen)); box-shadow: 0 40px 70px -50px rgba(14, 26, 23, .6); }
+.ay-plans .doruva-blocks-ptable__plan.is-featured::before { content: ""; position: absolute; top: -1px; left: 24px; right: 24px; height: 3px; border-radius: 0 0 3px 3px; background: var(--ay-green); }
+.ay-plans .doruva-blocks-ptable__badge { background: var(--ay-green); color: #fff; }
+.ay-plans .doruva-blocks-ptable__switch { background: var(--ay-sage); border-color: transparent; }
+.ay-plans .doruva-blocks-ptable__num { font-weight: 650; }
+.ay-plans .doruva-blocks-ptable__cta { border-radius: 10px; }
+.ay-compare .doruva-blocks-compare__scroll { border-radius: 18px; }
+.ay-compare .doruva-blocks-compare__table thead th { font-weight: 600; }
+
+/* Quotes */
+.ay-quotes .doruva-blocks-quote__text, .ay-quote .doruva-blocks-quote__text { font-family: var(--wp--preset--font-family--heading); font-weight: 500; letter-spacing: -.015em; }
+.ay-quote .doruva-blocks-quote__text { font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.375rem); line-height: 1.2; }
+.ay-quote .doruva-blocks-quote__mark, .ay-quotes .doruva-blocks-quote__mark { color: var(--ay-green); }
+
+/* Changelog and help */
+.ay-updates { gap: clamp(2rem, 5vw, 4.5rem); }
+.ay-changelog.is-teaser { margin-top: 1.5rem; }
+.ay-changelog.is-teaser .doruva-blocks-changelog__changes li:nth-child(n+3) { display: none; }
+.ay-help { padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: 18px; background: var(--ay-forest); color: #dde7e2; }
+.ay-help .ay-kicker { color: var(--ay-mint); }
+.ay-help__title { margin: 0 0 1rem; color: #f2f4f0; font-size: 1.625rem; font-weight: 600; line-height: 1.15; }
+.ay-help__title em { color: var(--ay-mint); }
+.ay-help__list { margin: 0 0 1.25rem; padding: 0; list-style: none; }
+.ay-help__list li { border-top: 1px solid rgba(242, 244, 240, .14); }
+.ay-help__list a { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 0; color: #f2f4f0; text-decoration: none; }
+.ay-help__list a::after { content: "→"; content: "→" / ""; color: var(--ay-mint); font-family: var(--wp--preset--font-family--label); }
+.ay-help__list a:hover { color: var(--ay-mint); }
+.ay-help .ay-small { color: var(--ay-lichen); }
+.ay-help .wp-block-button.is-style-outline > .wp-block-button__link { background: transparent; color: #f2f4f0; border-color: rgba(242, 244, 240, .35); }
+
+/* Journal cards */
+.ay-journal .wp-block-post-template { gap: clamp(1.25rem, 2.5vw, 2rem); }
+.ay-journal .wp-block-post { display: flex; flex-direction: column; border: 1px solid var(--ay-line); border-radius: 16px; overflow: hidden; background: var(--ay-screen); transition: border-color .25s, transform .35s var(--ay-ease); }
+.ay-journal .wp-block-post:hover { border-color: color-mix(in srgb, var(--ay-ink) 40%, transparent); transform: translateY(-2px); }
+.ay-journal__pic { margin: 0 !important; }
+.ay-journal__pic img { border-radius: 0; }
+.ay-journal__body { padding: 1.25rem 1.35rem 1.4rem; }
+.ay-journal__cat, .ay-journal__cat a { font-family: var(--wp--preset--font-family--label); font-size: .75rem; color: var(--ay-green); text-decoration: none; text-transform: uppercase; }
+.ay-journal__title { margin: .5rem 0 .75rem; font-size: 1.25rem; font-weight: 600; line-height: 1.22; letter-spacing: -.015em; }
+.ay-journal__title a { color: var(--ay-ink); text-decoration: none; }
+.ay-journal__title a:hover { color: var(--ay-green); }
+.ay-journal__excerpt { color: var(--wp--preset--color--muted); font-size: .9375rem; }
+.ay-journal__meta { gap: .35rem .9rem; font-size: .8125rem; color: var(--wp--preset--color--muted); }
+.ay-journal__meta a { color: inherit; }
+
+/* FAQ, answer and callout boxes */
+.ay-faq-cols { gap: clamp(2rem, 5vw, 4rem); }
+.ay-faq details { border-bottom: 1px solid var(--ay-line); }
+.ay-faq summary { padding: 1.15rem 0; font-weight: 600; font-size: 1.0625rem; }
+.ay-answer { margin: 0 0 2rem; padding: 1.25rem 1.4rem; border-left: 3px solid var(--ay-green); border-radius: 0 14px 14px 0; background: var(--ay-wash); }
+.ay-answer__label { margin: 0 0 .4rem; font-family: var(--wp--preset--font-family--label); font-size: .75rem; text-transform: uppercase; color: #0a5c44; }
+.ay-answer__text { margin: 0; color: var(--ay-ink); font-size: 1.0625rem; line-height: 1.6; }
+.ay-callout { margin: 1.5rem 0; padding: 1.25rem 1.4rem; border: 1px solid var(--ay-line); border-radius: 14px; background: var(--ay-screen); }
+.ay-callout__title { margin: 0 0 .4rem; font-weight: 700; }
+.ay-callout__title::before { content: ""; display: inline-block; width: .55rem; height: .55rem; margin-right: .55rem; border-radius: 50%; background: var(--ay-now); vertical-align: .08em; }
+.ay-callout__text { margin: 0; color: var(--wp--preset--color--muted); }
+.ay-list { padding-left: 1.2rem; display: grid; gap: .6rem; }
+
+/* Process / timelines */
+.ay-process .doruva-blocks-process__label { font-family: var(--wp--preset--font-family--label); color: var(--ay-green); }
+.ay-process.is-on-dark .doruva-blocks-process__label, .has-deep-background-color .ay-process .doruva-blocks-process__label { color: var(--ay-mint); }
+.ay-process .doruva-blocks-process__title { font-family: var(--wp--preset--font-family--heading); font-weight: 600; }
+
+/* Code sample */
+.ay-code { margin: 0; padding: 1.5rem 1.6rem; border: 1px solid rgba(242, 244, 240, .14); border-radius: 16px; background: #07120f; color: #c9e9da; font-family: var(--wp--preset--font-family--mono); font-size: .8125rem; line-height: 1.7; overflow-x: auto; }
+.ay-api { gap: clamp(2rem, 5vw, 4rem); }
+
+/* Stories */
+.ay-story-cols { gap: clamp(2rem, 5vw, 4rem); }
+.ay-story-cols h2 { margin-top: 2.5rem; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); }
+.ay-story-cols .ay-facts.is-side { position: sticky; top: 6rem; }
+.ay-cases .doruva-blocks-case__card { border-radius: 18px; overflow: hidden; }
+.ay-cases .doruva-blocks-case__metric { font-family: var(--wp--preset--font-family--heading); color: var(--ay-green); }
+
+/* Team, culture, jobs, contact, request form */
+.ay-team .doruva-blocks-person__media img { border-radius: 16px; }
+.ay-team .doruva-blocks-person__role { font-family: var(--wp--preset--font-family--label); font-size: .75rem; color: var(--ay-green); }
+.ay-culture { gap: clamp(2rem, 5vw, 4rem); }
+.ay-jobs .doruva-blocks-job { border-radius: 14px; }
+.ay-jobs .doruva-blocks-job__ref { font-family: var(--wp--preset--font-family--label); }
+.ay-request .doruva-blocks-request__form { border-radius: 18px; box-shadow: 0 40px 70px -56px rgba(14, 26, 23, .55); }
+.ay-request .doruva-blocks-request__title { font-weight: 600; letter-spacing: -.025em; }
+.ay-contact { gap: clamp(2rem, 4vw, 3.5rem); }
+.ay-kvkk, .ay-disclosure, .ay-origin, .ay-example { gap: clamp(2rem, 5vw, 4rem); }
+
+/* 404 */
+.ay-404__title { font-size: clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
+.ay-404 .wp-block-search { margin-top: 1.5rem; }
+
+/* Single post */
+.ay-article__title { font-size: clamp(2.25rem, 1.4rem + 3vw, 3.75rem); font-weight: 600; letter-spacing: -.03em; }
+.ay-article__dek { max-width: 60ch; font-size: 1.1875rem; color: var(--wp--preset--color--muted); }
+.ay-article__pic img { border-radius: 18px; }
+.ay-prose { font-size: 1.0625rem; line-height: 1.75; }
+.ay-prose h2 { margin-top: 2.5em; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); letter-spacing: -.02em; }
+.ay-prose h3 { margin-top: 2em; }
+.ay-byline { gap: .9rem; align-items: center; }
+.ay-byline__avatar img, .ay-author-card__avatar img { border-radius: 50%; }
+.ay-author-card { gap: 1.25rem; margin-top: 3rem; padding: 1.5rem; border: 1px solid var(--ay-line); border-radius: 16px; background: var(--ay-screen); }
+.ay-tags a { font-family: var(--wp--preset--font-family--label); font-size: .75rem; }
+
+/* Footer ------------------------------------------------------------------- */
+.ay-footer { color: #c9d8d1; }
+.ay-footer .doruva-footer-title { font-family: var(--wp--preset--font-family--label); font-size: .75rem; text-transform: uppercase; color: var(--ay-mint); }
+.ay-footer .doruva-footer-links a, .ay-footer p a { color: #f2f4f0; text-decoration: none; }
+.ay-footer .doruva-footer-links a:hover, .ay-footer p a:hover { color: var(--ay-mint); }
+.ay-footer__claim { max-width: 32ch; color: var(--ay-lichen); }
+.ay-footer__status { display: inline-flex; align-items: center; gap: .5rem; padding: .4rem .8rem; border: 1px solid rgba(242, 244, 240, .14); border-radius: 999px; font-family: var(--wp--preset--font-family--label); font-size: .75rem; }
+.ay-dot { display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ay-mint); box-shadow: 0 0 0 3px rgba(116, 240, 190, .2); }
+.ay-footer .doruva-footer-x__legal { font-size: .8125rem; color: var(--ay-lichen); }
+
+/* Phones ------------------------------------------------------------------- */
+@media (max-width: 781px) {
+	.ay-hero__stage { margin-inline: calc(var(--doruva-gutter) * -.5) !important; }
+	.ay-ba.doruva-blocks-facts { grid-template-columns: 1fr 1fr !important; }
+	.ay-story-cols .ay-facts.is-side { position: static; }
+	.ay-phone-solo .doruva-blocks-tour__frame.is-phone { transform: none; }
+	.doruva-flow > .ay-ruler:not(:first-child)::before { background: linear-gradient(currentColor, currentColor) 0 0 / 100% 1px no-repeat, repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 10%) 0 0 / calc(100% + 1px) 6px no-repeat; }
+}
+@media (max-width: 599px) {
+	.ay-hero__title { font-size: clamp(2.75rem, 12vw, 3.5rem); }
+	.ay-ba.doruva-blocks-facts { grid-template-columns: 1fr !important; }
+	.ay-help { border-radius: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ay-dawn::after, .doruva-flow > .ay-ruler::after { animation: none !important; }
+	.wp-block-button__link:hover { transform: none; }
+}
+
+/* Round 1 fixes ------------------------------------------------------------ */
+@media (min-width: 782px) {
+	.ay-quotes .doruva-blocks-quotes__track { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); overflow: visible; }
+	.ay-quotes.is-three .doruva-blocks-quotes__track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.ay-quotes .doruva-blocks-quotes__nav { display: none !important; }
+	.ay-quotes .doruva-blocks-quote { padding: clamp(1.5rem, 2.5vw, 2.25rem); border: 1px solid var(--ay-line); border-radius: 18px; background: var(--ay-screen); }
+}
+.ay-quotes .doruva-blocks-quote__text p { font-size: clamp(1.25rem, 1rem + .8vw, 1.625rem); line-height: 1.3; }
+.ay-quotes.is-three .doruva-blocks-quote__text p { font-size: clamp(1.125rem, 1rem + .5vw, 1.375rem); }
+.ay-integrations.is-teaser .doruva-blocks-integrations__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1023px) { .ay-integrations.is-teaser .doruva-blocks-integrations__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ay-ba__after { font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.25rem); }
+.ay-footer__status a { font-size: .75rem; font-weight: 500; }
+.ay-cta__inner { gap: clamp(2rem, 5vw, 5rem); }
+.ay-cta__card .doruva-blocks-tour__frame { transform: rotate(1.5deg); box-shadow: 0 50px 90px -40px rgba(0, 0, 0, .7); }
+@media (max-width: 781px) { .ay-cta__card .doruva-blocks-tour__frame { transform: none; } }
+.ay-facts dd { font-family: var(--wp--preset--font-family--body); font-size: 1.0625rem; font-weight: 400; letter-spacing: 0; }
+.ay-facts.is-side dd { font-size: .9375rem; }
+@media (min-width: 1024px) { .ay-integrations:not(.is-teaser) .doruva-blocks-integrations__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ay-cta__card { max-width: 440px; margin-inline: auto; }
+.ay-tour.is-stacked .doruva-blocks-tour__kicker { grid-column: 1 / -1; }
+.ay-tour.is-stacked .doruva-blocks-tour__title { grid-column: 1; grid-row: 2 / span 4; }
+@media (min-width: 782px) { .doruva-blocks-cases.ay-cases { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ay-cases .doruva-blocks-case__media img { border-radius: 16px; }
+@media (max-width: 781px) {
+	.ay-dawn::after { left: auto !important; right: 10px; animation: none !important; }
+	.ay-hero__stage .doruva-blocks-tour__media.has-phone > .doruva-blocks-tour__frame.is-phone { width: 30%; }
+}
+.ay-author-portrait img { border-radius: 18px; }

@@ -1,0 +1,441 @@
+/*
+ * Doruva Thema – "Haşiye" style variation (culture and ideas magazine).
+ *
+ * Loaded only while the Haşiye variation is active (see
+ * doruva_thema_variation_stylesheet()), so nothing here can change another
+ * variation. Newsprint and ink with one duplicator violet ("teksir moru");
+ * Noto Serif Display at a condensed width for headlines, Faustina for reading,
+ * Schibsted Grotesk for kickers and bylines. Printed-page devices: double
+ * rules, hairlines between stories, issue numbers, drop caps, sidenotes in
+ * the margin, an asterisk that sends the reader to the margin. Section colours
+ * are small spot marks only.
+ */
+
+:root {
+	--hasiye-ease: cubic-bezier(.2, .7, .1, 1);
+	--hasiye-violet: var(--wp--preset--color--accent, #5a2ea6);
+	--hasiye-bright: var(--wp--preset--color--signal, #6a3bd1);
+	--hasiye-ink: var(--wp--preset--color--contrast, #17141c);
+	--hasiye-rule: rgb(23 20 28 / .18);
+	--hasiye-wdth: 72%;
+	--hasiye-measure: 680px;
+	--hasiye-cat: var(--hasiye-violet);
+	--doruva-section-y: clamp(2.5rem, 4.4vw, 3.75rem);
+	--doruva-section-y-compact: clamp(2rem, 3.6vw, 3rem);
+	--doruva-gutter: clamp(1rem, 4vw, 3rem);
+	--wp--custom--radius--card: 0px;
+}
+
+/* Section colours: a variable every card, kicker and archive head can read. */
+.is-cat-deneme, .category-deneme, .doruva-term-deneme, .hasiye-sec-deneme { --hasiye-cat: var(--wp--preset--color--cat-deneme, #9b3b22); }
+.is-cat-kent, .category-kent, .doruva-term-kent, .hasiye-sec-kent { --hasiye-cat: var(--wp--preset--color--cat-kent, #1f5f66); }
+.is-cat-soylesi, .category-soylesi, .doruva-term-soylesi, .hasiye-sec-soylesi { --hasiye-cat: var(--wp--preset--color--cat-soylesi, #7a5a06); }
+.is-cat-mutfak, .category-mutfak, .doruva-term-mutfak, .hasiye-sec-mutfak { --hasiye-cat: var(--wp--preset--color--cat-mutfak, #4e5e1f); }
+.is-cat-tasarim, .category-tasarim, .doruva-term-tasarim, .hasiye-sec-tasarim { --hasiye-cat: var(--wp--preset--color--cat-tasarim, #2d4596); }
+
+body { -webkit-font-smoothing: antialiased; font-optical-sizing: auto; font-variant-numeric: oldstyle-nums proportional-nums; text-rendering: optimizeLegibility; }
+:where(h1, h2, h3, .doruva-page-title, .wp-block-post-title) { font-stretch: var(--hasiye-wdth); text-wrap: balance; font-variant-numeric: lining-nums; }
+:where(h1, h2, h3) em { font-style: italic; font-weight: 560; color: var(--hasiye-violet); }
+:where(h1, h2, h3) a { color: inherit; text-decoration: none; }
+p, li { text-wrap: pretty; hyphens: manual; }
+::selection { background: #e2d6f7; color: var(--hasiye-ink); }
+:where(a, button, summary, input, [tabindex]):focus-visible { outline: 2px solid var(--hasiye-violet); outline-offset: 3px; }
+a { text-decoration-thickness: 1px; text-underline-offset: .16em; }
+
+/* Kickers and eyebrows: grotesk caps with a violet asterisk. */
+.is-style-doruva-eyebrow { font-family: var(--wp--preset--font-family--label); font-weight: 600; font-size: .75rem; letter-spacing: .12em; color: var(--hasiye-ink); }
+.is-style-doruva-eyebrow::before { content: "*"; width: auto; height: auto; margin-right: .45em; background: none; opacity: 1; color: var(--hasiye-violet); font-family: var(--wp--preset--font-family--heading); font-size: 1.6em; line-height: 0; vertical-align: -.32em; font-weight: 700; }
+
+/* Dark tone (night press) — local palette remap. */
+.has-deep-background-color,
+.has-abyss-background-color,
+.doruva-tone-dark {
+	--wp--preset--color--contrast: #f3efe6;
+	--wp--preset--color--base: #1c1726;
+	--wp--preset--color--surface: #251f31;
+	--wp--preset--color--muted: #aba3b8;
+	--wp--preset--color--line: rgb(243 239 230 / .16);
+	--wp--preset--color--accent: #b9a2f2;
+	--hasiye-violet: #b9a2f2;
+	--hasiye-ink: #f3efe6;
+	--hasiye-rule: rgb(243 239 230 / .2);
+	color: #e8e2d5;
+}
+.has-deep-background-color .wp-block-button__link { background: #f3efe6; color: #17141c; }
+.has-deep-background-color .wp-block-button__link:hover { background: #b9a2f2; color: #17141c; }
+
+/* Buttons: square, grotesk, an arrow that moves. */
+.wp-block-button__link { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: .6em; border-radius: 0; }
+.wp-block-button__link::after { content: "→"; transition: transform .3s var(--hasiye-ease); }
+.wp-block-button__link:hover::after { transform: translateX(3px); }
+.wp-block-button.is-style-outline > .wp-block-button__link { border: 1px solid currentColor; background: transparent; color: var(--hasiye-ink); }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--hasiye-ink); color: var(--wp--preset--color--base); }
+.doruva-more a { font-family: var(--wp--preset--font-family--label); font-weight: 600; font-size: .9375rem; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: .1em; }
+.doruva-more a::after { content: " →"; }
+
+/* Images: hard crops, captions in the label face. */
+.doruva-pic, .doruva-pic img, .wp-block-post-featured-image img { border-radius: 0 !important; }
+.wp-block-image figcaption, .wp-element-caption { text-transform: none; letter-spacing: 0; margin-top: .6rem; font-family: var(--wp--preset--font-family--label); font-size: .8125rem; line-height: 1.45; color: var(--wp--preset--color--muted); text-align: left; }
+
+/* Tonal transitions: soft between paper tones; a printed edge into and out of
+ * the night-press band (no long grey fog). */
+.doruva-tide-from-surface { background-image: linear-gradient(180deg, var(--wp--preset--color--surface) 0, rgb(251 249 244 / 0) var(--doruva-tide)); }
+.doruva-tide-from-deep { background-image: none; border-top: 3px solid var(--hasiye-ink); box-shadow: inset 0 4px 0 var(--wp--preset--color--base), inset 0 5px 0 var(--hasiye-ink); }
+.hasiye-night { position: relative; overflow: hidden; background-image: radial-gradient(60% 80% at 92% 0%, rgb(106 59 209 / .28), rgb(106 59 209 / 0) 70%), linear-gradient(170deg, #110e17 0%, #1c1726 60%, #251d36 100%) !important; }
+.hasiye-night::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5; background-image: radial-gradient(rgb(243 239 230 / .05) 1px, transparent 1px); background-size: 4px 4px; }
+
+/* Section heads: a 3 px ink rule above, like a printed page. */
+.doruva-section > .doruva-head, .doruva-section > .doruva-head-solo { padding-top: 1rem; border-top: 3px solid var(--hasiye-ink); }
+.doruva-section > .doruva-head + *, .doruva-section > .doruva-head-solo + * { margin-block-start: clamp(1.75rem, 3vw, 2.75rem); }
+.doruva-head .doruva-lead { color: var(--wp--preset--color--muted); font-size: 1.0625rem; }
+.doruva-lead { font-size: clamp(1.125rem, 1.05rem + .3vw, 1.3125rem); line-height: 1.5; }
+
+/* -------------------------------------------------------------------------
+ * Masthead: issue strip, centred nameplate, section navigation between a
+ * double rule and a hairline.
+ * ---------------------------------------------------------------------- */
+.hasiye-masthead { padding-top: 0 !important; padding-bottom: 0 !important; background: var(--wp--preset--color--base); }
+.hasiye-strip { padding: .55rem 0; border-bottom: 1px solid var(--hasiye-rule); font-family: var(--wp--preset--font-family--label); font-size: .8125rem; }
+.hasiye-strip p { margin: 0; }
+.hasiye-strip a { color: inherit; text-decoration: none; }
+.hasiye-strip a:hover { color: var(--hasiye-violet); }
+.hasiye-strip__left a { font-family: var(--wp--preset--font-family--heading); font-style: italic; font-size: 1.0625rem; color: var(--hasiye-violet); }
+.hasiye-strip__issue { font-weight: 700; }
+.hasiye-strip__right a + a { margin-left: 1.25rem; }
+.hasiye-masthead__top { display: grid !important; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; padding: clamp(.9rem, 2vw, 1.6rem) 0 clamp(.7rem, 1.6vw, 1.2rem); }
+.hasiye-masthead__note { margin: 0; font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; line-height: 1.5; color: var(--wp--preset--color--muted); }
+.hasiye-masthead__logo { justify-self: center; margin: 0; }
+.hasiye-masthead__logo img { width: clamp(200px, 22vw, 300px) !important; height: auto !important; max-height: none !important; }
+.hasiye-masthead__cta { justify-self: end; margin: 0; }
+.hasiye-masthead__navrow { padding: .2rem 0; border-top: 3px solid var(--hasiye-ink); border-bottom: 1px solid var(--hasiye-ink); box-shadow: inset 0 4px 0 var(--wp--preset--color--base), inset 0 5px 0 var(--hasiye-ink); }
+.hasiye-nav { font-family: var(--wp--preset--font-family--label); font-weight: 600; font-size: .875rem !important; letter-spacing: .08em; text-transform: uppercase; }
+.hasiye-nav .wp-block-navigation__container { gap: clamp(1rem, 2.6vw, 2.5rem); }
+.hasiye-nav .wp-block-navigation-item__content { padding: .7rem 0; text-decoration: none; }
+.hasiye-nav .wp-block-navigation-item__content:hover, .hasiye-nav .current-menu-item > .wp-block-navigation-item__content { color: var(--hasiye-violet); }
+.hasiye-nav .current-menu-item > .wp-block-navigation-item__content { box-shadow: inset 0 -2px 0 var(--hasiye-violet); }
+@media (max-width: 900px) {
+	.hasiye-strip__right, .hasiye-masthead__note { display: none !important; }
+	.hasiye-masthead__top { grid-template-columns: auto 1fr; padding: .75rem 0; }
+	.hasiye-masthead__logo { justify-self: start; }
+	.hasiye-masthead__logo img { width: 168px !important; }
+	.hasiye-masthead__navrow { position: absolute; top: 5.15rem; right: var(--doruva-gutter); border: 0; box-shadow: none; padding: 0; }
+	.hasiye-masthead { position: relative; }
+	.hasiye-masthead__cta { display: none !important; }
+	.hasiye-masthead__top { border-bottom: 3px solid var(--hasiye-ink); }
+}
+
+/* Reading progress (single stories): scroll-driven, CSS only. */
+@supports (animation-timeline: scroll()) {
+	body.single-post::before { content: ""; position: fixed; inset: 0 0 auto 0; z-index: 100; height: 3px; background: var(--hasiye-bright); transform-origin: 0 50%; transform: scaleX(0); animation: hasiye-progress linear both; animation-timeline: scroll(root block); }
+	@keyframes hasiye-progress { to { transform: scaleX(1); } }
+}
+
+/* -------------------------------------------------------------------------
+ * Story grid (Doruva Blocks): kickers with a section square, hairlines,
+ * display titles.
+ * ---------------------------------------------------------------------- */
+.doruva-blocks-story__kicker, .hasiye-kicker { font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.doruva-blocks-story__kicker a, .hasiye-kicker a { color: var(--hasiye-cat) !important; text-decoration: none; }
+.doruva-blocks-story__kicker::before, .hasiye-kicker::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: .5em; background: var(--hasiye-cat); vertical-align: .02em; }
+.doruva-blocks-story__title { font-weight: 640; font-stretch: var(--hasiye-wdth); letter-spacing: -.005em; }
+.doruva-blocks-story__dek { font-size: 1.0625rem; line-height: 1.45; }
+.doruva-blocks-story__byline { font-size: .8125rem; }
+.doruva-blocks-story__avatar { filter: grayscale(1); }
+.doruva-blocks-stories.is-row .doruva-blocks-story, .doruva-blocks-stories.is-front .doruva-blocks-story:not(.is-lead) { padding-top: .9rem; border-top: 1px solid var(--hasiye-ink); }
+.doruva-blocks-stories.is-row .doruva-blocks-story::before, .doruva-blocks-stories.is-front .doruva-blocks-story:not(.is-lead)::before { content: ""; position: absolute; top: -1px; left: 0; width: 3rem; height: 3px; background: var(--hasiye-cat); }
+.doruva-blocks-stories.is-front .doruva-blocks-stories__grid { column-gap: clamp(1.25rem, 2.2vw, 2rem); row-gap: clamp(2rem, 3.5vw, 3rem); }
+.doruva-blocks-story.is-lead .doruva-blocks-story__title { font-size: clamp(2.25rem, 1.4rem + 3.2vw, 4.5rem); line-height: .98; font-weight: 600; letter-spacing: -.02em; }
+.doruva-blocks-story.is-lead .doruva-blocks-story__dek { font-size: clamp(1.125rem, 1rem + .45vw, 1.375rem); color: var(--wp--preset--color--contrast); font-style: italic; }
+.doruva-blocks-story.is-lead .doruva-blocks-story__body { padding-bottom: .5rem; }
+.doruva-blocks-stories.is-list .doruva-blocks-story { position: relative; grid-template-columns: 5.5rem minmax(0, 1fr); padding-left: 3.25rem; border-top-color: var(--hasiye-rule); }
+.doruva-blocks-stories.is-list .doruva-blocks-story__index { position: absolute; left: 0; top: 1rem; font-size: 2.25rem; font-style: italic; font-stretch: 62.5%; color: var(--hasiye-violet); }
+.doruva-blocks-stories.is-list .doruva-blocks-story__title { font-size: 1.25rem; }
+
+/* Front: cover story. */
+.hasiye-front-cover { padding-top: clamp(1.25rem, 2.6vw, 2rem) !important; }
+.hasiye-coverbar { padding-bottom: .75rem; border-bottom: 1px solid var(--hasiye-rule); }
+.hasiye-coverbar p { margin: 0; font-family: var(--wp--preset--font-family--label); font-size: .8125rem; letter-spacing: .04em; }
+.hasiye-coverline em { font-family: var(--wp--preset--font-family--heading); font-size: 1.125rem; color: var(--hasiye-violet); }
+.hasiye-issue-no { font-weight: 700; }
+.hasiye-issue-sep { color: var(--wp--preset--color--muted); }
+.hasiye-coverline__more a { font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+.doruva-section > .hasiye-coverbar + * { margin-block-start: clamp(1.25rem, 2.4vw, 2rem); }
+.hasiye-cover-story .doruva-blocks-story.is-lead { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: end; }
+.hasiye-cover-story .doruva-blocks-story.is-lead .doruva-blocks-story__media { aspect-ratio: 3 / 2; }
+.hasiye-cover-story .doruva-blocks-story.is-lead .doruva-blocks-story__title { font-size: clamp(2.75rem, 1.6rem + 4.2vw, 5.75rem); line-height: .94; }
+.hasiye-cover-story .doruva-blocks-story.is-lead .doruva-blocks-story__kicker::after { content: " · Kapak dosyası"; color: var(--wp--preset--color--muted); font-weight: 600; }
+
+/* Issue contents. */
+.doruva-blocks-toc__number { font-weight: 300; font-stretch: 62.5%; font-size: clamp(4rem, 2.5rem + 6vw, 8.5rem); letter-spacing: -.03em; line-height: .82; }
+.doruva-blocks-toc__theme { color: var(--hasiye-violet); font-weight: 500; font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.75rem); }
+.doruva-blocks-toc__label::before { content: "*"; margin-right: .4em; color: var(--hasiye-violet); font-family: var(--wp--preset--font-family--heading); font-size: 1.5em; line-height: 0; vertical-align: -.3em; }
+.doruva-blocks-toc__head { position: sticky; top: 1.5rem; align-self: start; }
+.doruva-blocks-toc__list { border-top: 3px solid var(--hasiye-ink); }
+.doruva-blocks-toc__item { grid-template-columns: 3.5rem minmax(0, 1fr); transition: background-color .3s var(--hasiye-ease); }
+.doruva-blocks-toc__item:hover { background: rgb(90 46 166 / .04); }
+.doruva-blocks-toc__n { font-stretch: 62.5%; font-size: 2rem; font-style: italic; color: var(--hasiye-violet); }
+.doruva-blocks-toc__section { color: var(--hasiye-cat); }
+.doruva-blocks-toc__section::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: .5em; background: var(--hasiye-cat); }
+.doruva-blocks-toc__title { font-weight: 600; font-stretch: 78%; font-size: clamp(1.3125rem, 1.1rem + .7vw, 1.75rem); }
+@media (max-width: 781px) { .doruva-blocks-toc__head { position: static; } }
+
+/* Quote band. */
+.hasiye-quoteband { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem); align-items: start; max-width: 1100px; }
+.hasiye-bigstar { margin: 0; font-family: var(--wp--preset--font-family--heading); font-weight: 800; font-size: clamp(7rem, 4rem + 10vw, 14rem); line-height: .7; color: var(--hasiye-bright); }
+.hasiye-statement { margin: 0; font-family: var(--wp--preset--font-family--heading); font-stretch: 80%; font-weight: 450; font-style: italic; font-size: clamp(1.75rem, 1.1rem + 2.4vw, 3.25rem); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
+.hasiye-statement__cite { margin: 1.25rem 0 0; font-family: var(--wp--preset--font-family--label); font-size: .875rem; }
+
+/* Interview feature. */
+.hasiye-feature { column-gap: clamp(1.5rem, 4vw, 4.5rem) !important; }
+.hasiye-feature__pic img { aspect-ratio: 4 / 5; object-fit: cover; }
+.hasiye-feature__text h2 { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.5rem); line-height: 1; }
+.hasiye-q, .hasiye-a { max-width: 60ch; }
+.hasiye-q { margin-bottom: .35rem !important; font-family: var(--wp--preset--font-family--label); font-weight: 700; font-size: 1rem; line-height: 1.45; }
+.hasiye-q::before { content: "— "; color: var(--hasiye-violet); }
+.hasiye-a { margin-top: 0 !important; }
+
+/* Photo essay strip on the night band. */
+.hasiye-photostrip.wp-block-columns { gap: clamp(.75rem, 1.4vw, 1.25rem) !important; }
+.hasiye-photostrip .wp-block-image img { height: clamp(220px, 26vw, 380px); width: 100%; object-fit: cover; }
+.hasiye-front-photo .doruva-head { border-top-color: #f3efe6; }
+
+/* Twin sections and archive + newsletter. */
+.hasiye-twin { column-gap: clamp(2rem, 5vw, 5rem) !important; }
+.hasiye-twin > .wp-block-column { padding-top: 1rem; border-top: 3px solid var(--hasiye-ink); }
+.hasiye-twin .doruva-blocks-stories { margin-top: 1.75rem; }
+.hasiye-archive-nl { column-gap: clamp(2rem, 5vw, 5rem) !important; }
+.hasiye-archive-nl > .wp-block-column:first-child { padding-top: 1rem; border-top: 3px solid var(--hasiye-ink); }
+.hasiye-nl-col { align-self: stretch; }
+.hasiye-nl-col .doruva-blocks-newsletter { height: 100%; }
+
+/* Newsletter (Doruva Blocks) in the Haşiye voice. */
+.doruva-blocks-newsletter { position: relative; padding: clamp(1.75rem, 3.5vw, 3rem); background: var(--wp--preset--color--accent-soft, #ece4f7); grid-template-columns: 1fr; gap: 1.75rem; }
+.wp-block-doruva-blocks-newsletter.alignwide { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.doruva-blocks-newsletter::after { content: "*"; position: absolute; top: .2rem; right: 1.2rem; font-family: var(--wp--preset--font-family--heading); font-weight: 800; font-size: 6rem; line-height: 1; color: var(--hasiye-bright); opacity: .9; }
+.doruva-blocks-newsletter__title { font-size: clamp(1.875rem, 1.3rem + 2vw, 3rem); line-height: 1.02; font-stretch: var(--hasiye-wdth); font-weight: 600; max-width: 16ch; }
+.doruva-blocks-newsletter__points li::before { width: auto; height: auto; top: 0; background: none; content: "*"; color: var(--hasiye-violet); font-family: var(--wp--preset--font-family--heading); font-weight: 800; font-size: 1.4em; line-height: 1; }
+.doruva-blocks-newsletter__points { font-size: 1rem; }
+.doruva-blocks-newsletter__input { background: var(--wp--preset--color--surface); border-color: var(--hasiye-ink); }
+.doruva-blocks-newsletter__button { background: var(--hasiye-ink); color: var(--wp--preset--color--surface); border: 1px solid var(--hasiye-ink); font-family: var(--wp--preset--font-family--label); font-weight: 600; padding-inline: 1.4em; }
+.doruva-blocks-newsletter__button:hover { background: var(--hasiye-violet); border-color: var(--hasiye-violet); }
+@media (max-width: 999px) { .wp-block-doruva-blocks-newsletter.alignwide { grid-template-columns: 1fr; } }
+
+/* Issue covers. */
+.doruva-blocks-cover__page { background: #1c1726; }
+.doruva-blocks-cover__img { filter: saturate(.9) contrast(1.02); }
+.doruva-blocks-cover__print { background: linear-gradient(180deg, rgb(17 14 23 / .55), rgb(17 14 23 / 0) 30%, rgb(17 14 23 / 0) 52%, rgb(17 14 23 / .72)); }
+.doruva-blocks-cover__masthead { font-weight: 640; font-stretch: 68%; letter-spacing: -.02em; font-size: clamp(2rem, 1rem + 3vw, 3.5rem); }
+.doruva-blocks-cover__issue { margin-top: .75rem; font-weight: 600; }
+.doruva-blocks-cover__theme { font-weight: 500; font-size: clamp(1.75rem, 1rem + 2vw, 2.75rem); }
+.doruva-blocks-cover__badge { background: var(--hasiye-bright); }
+.doruva-blocks-cover.is-current .doruva-blocks-cover__page { outline: 3px solid var(--hasiye-bright); outline-offset: 4px; }
+.doruva-blocks-cover__caption { border-top: 1px solid var(--hasiye-ink); padding-top: .6rem; }
+
+/* Author cards: ink portraits. */
+.doruva-blocks-author__img { filter: grayscale(1) contrast(1.05); transition: filter .5s var(--hasiye-ease); }
+.doruva-blocks-author__name { font-weight: 640; font-stretch: var(--hasiye-wdth); font-size: 1.75rem; }
+.doruva-blocks-author__role { color: var(--hasiye-violet); }
+.doruva-blocks-authors.is-list .doruva-blocks-author { grid-template-columns: 11rem minmax(0, 1fr); border-top: 1px solid var(--hasiye-ink); }
+.doruva-blocks-authors.is-list .doruva-blocks-authors__list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 4vw, 4rem); }
+@media (max-width: 899px) { .doruva-blocks-authors.is-list .doruva-blocks-authors__list { grid-template-columns: 1fr; } }
+
+/* Support band + logos. */
+.hasiye-support { column-gap: clamp(2rem, 5vw, 5rem) !important; }
+.hasiye-support .wp-block-doruva-blocks-logo-wall { color: var(--hasiye-ink); }
+
+/* Stats in the label face. */
+.doruva-blocks-stats__value { font-family: var(--wp--preset--font-family--heading); font-stretch: 68%; font-weight: 500; }
+
+/* -------------------------------------------------------------------------
+ * Page heads.
+ * ---------------------------------------------------------------------- */
+.hasiye-page-head .doruva-page-title, .hasiye-archive-title { font-size: clamp(2.75rem, 1.6rem + 4.6vw, 6rem); line-height: .96; font-weight: 620; letter-spacing: -.02em; }
+.hasiye-page-head { border-bottom: 1px solid var(--hasiye-rule); margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.hasiye-page-head .doruva-lead { max-width: 44rem; color: var(--wp--preset--color--muted); }
+.hasiye-head-aside .doruva-pic img { aspect-ratio: 4 / 3; object-fit: cover; }
+.hasiye-head-mail a { font-family: var(--wp--preset--font-family--heading); font-style: italic; font-size: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); color: var(--hasiye-violet); }
+.doruva-section.is-crumbs + .doruva-flow > .hasiye-page-head:first-child { padding-top: clamp(1rem, 2vw, 1.5rem); }
+
+/* Category / tag archives: the section colour marks the head. */
+.hasiye-archive-head { position: relative; padding-top: 1.25rem; border-top: 3px solid var(--hasiye-ink); }
+.hasiye-archive-head::before { content: ""; position: absolute; top: -3px; left: 0; width: 6rem; height: 3px; background: var(--hasiye-cat); }
+body.category .hasiye-archive-head .is-style-doruva-eyebrow { color: var(--hasiye-cat); }
+.hasiye-archive-lead { max-width: 44rem; margin-top: 1rem; color: var(--wp--preset--color--muted); }
+.hasiye-catlist { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; margin: 0; font-family: var(--wp--preset--font-family--heading); font-stretch: 74%; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.25rem); }
+.hasiye-catlist a { text-decoration: none; }
+.hasiye-catlist a:hover { color: var(--hasiye-violet); }
+
+/* Query cards (archives, related). */
+.hasiye-cards .wp-block-post { padding-top: .9rem; border-top: 1px solid var(--hasiye-ink); position: relative; }
+.hasiye-cards .wp-block-post::before { content: ""; position: absolute; top: -1px; left: 0; width: 3rem; height: 3px; background: var(--hasiye-cat); }
+.hasiye-cards .wp-block-post-featured-image { margin-bottom: .9rem; }
+.hasiye-cards .wp-block-post-title { font-size: clamp(1.375rem, 1.15rem + .7vw, 1.75rem); font-weight: 640; line-height: 1.08; margin: .4rem 0 .5rem; }
+.hasiye-cards .wp-block-post-excerpt { font-size: 1.0625rem; line-height: 1.45; color: var(--wp--preset--color--muted); }
+.hasiye-cards .wp-block-post-excerpt__more-text { display: none; }
+.hasiye-cards .doruva-meta { gap: .2rem .9rem; font-family: var(--wp--preset--font-family--label); font-size: .8125rem; color: var(--wp--preset--color--muted); }
+.hasiye-cards .wp-block-post-author-name { color: var(--hasiye-ink); font-weight: 600; }
+.doruva-posts.is-featured-first .wp-block-post-template > li:first-child .wp-block-post-title { font-size: clamp(2.25rem, 1.4rem + 2.8vw, 3.75rem); line-height: .98; }
+.doruva-posts.is-featured-first .wp-block-post-template > li:first-child .wp-block-post-excerpt { font-style: italic; color: var(--hasiye-ink); }
+
+/* -------------------------------------------------------------------------
+ * Single story.
+ * ---------------------------------------------------------------------- */
+.hasiye-article-head { text-align: center; }
+.hasiye-article-head > * { margin-inline: auto !important; }
+.hasiye-article-kickers { justify-content: center; gap: .3rem 1rem; }
+.hasiye-issue-tag { font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.hasiye-issue-tag a { color: inherit; text-decoration: none; }
+.hasiye-article-title { font-size: clamp(2.5rem, 1.5rem + 4vw, 5.5rem) !important; line-height: .96 !important; font-weight: 620; letter-spacing: -.02em; margin-top: 1rem !important; }
+.hasiye-dek { max-width: 40rem; margin-top: 1.25rem !important; font-style: italic; font-size: clamp(1.1875rem, 1.05rem + .5vw, 1.5rem); line-height: 1.4; color: var(--wp--preset--color--muted); }
+.hasiye-dek .wp-block-post-excerpt__more-text { display: none; }
+.hasiye-byline { justify-content: center; margin-top: 1.75rem !important; gap: .9rem; text-align: left; }
+.hasiye-byline .wp-block-avatar img { border-radius: 50%; filter: grayscale(1); }
+.hasiye-byline .wp-block-post-author-name { font-family: var(--wp--preset--font-family--label); font-weight: 700; font-size: .9375rem; }
+.hasiye-byline .wp-block-post-author-name a { text-decoration: none; }
+.hasiye-byline .doruva-meta { font-family: var(--wp--preset--font-family--label); font-size: .8125rem; color: var(--wp--preset--color--muted); gap: .2rem .8rem; }
+.hasiye-article-pic img { max-height: 78vh; }
+
+.hasiye-prose { font-size: clamp(1.125rem, 1.08rem + .2vw, 1.25rem); line-height: 1.62; }
+.hasiye-prose > p, .hasiye-prose > ul, .hasiye-prose > ol { font-variant-numeric: oldstyle-nums; }
+.hasiye-prose > h2 { margin-top: 2.6rem; font-size: clamp(1.625rem, 1.3rem + 1vw, 2.125rem); font-weight: 640; line-height: 1.1; }
+.hasiye-prose > h3 { margin-top: 2rem; font-family: var(--wp--preset--font-family--label); font-size: 1.0625rem; font-weight: 700; }
+.hasiye-prose > p.has-drop-cap:not(:focus)::first-letter,
+.doruva-prose p.has-drop-cap:not(:focus)::first-letter { float: left; margin: .06em .1em 0 0; font-family: var(--wp--preset--font-family--heading); font-stretch: 62.5%; font-weight: 700; font-size: 5.1em; line-height: .78; color: var(--hasiye-violet); }
+.hasiye-prose > p.has-drop-cap { font-size: 1.08em; }
+.hasiye-prose a { color: var(--hasiye-violet); }
+.hasiye-prose blockquote.wp-block-quote { padding-left: 1.25rem; font-style: italic; }
+.hasiye-prose .wp-block-pullquote { margin-block: 2.5rem; padding: 1.5rem 0; border-top: 3px solid var(--hasiye-ink); border-bottom: 1px solid var(--hasiye-ink); text-align: left; }
+.hasiye-prose .wp-block-pullquote blockquote p { font-family: var(--wp--preset--font-family--heading); font-stretch: 80%; font-style: italic; font-weight: 480; font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.375rem); line-height: 1.15; }
+.hasiye-prose .wp-block-pullquote blockquote p::before { content: "“"; color: var(--hasiye-violet); }
+.hasiye-prose .wp-block-pullquote cite { display: block; margin-top: .8rem; font-family: var(--wp--preset--font-family--label); font-style: normal; font-size: .8125rem; text-transform: none; color: var(--wp--preset--color--muted); }
+@media (min-width: 1180px) {
+	.hasiye-prose > .alignwide.wp-block-image { max-width: 1100px !important; }
+}
+
+/* Sidenotes: in the margin column on wide screens. */
+.hasiye-prose .doruva-blocks-sidenote, .doruva-prose .doruva-blocks-sidenote { border-left-color: var(--hasiye-violet); font-family: var(--wp--preset--font-family--label); font-size: .875rem; line-height: 1.5; color: var(--wp--preset--color--muted); }
+.doruva-blocks-sidenote__num { font-family: var(--wp--preset--font-family--heading); font-style: italic; font-size: 1.35em; color: var(--hasiye-violet); }
+@media (min-width: 1180px) {
+	.hasiye-prose > .doruva-blocks-sidenote {
+		float: right;
+		clear: right;
+		position: relative;
+		width: 14rem;
+		max-width: 14rem !important;
+		margin: .35rem calc((100% - var(--hasiye-measure)) / 2 - 16.5rem) 1rem 0 !important;
+		padding: .6rem 0 0;
+		border-left: 0;
+		border-top: 1px solid var(--hasiye-ink);
+	}
+}
+
+/* Interview Q & A, notes, corrections, coda. */
+.hasiye-prose .hasiye-q { margin-top: 2rem !important; font-size: 1.0625rem; }
+.hasiye-notes { margin-top: 3rem !important; padding-top: 1rem; border-top: 3px solid var(--hasiye-ink); font-family: var(--wp--preset--font-family--label); font-size: .875rem; line-height: 1.5; color: var(--wp--preset--color--muted); }
+.hasiye-notes__title { margin: 0 0 .6rem; font-weight: 700; color: var(--hasiye-ink); letter-spacing: .08em; text-transform: uppercase; font-size: .75rem; }
+.hasiye-notes__list { padding-left: 1.25rem; }
+.hasiye-notes__list li::marker { color: var(--hasiye-violet); font-weight: 700; }
+.hasiye-correction { padding: .75rem 1rem; border-left: 2px solid var(--hasiye-violet); background: var(--wp--preset--color--surface); font-family: var(--wp--preset--font-family--label); font-size: .875rem; }
+.hasiye-coda { margin-top: 2.5rem !important; padding-top: 1rem; border-top: 1px solid var(--hasiye-rule); font-style: italic; color: var(--wp--preset--color--muted); }
+.hasiye-coda::after { content: " ∎"; font-style: normal; color: var(--hasiye-violet); }
+.hasiye-prose > p:last-of-type:not(.hasiye-coda):not(.hasiye-correction)::after { content: " *"; font-family: var(--wp--preset--font-family--heading); font-weight: 800; color: var(--hasiye-violet); }
+
+.hasiye-endmark { gap: .5rem 1rem; margin-top: 3rem !important; padding-top: 1rem; border-top: 1px solid var(--hasiye-rule); font-family: var(--wp--preset--font-family--label); font-size: .8125rem; }
+.hasiye-endmark p { margin: 0; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.hasiye-endmark a { text-decoration: none; color: var(--hasiye-violet); }
+.hasiye-author-card { display: grid !important; grid-template-columns: 120px minmax(0, 1fr); gap: 1.5rem; margin-top: 2rem !important; padding: 1.5rem; background: var(--wp--preset--color--surface); border-top: 3px solid var(--hasiye-ink); }
+.hasiye-author-card .wp-block-avatar img { width: 120px; height: 150px; object-fit: cover; filter: grayscale(1); border-radius: 0; }
+.hasiye-label { margin: 0 0 .2rem; font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--hasiye-violet); }
+.hasiye-author-card .wp-block-post-author-name { font-family: var(--wp--preset--font-family--heading); font-stretch: var(--hasiye-wdth); font-weight: 640; font-size: 1.75rem; line-height: 1.1; }
+.hasiye-author-card .wp-block-post-author-name a { text-decoration: none; }
+.hasiye-author-card .wp-block-post-author-biography { margin-top: .5rem; font-size: 1rem; line-height: 1.5; }
+.hasiye-more-small { margin: .5rem 0 0; font-family: var(--wp--preset--font-family--label); font-size: .8125rem; font-weight: 600; }
+@media (max-width: 599px) { .hasiye-author-card { grid-template-columns: 80px minmax(0, 1fr); padding: 1rem; } .hasiye-author-card .wp-block-avatar img { width: 80px; height: 100px; } }
+
+/* Next / previous story. */
+.hasiye-next { border-top: 3px solid var(--hasiye-ink); }
+.hasiye-nextprev-row { gap: 1.5rem clamp(2rem, 5vw, 5rem) !important; }
+.hasiye-nextprev a { display: flex; flex-direction: column; gap: .5rem; color: var(--hasiye-ink); text-decoration: none; }
+.hasiye-nextprev .post-navigation-link__label { font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--hasiye-violet); }
+.hasiye-nextprev .post-navigation-link__title { font-family: var(--wp--preset--font-family--heading); font-stretch: 76%; font-weight: 600; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.5rem); line-height: 1.04; letter-spacing: -.01em; text-wrap: balance; }
+.hasiye-nextprev a:hover .post-navigation-link__title { color: var(--hasiye-violet); }
+.hasiye-nextprev.is-next a { text-align: right; align-items: flex-end; }
+@media (max-width: 700px) { .hasiye-nextprev.is-next a { text-align: left; align-items: flex-start; } }
+
+/* Author archive head (one card even when the author has many stories). */
+.hasiye-author-head .wp-block-post-template > li + li { display: none; }
+.hasiye-author-cols { column-gap: clamp(2rem, 5vw, 5rem) !important; }
+.hasiye-author-portrait img { width: 100% !important; max-width: 360px; height: auto !important; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0 !important; filter: grayscale(1) contrast(1.05); }
+.hasiye-author-name { font-size: clamp(3rem, 1.8rem + 5vw, 6.5rem) !important; line-height: .92 !important; font-weight: 620; letter-spacing: -.025em; margin: .5rem 0 1.25rem !important; }
+.hasiye-author-note { font-family: var(--wp--preset--font-family--label); font-size: .875rem; color: var(--wp--preset--color--muted); }
+
+/* Issue page. */
+.hasiye-issue-cover img { aspect-ratio: 4 / 5; object-fit: cover; }
+.hasiye-letter > p { max-width: 62ch; font-size: 1.1875rem; line-height: 1.62; }
+.hasiye-signature { font-family: var(--wp--preset--font-family--label); font-size: .9375rem !important; }
+.hasiye-signature strong { font-family: var(--wp--preset--font-family--heading); font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--hasiye-violet); }
+
+/* Sections page. */
+.hasiye-sec-block { position: relative; }
+.hasiye-sec-row > .wp-block-column:first-child { padding-top: 1rem; border-top: 3px solid var(--hasiye-cat); }
+.hasiye-sec-num { margin: 0; font-family: var(--wp--preset--font-family--heading); font-stretch: 62.5%; font-style: italic; font-size: 3.5rem; line-height: 1; color: var(--hasiye-cat); }
+.hasiye-sec-row h2 { font-size: clamp(2.25rem, 1.6rem + 2vw, 3.5rem); }
+.hasiye-sec-editor { font-family: var(--wp--preset--font-family--label); font-size: .875rem; color: var(--wp--preset--color--muted); }
+
+/* Facts, rules, newsletter sample. */
+.hasiye-facts > p { display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(0, 2fr); gap: 1rem; margin: 0; padding: .8rem 0; border-top: 1px solid var(--hasiye-rule); }
+.hasiye-facts > p:last-child { border-bottom: 1px solid var(--hasiye-rule); }
+.hasiye-facts__k { font-family: var(--wp--preset--font-family--label); font-size: .8125rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.hasiye-rules { padding-left: 0; list-style: none; }
+.hasiye-rules li { position: relative; padding: .6rem 0 .6rem 1.75rem; border-top: 1px solid var(--hasiye-rule); }
+.hasiye-rules li::before { content: "*"; position: absolute; left: 0; top: .35rem; font-family: var(--wp--preset--font-family--heading); font-weight: 800; font-size: 1.6rem; line-height: 1; color: var(--hasiye-violet); }
+.hasiye-mail { max-width: 600px; padding: clamp(1.25rem, 3vw, 2.25rem); background: var(--wp--preset--color--surface); box-shadow: 0 1px 0 rgb(0 0 0 / .06), 0 20px 40px -28px rgb(23 20 28 / .5); border-top: 6px solid var(--hasiye-violet); }
+.hasiye-mail__meta { font-family: var(--wp--preset--font-family--label); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.hasiye-mail h3 { font-size: 1.75rem; }
+.hasiye-mail__list { padding-left: 1.1rem; }
+.hasiye-mail__archive { font-style: italic; }
+.hasiye-address { font-family: var(--wp--preset--font-family--label); font-size: .9375rem; }
+
+/* FAQ (Doruva SEO block) as a printed Q&A list. */
+.doruva-faq h3 { font-family: var(--wp--preset--font-family--label); font-size: 1.0625rem; font-weight: 700; font-stretch: 100%; }
+
+/* 404. */
+.hasiye-404-code { font-family: var(--wp--preset--font-family--heading); font-stretch: 62.5%; font-weight: 300; font-size: clamp(7rem, 4rem + 12vw, 16rem); line-height: .8; letter-spacing: -.04em; }
+.hasiye-star { color: var(--hasiye-bright); font-weight: 800; }
+.hasiye-404-note { font-family: var(--wp--preset--font-family--label); font-size: .875rem; color: var(--wp--preset--color--muted); }
+
+/* -------------------------------------------------------------------------
+ * Footer: night press.
+ * ---------------------------------------------------------------------- */
+.hasiye-footer { background-image: radial-gradient(50% 70% at 0% 0%, rgb(106 59 209 / .22), rgb(106 59 209 / 0) 70%); }
+.hasiye-footer__def { padding-bottom: 1.5rem; border-bottom: 1px solid rgb(243 239 230 / .2); }
+.hasiye-footer .hasiye-definition { max-width: 52rem; margin: 0; color: #f3efe6; font-family: var(--wp--preset--font-family--heading); font-stretch: 82%; font-style: italic; font-weight: 400; font-size: clamp(1.375rem, 1rem + 1.3vw, 2.125rem); line-height: 1.2; }
+.hasiye-footer .hasiye-definition strong { font-style: normal; font-weight: 640; }
+.hasiye-footer .hasiye-definition .hasiye-star { font-style: normal; color: #b9a2f2; }
+.hasiye-footer .doruva-footer-links a, .hasiye-footer a { text-decoration: none; }
+.hasiye-footer a:hover { color: #b9a2f2; }
+.hasiye-footer .doruva-footer-title { font-family: var(--wp--preset--font-family--label); letter-spacing: .1em; text-transform: uppercase; font-size: .75rem; font-weight: 700; }
+
+/* Motion off: nothing waits, nothing moves. */
+@media (prefers-reduced-motion: reduce) {
+	body.single-post::before { display: none; }
+	.doruva-blocks-author__img, .doruva-blocks-toc__item { transition: none; }
+}
+
+/* Round 2 ------------------------------------------------------------------ */
+/* The masthead scrolls away with the page: a 3 px reading-progress line keeps
+ * the place; a tall sticky nameplate would cover a third of a phone screen. */
+.wp-site-blocks > header:has(.hasiye-masthead) { position: relative; top: auto; }
+/* Photo essay: portrait frames in pairs, landscape frames wider than the text. */
+.hasiye-prose > .hasiye-pair { max-width: 1100px !important; gap: clamp(1rem, 2vw, 1.75rem) !important; }
+.hasiye-prose > .alignwide.wp-block-image { max-width: 1100px !important; }
+.hasiye-pair .wp-block-image { margin: 0; }
+.hasiye-pair .wp-block-image img { width: 100%; height: auto; }
+@media (max-width: 599px) {
+	.doruva-blocks-cover__masthead { font-size: 1.5rem; }
+	.doruva-blocks-cover__issue { font-size: .5625rem; margin-top: .5rem; }
+	.doruva-blocks-cover__theme { font-size: 1.5rem; }
+	.doruva-blocks-cover__lines { display: none; }
+}
+/* Front page H1: the issue line above the cover story. */
+h1.hasiye-coverline { margin: 0; font-family: var(--wp--preset--font-family--label); font-size: .875rem !important; font-weight: 500; font-stretch: 100%; letter-spacing: .04em; line-height: 1.4; }

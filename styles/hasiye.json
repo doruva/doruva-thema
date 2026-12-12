@@ -1,0 +1,416 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Haşiye",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Newsprint",
+                    "color": "#F3EFE6"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Paper white",
+                    "color": "#FBF9F4"
+                },
+                {
+                    "slug": "tint",
+                    "name": "Proof grey",
+                    "color": "#E8E2D5"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Ink",
+                    "color": "#17141C"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Pencil",
+                    "color": "#5C5650"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Teksir violet",
+                    "color": "#5A2EA6"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Violet wash",
+                    "color": "#ECE4F7"
+                },
+                {
+                    "slug": "line",
+                    "name": "Hairline",
+                    "color": "#D6CFC1"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "On violet",
+                    "color": "#FBF9F4"
+                },
+                {
+                    "slug": "deep",
+                    "name": "Night press",
+                    "color": "#1C1726"
+                },
+                {
+                    "slug": "abyss",
+                    "name": "Ink black",
+                    "color": "#110E17"
+                },
+                {
+                    "slug": "glow",
+                    "name": "Violet on dark",
+                    "color": "#B9A2F2"
+                },
+                {
+                    "slug": "signal",
+                    "name": "Teksir bright",
+                    "color": "#6A3BD1"
+                },
+                {
+                    "slug": "cat-deneme",
+                    "name": "Section: Deneme (brick)",
+                    "color": "#9B3B22"
+                },
+                {
+                    "slug": "cat-kent",
+                    "name": "Section: Kent (sea)",
+                    "color": "#1F5F66"
+                },
+                {
+                    "slug": "cat-soylesi",
+                    "name": "Section: Söyleşi (mustard)",
+                    "color": "#7A5A06"
+                },
+                {
+                    "slug": "cat-mutfak",
+                    "name": "Section: Mutfak (olive)",
+                    "color": "#4E5E1F"
+                },
+                {
+                    "slug": "cat-tasarim",
+                    "name": "Section: Tasarım (indigo)",
+                    "color": "#2D4596"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "newsprint",
+                    "name": "Newsprint",
+                    "gradient": "linear-gradient(180deg, #F3EFE6 0%, #E8E2D5 100%)"
+                },
+                {
+                    "slug": "night-press",
+                    "name": "Night press",
+                    "gradient": "linear-gradient(170deg, #110E17 0%, #1C1726 60%, #2A2040 100%)"
+                }
+            ],
+            "duotone": [
+                {
+                    "slug": "ink-paper",
+                    "name": "Ink and paper",
+                    "colors": [
+                        "#17141C",
+                        "#F3EFE6"
+                    ]
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "680px",
+            "wideSize": "1320px"
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "x-small",
+                    "name": "Extra small",
+                    "size": "0.8125rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "0.9375rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.125rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "1.375rem",
+                    "fluid": {
+                        "min": "1.1875rem",
+                        "max": "1.375rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "name": "Extra large",
+                    "size": "3.25rem",
+                    "fluid": {
+                        "min": "2.125rem",
+                        "max": "3.25rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "2X large",
+                    "size": "5rem",
+                    "fluid": {
+                        "min": "2.625rem",
+                        "max": "5rem"
+                    }
+                },
+                {
+                    "slug": "display",
+                    "name": "Display",
+                    "size": "8.5rem",
+                    "fluid": {
+                        "min": "3.5rem",
+                        "max": "8.5rem"
+                    }
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Noto Serif Display",
+                    "fontFamily": "\"Noto Serif Display\", \"Didot\", \"Bodoni 72\", Georgia, serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Noto Serif Display",
+                            "fontStyle": "normal",
+                            "fontWeight": "300 900",
+                            "fontStretch": "62.5% 100%",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/noto-serif-display.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Noto Serif Display",
+                            "fontStyle": "italic",
+                            "fontWeight": "300 900",
+                            "fontStretch": "62.5% 100%",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/noto-serif-display-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "Faustina",
+                    "fontFamily": "Faustina, \"Iowan Old Style\", Georgia, serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Faustina",
+                            "fontStyle": "normal",
+                            "fontWeight": "300 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/faustina.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Faustina",
+                            "fontStyle": "italic",
+                            "fontWeight": "300 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/faustina-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "label",
+                    "name": "Schibsted Grotesk",
+                    "fontFamily": "\"Schibsted Grotesk\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Schibsted Grotesk",
+                            "fontStyle": "normal",
+                            "fontWeight": "400 900",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/schibsted-grotesk.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "mono",
+                    "name": "Schibsted Grotesk (figures)",
+                    "fontFamily": "\"Schibsted Grotesk\", ui-sans-serif, system-ui, sans-serif"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "small": "0px",
+                "medium": "0px",
+                "large": "0px",
+                "button": "0px",
+                "card": "0px"
+            },
+            "heading": {
+                "weight": "640",
+                "tracking": "-0.01em",
+                "leading": "1.02"
+            },
+            "label": {
+                "tracking": "0.08em",
+                "transform": "uppercase",
+                "size": "0.75rem",
+                "weight": "600"
+            },
+            "doruva": {
+                "variation": "hasiye",
+                "eyebrowRule": "0px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.6",
+            "fontWeight": "400"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--contrast)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--accent)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "640"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "lineHeight": "1",
+                    "letterSpacing": "-0.015em"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "lineHeight": "1.04",
+                    "letterSpacing": "-0.01em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem)",
+                    "lineHeight": "1.15",
+                    "letterSpacing": "-0.005em"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "1.0625rem",
+                    "letterSpacing": "0"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "1rem",
+                    "letterSpacing": "0"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "1rem",
+                    "letterSpacing": "0"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--contrast)",
+                    "text": "var(--wp--preset--color--surface)"
+                },
+                "border": {
+                    "radius": "0px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "0.95em",
+                        "bottom": "0.95em",
+                        "left": "1.5em",
+                        "right": "1.5em"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "600",
+                    "fontSize": "0.875rem",
+                    "letterSpacing": "0.02em",
+                    "textTransform": "none"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--accent)",
+                        "text": "var(--wp--preset--color--on-accent)"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/navigation": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontSize": "0.9375rem",
+                    "fontWeight": "500"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--wp--preset--color--accent)",
+                        "width": "2px",
+                        "style": "solid"
+                    }
+                }
+            },
+            "core/post-terms": {
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--accent)"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

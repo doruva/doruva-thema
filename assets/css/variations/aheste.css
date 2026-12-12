@@ -1,0 +1,388 @@
+/*
+ * Doruva Thema – "Aheste" style variation (health).
+ *
+ * Loaded only while the Aheste variation is active (see
+ * doruva_thema_variation_stylesheet()), so nothing here can change Kerte or
+ * any other variation. Olive, apricot and linen; Fraunces + Figtree at 18 px;
+ * rounded but precise forms; one dark pine band per page.
+ */
+
+:root {
+	--aheste-radius: var(--wp--custom--radius--card, 18px);
+	--aheste-radius-img: var(--wp--custom--radius--large, 22px);
+	--aheste-shadow: 0 1px 2px rgb(23 43 34 / .05), 0 24px 48px -32px rgb(23 43 34 / .42);
+	--doruva-section-y: clamp(2.75rem, 4.8vw, 4.25rem);
+	--doruva-section-y-compact: clamp(2rem, 3.6vw, 3rem);
+}
+
+body { -webkit-font-smoothing: antialiased; }
+:where(h1, h2, h3) { text-wrap: balance; }
+
+/* Emphasis = a highlighter, not italics: the doctor's marker on the line that matters. */
+:where(h1, h2, h3) em {
+	font-style: normal;
+	color: var(--wp--preset--color--accent);
+	background: linear-gradient(transparent 64%, var(--wp--preset--color--apricot-soft, #ffe4d0) 64%, var(--wp--preset--color--apricot-soft, #ffe4d0) 92%, transparent 92%);
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+	padding-inline: .04em;
+}
+.has-deep-background-color :where(h1, h2, h3) em,
+.has-abyss-background-color :where(h1, h2, h3) em,
+.doruva-blocks-hero:not(.is-split) :where(h1, h2) em {
+	color: var(--wp--preset--color--glow, #f6b08a);
+	background: linear-gradient(transparent 70%, rgb(246 176 138 / .22) 70%, rgb(246 176 138 / .22) 94%, transparent 94%);
+}
+
+/* Eyebrows: Figtree semibold, olive, with a small leaf-dot instead of a rule. */
+.is-style-doruva-eyebrow { font-family: var(--wp--preset--font-family--label); font-weight: 650; letter-spacing: .12em; color: var(--wp--preset--color--accent); }
+.is-style-doruva-eyebrow::before {
+	width: .5em;
+	height: .5em;
+	margin-right: .55em;
+	border-radius: 50% 0;
+	vertical-align: .05em;
+	background: var(--wp--preset--color--apricot-ink, #9b531d);
+	opacity: 1;
+	transform: rotate(-45deg);
+}
+.has-deep-background-color .is-style-doruva-eyebrow,
+.has-abyss-background-color .is-style-doruva-eyebrow { color: var(--wp--preset--color--glow, #f6b08a); }
+.has-deep-background-color .is-style-doruva-eyebrow::before,
+.has-abyss-background-color .is-style-doruva-eyebrow::before { background: currentColor; }
+
+/* Dark tone (pine) – local palette remap so every nested block adapts. */
+.has-deep-background-color,
+.has-abyss-background-color,
+.doruva-tone-dark {
+	--wp--preset--color--contrast: #f4f1ea;
+	--wp--preset--color--base: #0b1b14;
+	--wp--preset--color--surface: #1d3329;
+	--wp--preset--color--muted: #a9b8ad;
+	--wp--preset--color--line: rgba(255, 255, 255, .14);
+	--wp--preset--color--accent: #f6b08a;
+	--wp--preset--color--accent-soft: rgba(246, 176, 138, .14);
+	--wp--preset--color--on-accent: #0b1b14;
+	--wp--preset--color--tint: rgba(255, 255, 255, .05);
+	color: #eaf0e8;
+}
+.has-deep-background-color .wp-block-button__link:hover,
+.has-abyss-background-color .wp-block-button__link:hover { background-color: #fff; color: #0b1b14; }
+.doruva-blocks-stats.tone-dark { color: #eaf0e8; }
+.doruva-blocks-stats.tone-dark .doruva-blocks-stats__note { color: #a9b8ad; }
+
+/* Leaf light: the one dark band carries an olive branch line drawing and a low apricot glow. */
+.aheste-leaf-light { overflow: hidden; }
+.aheste-leaf-light::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background: radial-gradient(38% 42% at 14% 72%, rgb(246 176 138 / .13), rgb(246 176 138 / 0) 100%);
+}
+.aheste-leaf-light::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background: #eaf0e8;
+	opacity: .07;
+	-webkit-mask: url(../../images/leaves.svg) 100% 30% / min(1100px, 95%) auto no-repeat;
+	mask: url(../../images/leaves.svg) 100% 30% / min(1100px, 95%) auto no-repeat;
+}
+
+/* Buttons: pill, 48 px minimum, quiet outline. */
+.wp-block-button__link { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--wp--custom--radius--button, 999px); }
+.wp-block-button.is-style-outline > .wp-block-button__link { border: 1.5px solid color-mix(in srgb, currentColor 40%, transparent); color: var(--wp--preset--color--contrast); }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--wp--preset--color--contrast); border-color: var(--wp--preset--color--contrast); color: var(--wp--preset--color--base); }
+:where(a, button, summary, [tabindex]):focus-visible { outline: 2.5px solid var(--wp--preset--color--accent); outline-offset: 3px; border-radius: 6px; }
+
+/* Images */
+.doruva-pic { border-radius: var(--aheste-radius-img); }
+.doruva-pic figcaption { font-family: var(--wp--preset--font-family--label); font-size: .8125rem; font-weight: 500; letter-spacing: .02em; text-transform: none; }
+
+/* Hero overlays in pine instead of petrol. */
+.doruva-blocks-hero.has-media:not(.is-split)::before {
+	background:
+		linear-gradient(90deg, rgb(11 27 20 / calc(var(--doruva-blocks-hero-overlay, .6) * .92)) 0%, rgb(11 27 20 / calc(var(--doruva-blocks-hero-overlay, .6) * .4)) 55%, rgb(11 27 20 / 0) 82%),
+		linear-gradient(180deg, rgb(11 27 20 / .3) 0%, rgb(11 27 20 / 0) 30%, rgb(11 27 20 / 0) 55%, rgb(11 27 20 / var(--doruva-blocks-hero-overlay, .6)) 100%);
+}
+.doruva-blocks-hero.is-framed { border-radius: var(--aheste-radius-img); }
+.doruva-blocks-hero:not(.is-split) .doruva-blocks-hero__aside { background: rgb(11 27 20 / .42); }
+.doruva-blocks-hero:not(.is-split) .wp-block-button:not(.is-style-outline) > .wp-block-button__link { background: var(--wp--preset--color--glow, #f6b08a); color: #0b1b14; }
+.doruva-blocks-hero:not(.is-split) .wp-block-button:not(.is-style-outline) > .wp-block-button__link:hover { background: #fff; color: #0b1b14; }
+.doruva-blocks-hero:not(.is-split) .wp-block-button.is-style-outline > .wp-block-button__link { color: #fff; border-color: rgb(255 255 255 / .6); }
+.doruva-blocks-hero:not(.is-split) .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: #fff; color: #0b1b14; }
+
+/* Split hero (home): text on linen, photo in a rounded frame. */
+.doruva-blocks-hero.is-split :where(h1, h2) em {
+	color: var(--wp--preset--color--accent);
+	background: linear-gradient(transparent 64%, var(--wp--preset--color--apricot-soft, #ffe4d0) 64%, var(--wp--preset--color--apricot-soft, #ffe4d0) 92%, transparent 92%);
+}
+.doruva-blocks-hero.is-split .wp-block-button:not(.is-style-outline) > .wp-block-button__link { background: var(--wp--preset--color--accent); color: #fff; }
+.doruva-blocks-hero.is-split .wp-block-button:not(.is-style-outline) > .wp-block-button__link:hover { background: var(--wp--preset--color--deep); color: #fff; }
+.doruva-blocks-hero.is-split .wp-block-button.is-style-outline > .wp-block-button__link { color: var(--wp--preset--color--contrast); border-color: color-mix(in srgb, var(--wp--preset--color--contrast) 35%, transparent); }
+.doruva-blocks-hero.is-split .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--wp--preset--color--contrast); color: var(--wp--preset--color--base); border-color: var(--wp--preset--color--contrast); }
+@media (min-width: 900px) {
+	.doruva-blocks-hero.is-split .doruva-blocks-hero__media { aspect-ratio: 5 / 4.3; }
+}
+.doruva-blocks-hero.is-split .is-style-doruva-eyebrow { color: var(--wp--preset--color--accent) !important; }
+.doruva-blocks-hero.is-split h1 { font-size: clamp(2.6rem, 1.5rem + 3.6vw, 4.6rem); line-height: 1.04; letter-spacing: -.025em; max-width: 13ch; }
+.doruva-blocks-hero.is-split .doruva-blocks-hero__content > p:not(.is-style-doruva-eyebrow) { font-size: var(--wp--preset--font-size--large); line-height: 1.6; color: var(--wp--preset--color--muted); }
+.doruva-blocks-hero.is-split .doruva-blocks-hero__media::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	box-shadow: inset 0 0 0 1px rgb(23 43 34 / .08);
+	pointer-events: none;
+}
+.doruva-blocks-hero.is-split .doruva-blocks-hero__aside { border-radius: var(--aheste-radius); }
+.doruva-blocks-hero.is-split .doruva-blocks-hero__aside-title { font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 650; letter-spacing: .1em; }
+.doruva-blocks-hero.is-split .doruva-blocks-hero__fact dd { font-family: var(--wp--preset--font-family--heading); }
+.doruva-blocks-hero.is-split .doruva-blocks-hero__fact dt { font-size: .875rem; }
+
+/* Masthead on linen. */
+.aheste-masthead { background: color-mix(in srgb, var(--wp--preset--color--base) 92%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.wp-site-blocks > header.is-scrolled .aheste-masthead { background: var(--wp--preset--color--base); box-shadow: 0 1px 0 var(--wp--preset--color--line), 0 12px 30px -24px rgb(23 43 34 / .4); }
+.aheste-masthead .wp-block-site-logo img { max-height: 44px; }
+.aheste-masthead .doruva-masthead__nav { font-weight: 500; }
+.aheste-masthead .doruva-masthead__cta .wp-block-button__link { min-height: 44px; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 1180px) and (min-width: 1024px) {
+	.aheste-masthead .doruva-masthead__nav .wp-block-navigation__container { gap: 1.1rem; }
+	.aheste-masthead .doruva-masthead__cta .wp-block-button__link { padding-inline: 1em; font-size: .875rem; }
+}
+
+/* Section heads */
+.doruva-head h2, .doruva-head-solo h2 { max-width: 18ch; }
+.aheste-h-small { font-size: clamp(1.5rem, 1.3rem + .6vw, 1.875rem) !important; margin-top: 0; }
+
+/* Answer-first box: olive rule on white, generous. */
+.doruva-answer { border-left: 0; border-radius: var(--aheste-radius); background: var(--wp--preset--color--accent-soft); box-shadow: inset 4px 0 0 var(--wp--preset--color--accent); }
+.has-surface-background-color .doruva-answer { background: var(--wp--preset--color--tint); }
+.doruva-answer p:not(.is-style-doruva-eyebrow) { font-size: 1.1875rem; line-height: 1.65; }
+
+/* Principles and checks in brand colours. */
+.doruva-principles > li::before { font-family: var(--wp--preset--font-family--heading); font-size: 1.125rem; letter-spacing: 0; color: var(--wp--preset--color--apricot-ink, #9b531d); }
+.doruva-principles strong { font-weight: 500; }
+.doruva-checks > li::before { border-color: var(--wp--preset--color--accent); border-width: 0 0 2px 2px; }
+.aheste-two-col { columns: 2 16rem; column-gap: 2rem; }
+.aheste-two-col > li { break-inside: avoid; }
+
+/* Callouts */
+.doruva-callout { margin-block: 1.75rem; padding: 1.4rem 1.6rem; border-radius: var(--aheste-radius); background: var(--wp--preset--color--tint); }
+.doruva-callout > :first-child { margin-top: 0; }
+.doruva-callout > :last-child { margin-bottom: 0; }
+.doruva-callout p { margin-block: 0 .5rem; }
+.aheste-urgent { background: #fff4ec; box-shadow: inset 4px 0 0 var(--wp--preset--color--apricot-ink, #9b531d); }
+.aheste-urgent strong { color: var(--wp--preset--color--apricot-ink, #9b531d); }
+.aheste-disclaimer { background: #fff4ec; box-shadow: inset 4px 0 0 var(--wp--preset--color--apricot-ink, #9b531d); }
+
+/* Red-flag list (apricot markers) */
+.aheste-redflags { list-style: none; padding: 0; }
+.aheste-redflags > li { position: relative; padding: .55rem 0 .55rem 1.9rem; border-top: 1px solid var(--wp--preset--color--line); }
+.aheste-redflags > li::before { content: "!"; position: absolute; left: 0; top: .65rem; display: grid; place-items: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: #fff4ec; color: var(--wp--preset--color--apricot-ink, #9b531d); font-weight: 800; font-size: .8125rem; line-height: 1; }
+
+/* Health article: review line and sources */
+.aheste-review { display: grid; gap: .3rem; margin-block: 0 2.25rem !important; padding: 1rem 1.25rem; border: 1px solid var(--wp--preset--color--line); border-radius: var(--aheste-radius); background: var(--wp--preset--color--surface); font-size: .9375rem; line-height: 1.5; }
+.aheste-review p { margin: 0 !important; color: var(--wp--preset--color--muted); }
+.aheste-review strong { color: var(--wp--preset--color--contrast); font-weight: 650; }
+.aheste-review p:last-child::before { content: ""; display: inline-block; width: .55em; height: .55em; margin-right: .5em; border-radius: 50% 0; background: var(--wp--preset--color--accent); transform: rotate(-45deg); }
+.aheste-sources-box { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--wp--preset--color--line); }
+.doruva-prose > .aheste-sources-box h2.aheste-sources-title, .aheste-sources-title { margin: 0 0 .75rem !important; font-family: var(--wp--preset--font-family--label); font-size: .8125rem !important; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; color: var(--wp--preset--color--muted); }
+.aheste-sources { margin: 0; padding-left: 1.1rem; font-size: .9375rem; color: var(--wp--preset--color--muted); }
+.doruva-prose { font-size: 1.1875rem; line-height: 1.75; }
+.doruva-prose > p.doruva-lead { font-size: 1.25rem; line-height: 1.6; color: var(--wp--preset--color--contrast); }
+
+/* Tables */
+.aheste-table table { border-collapse: separate; border-spacing: 0; width: 100%; overflow: hidden; border: 1px solid var(--wp--preset--color--line); border-radius: var(--aheste-radius); background: var(--wp--preset--color--surface); font-size: 1rem; }
+.aheste-table th, .aheste-table td { padding: .9rem 1.1rem; border: 0; border-bottom: 1px solid var(--wp--preset--color--line); text-align: left; vertical-align: top; }
+.aheste-table thead th { background: var(--wp--preset--color--accent-soft); font-weight: 650; border-bottom: 0; }
+.aheste-table tbody tr:last-child td { border-bottom: 0; }
+.aheste-table td:nth-child(2) { font-weight: 600; color: var(--wp--preset--color--accent); }
+.aheste-table figcaption { margin-top: .9rem; font-size: .9375rem; color: var(--wp--preset--color--muted); text-align: left; }
+@media (max-width: 700px) {
+	.aheste-table table, .aheste-table thead, .aheste-table tbody, .aheste-table tr, .aheste-table th, .aheste-table td { display: block; }
+	.aheste-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+	.aheste-table tr { padding: .75rem 1rem; border-bottom: 1px solid var(--wp--preset--color--line); }
+	.aheste-table td { padding: .15rem 0; border: 0; }
+	.aheste-table td:first-child { font-weight: 650; }
+}
+
+/* Inner page header */
+.aheste-page-head { padding-top: clamp(1.25rem, 3vw, 2.5rem); }
+.aheste-page-head .doruva-page-title { font-size: clamp(2.4rem, 1.5rem + 3vw, 4rem); line-height: 1.06; letter-spacing: -.024em; max-width: 18ch; margin-block: .75rem 1.25rem; }
+.aheste-page-head .doruva-lead { max-width: 40rem; }
+.aheste-head-solo .doruva-page-title { max-width: 20ch; }
+.aheste-head-pic img { aspect-ratio: 4 / 3.2; }
+.aheste-page-head__cols { gap: clamp(2rem, 5vw, 5rem) !important; }
+
+/* Partners strip: a hairline-framed band on linen, logos at 70 % ink, one row on wide screens. */
+.aheste-partners .doruva-blocks-logos {
+	--doruva-blocks-logo-h: 36px;
+	padding: clamp(1.25rem, 2.5vw, 1.75rem) clamp(1rem, 2.5vw, 2rem);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--aheste-radius);
+	background: var(--wp--preset--color--surface);
+	color: color-mix(in srgb, var(--wp--preset--color--contrast) 70%, transparent);
+}
+.aheste-partners .doruva-blocks-logos__label { margin-bottom: 1rem; color: var(--wp--preset--color--accent); }
+.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__item { padding: 1rem .75rem; border-top: 0; }
+.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__item + .doruva-blocks-logos__item { box-shadow: -1px 0 0 var(--wp--preset--color--line); }
+.aheste-partners .doruva-blocks-logos__item a:hover,
+.aheste-partners .doruva-blocks-logos__logo:hover { color: var(--wp--preset--color--accent); }
+@media (min-width: 1200px) {
+	.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+	.aheste-partners .doruva-blocks-logos { --doruva-blocks-logo-h: 32px; }
+}
+@media (min-width: 701px) and (max-width: 1199px) {
+	.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__item:nth-child(4n + 1) { box-shadow: none; }
+	.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__item:nth-child(n + 5) { border-top: 1px solid var(--wp--preset--color--line); }
+}
+@media (max-width: 700px) {
+	.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__item:nth-child(odd) { box-shadow: none; }
+	.aheste-partners .doruva-blocks-logos.is-grid .doruva-blocks-logos__item:nth-child(n + 3) { border-top: 1px solid var(--wp--preset--color--line); }
+	.aheste-partners .doruva-blocks-logos { --doruva-blocks-logo-h: 28px; }
+}
+.doruva-blocks-logos__label { font-family: var(--wp--preset--font-family--label); font-weight: 650; }
+
+/* Contact columns: hours card beside a stacked map card. */
+.aheste-contact-cols .doruva-blocks-location { display: flex; flex-direction: column; gap: 0; border: 1px solid var(--wp--preset--color--line); border-radius: var(--aheste-radius); overflow: hidden; background: var(--wp--preset--color--surface); }
+.aheste-contact-cols .doruva-blocks-location__map { border-radius: 0; }
+.aheste-contact-cols .doruva-blocks-location__map { aspect-ratio: 16 / 7; min-height: 0; }
+.aheste-contact-cols .doruva-blocks-location__info { padding: clamp(1.25rem, 3vw, 2rem); }
+.doruva-blocks-location__list dd a { overflow-wrap: anywhere; }
+
+/* Location artwork in brand colours (sea = bay, land = linen). */
+.doruva-blocks-location .doruva-blocks-map__water { fill: #cfe0d6; }
+.doruva-blocks-location .doruva-blocks-map__land { fill: #efe9df; }
+.doruva-blocks-location .doruva-blocks-map__routes path { stroke: rgb(155 83 29 / .55); }
+.doruva-blocks-location .doruva-blocks-map__pin circle { fill: var(--wp--preset--color--accent); }
+.doruva-blocks-location .doruva-blocks-map__pin .doruva-blocks-map__pulse { fill: rgb(66 90 61 / .18); }
+.doruva-blocks-location .doruva-blocks-map__dot { fill: #fff !important; }
+
+/* Process numbers in Fraunces olive; label pills soft. */
+.doruva-blocks-process__label { font-family: var(--wp--preset--font-family--label); font-size: .75rem; font-weight: 650; background: var(--wp--preset--color--surface); }
+.doruva-blocks-process__title { font-weight: 500; }
+
+/* FAQ in Fraunces with an olive plus. */
+.doruva-faq summary, .doruva-faq .dseo-faq__question { font-weight: 450; }
+.doruva-faq .dseo-faq__answer, .doruva-faq .wp-block-details > :not(summary) { color: #4a5048; }
+
+/* Posts */
+.doruva-posts .wp-block-post-featured-image { border-radius: var(--aheste-radius); }
+.doruva-meta { font-family: var(--wp--preset--font-family--label); font-weight: 600; letter-spacing: .06em; }
+
+/* Doctors in department pages: two cards sit left, not stretched. */
+.aheste-dept-team.cols-2 { max-width: 860px; }
+
+/* Footer: pine, emergency line on top, giant lowercase wordmark. */
+.aheste-footer { color: #c9d3cc; }
+.aheste-footer a { color: #f4f1ea; }
+.aheste-footer .doruva-footer-title { color: var(--wp--preset--color--glow, #f6b08a) !important; font-weight: 650; }
+.aheste-emergency { margin-bottom: clamp(2rem, 4vw, 3rem) !important; padding: 1rem 1.25rem; border: 1px solid rgb(246 176 138 / .35); border-radius: var(--aheste-radius); background: rgb(246 176 138 / .08); }
+.aheste-emergency p { margin: 0; font-size: 1rem !important; color: #f4f1ea; }
+.aheste-emergency strong { color: var(--wp--preset--color--glow, #f6b08a); }
+.aheste-giant { font-weight: 400; letter-spacing: -.035em; -webkit-text-stroke: 1.2px rgb(183 201 175 / .34) !important; }
+
+/* Closing CTA band */
+.aheste-cta h2 { max-width: 16ch; }
+
+/* 404 */
+.aheste-404 { overflow: hidden; }
+.aheste-404::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background: var(--wp--preset--color--accent);
+	opacity: .1;
+	-webkit-mask: url(../../images/leaves.svg) -10% 40% / min(1000px, 90%) auto no-repeat;
+	mask: url(../../images/leaves.svg) -10% 40% / min(1000px, 90%) auto no-repeat;
+}
+.aheste-404 .doruva-404-code {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: clamp(6rem, 3rem + 12vw, 13rem);
+	line-height: .9;
+	letter-spacing: -.04em;
+	color: var(--wp--preset--color--accent);
+	-webkit-text-stroke: 0;
+	background: linear-gradient(transparent 62%, var(--wp--preset--color--apricot-soft, #ffe4d0) 62%, var(--wp--preset--color--apricot-soft, #ffe4d0) 90%, transparent 90%);
+	display: inline-block;
+}
+.aheste-404-help .doruva-blocks-depts { margin-top: 0; }
+.aheste-404-call { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding: clamp(1.25rem, 3vw, 2rem); border-radius: var(--aheste-radius); background: var(--wp--preset--color--accent-soft); }
+.aheste-404-call p { margin: 0; font-size: 1.125rem; }
+
+.aheste-updated { font-size: .9375rem; color: var(--wp--preset--color--muted); }
+
+/* Large text for readability on small screens */
+@media (max-width: 600px) {
+	body { font-size: 1.0625rem; }
+	.doruva-blocks-hero.is-split h1 { font-size: clamp(2.35rem, 9.6vw, 3rem); }
+}
+
+/* Captioned images: round the photo itself, keep the caption outside the frame. */
+.doruva-pic:has(figcaption) { overflow: visible; border-radius: 0; }
+.doruva-pic:has(figcaption) img { border-radius: var(--aheste-radius-img); animation: none !important; }
+.doruva-pic figcaption { padding-left: .25rem; }
+
+/* Readability: process and timeline text at full body size for older readers. */
+.doruva-blocks-process__text { font-size: 1rem; line-height: 1.6; }
+.doruva-blocks-stats__note { font-size: .9375rem; }
+.doruva-blocks-doctor .doruva-blocks-chips li,
+.doruva-blocks-dept .doruva-blocks-chips li { font-size: .875rem; }
+.aheste-head-solo .doruva-lead { max-width: 44rem; }
+
+/* Split hero: the figures card only reaches into the text column on wide screens. */
+@media (min-width: 900px) and (max-width: 1199px) {
+	.doruva-blocks-hero.is-split .doruva-blocks-hero__aside { margin: -5rem 0 0 1.25rem; }
+}
+@media (max-width: 899px) {
+	.doruva-blocks-hero.is-split .doruva-blocks-hero__aside { margin: -2.25rem .75rem 0; }
+}
+
+/* Phones: keep a one-tap call button in the header (icon, accessible name stays the full text). */
+@media (max-width: 599px) {
+	.aheste-masthead .doruva-masthead__cta { display: flex !important; order: 2; margin-left: auto; }
+	.aheste-masthead .doruva-masthead__cta .wp-block-button__link {
+		position: relative;
+		width: 48px;
+		min-width: 48px;
+		height: 48px;
+		padding: 0 !important;
+		font-size: 0 !important;
+		border-radius: 50%;
+	}
+	.aheste-masthead .doruva-masthead__cta .wp-block-button__link::before {
+		content: "";
+		width: 22px;
+		height: 22px;
+		background: currentColor;
+		-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.6 3.8l2.6-.3 1.6 4-1.9 1.4a11 11 0 0 0 5.2 5.2l1.4-1.9 4 1.6-.3 2.6a2 2 0 0 1-2.1 1.8C10.6 17.6 5.4 12.4 4.8 5.9a2 2 0 0 1 1.8-2.1z'/%3E%3C/svg%3E") center / contain no-repeat;
+		mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.6 3.8l2.6-.3 1.6 4-1.9 1.4a11 11 0 0 0 5.2 5.2l1.4-1.9 4 1.6-.3 2.6a2 2 0 0 1-2.1 1.8C10.6 17.6 5.4 12.4 4.8 5.9a2 2 0 0 1 1.8-2.1z'/%3E%3C/svg%3E") center / contain no-repeat;
+	}
+	.aheste-masthead .doruva-masthead__nav { order: 3; margin-left: .5rem; }
+}
+
+/* Hours never break inside a time range; location details stack on phones. */
+.doruva-blocks-hours__table td { white-space: nowrap; }
+.doruva-blocks-hours__table .doruva-blocks-hours__note { white-space: normal; }
+@media (max-width: 600px) {
+	.doruva-blocks-location__list > div { display: block; }
+	.doruva-blocks-location__list dd { margin: .2rem 0 0; }
+}
+
+/* Rhythm details: no trailing step padding, compact closing band on the 404. */
+.doruva-blocks-process.is-timeline .doruva-blocks-process__step:last-child { padding-bottom: 0; }
+.aheste-404-help { padding-bottom: var(--doruva-section-y-compact); }
+.aheste-404-help > .alignwide:first-child h2 { margin-bottom: 0; }
+
+/* Split hero: align with the masthead's wide column (the hero breaks out of a 1280 px parent, so % padding would be wrong). */
+.doruva-blocks-hero.is-split { padding-inline: max(var(--doruva-gutter, 1.25rem), calc(50vw - 640px - 7px)); }

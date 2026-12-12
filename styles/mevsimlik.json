@@ -1,0 +1,424 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "title": "Mevsimlik",
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Notebook paper",
+                    "color": "#FAF5EA"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Clean page",
+                    "color": "#FFFCF5"
+                },
+                {
+                    "slug": "tint",
+                    "name": "Kraft light",
+                    "color": "#F2EADA"
+                },
+                {
+                    "slug": "kraft",
+                    "name": "Kraft",
+                    "color": "#E9DDC6"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Fountain-pen ink",
+                    "color": "#1D2638"
+                },
+                {
+                    "slug": "muted",
+                    "name": "Pencil",
+                    "color": "#545B6B"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Indigo (çivit)",
+                    "color": "#2C4A8C"
+                },
+                {
+                    "slug": "accent-soft",
+                    "name": "Indigo wash",
+                    "color": "#E3E8F3"
+                },
+                {
+                    "slug": "line",
+                    "name": "Ruled line",
+                    "color": "#E2D8C4"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "On indigo",
+                    "color": "#FFFCF5"
+                },
+                {
+                    "slug": "hand",
+                    "name": "Red pen",
+                    "color": "#B0362A"
+                },
+                {
+                    "slug": "mark",
+                    "name": "Highlighter",
+                    "color": "#F6E39A"
+                },
+                {
+                    "slug": "deep",
+                    "name": "Night blue",
+                    "color": "#18213A"
+                },
+                {
+                    "slug": "abyss",
+                    "name": "Midnight",
+                    "color": "#10172A"
+                },
+                {
+                    "slug": "glow",
+                    "name": "Lamp light",
+                    "color": "#EBC877"
+                },
+                {
+                    "slug": "series-zeytin",
+                    "name": "Series: Zeytin Yılı (olive)",
+                    "color": "#4F5D2A"
+                },
+                {
+                    "slug": "series-kasaba",
+                    "name": "Series: Kasaba Notları (indigo)",
+                    "color": "#2C4A8C"
+                },
+                {
+                    "slug": "series-mutfak",
+                    "name": "Series: Mutfak Defteri (pomegranate)",
+                    "color": "#A3352B"
+                },
+                {
+                    "slug": "series-yuruyus",
+                    "name": "Series: Yürüyüş Defteri (sea)",
+                    "color": "#1F6670"
+                }
+            ],
+            "gradients": [
+                {
+                    "slug": "paper",
+                    "name": "Paper",
+                    "gradient": "linear-gradient(180deg, #FAF5EA 0%, #F2EADA 100%)"
+                },
+                {
+                    "slug": "evening",
+                    "name": "Evening",
+                    "gradient": "linear-gradient(175deg, #10172A 0%, #18213A 55%, #2A3150 100%)"
+                }
+            ],
+            "duotone": [
+                {
+                    "slug": "ink-paper",
+                    "name": "Ink and paper",
+                    "colors": [
+                        "#1D2638",
+                        "#FAF5EA"
+                    ]
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "660px",
+            "wideSize": "1180px"
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "x-small",
+                    "name": "Extra small",
+                    "size": "0.875rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "small",
+                    "name": "Small",
+                    "size": "1rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "medium",
+                    "name": "Medium",
+                    "size": "1.1875rem",
+                    "fluid": false
+                },
+                {
+                    "slug": "large",
+                    "name": "Large",
+                    "size": "1.375rem",
+                    "fluid": {
+                        "min": "1.1875rem",
+                        "max": "1.375rem"
+                    }
+                },
+                {
+                    "slug": "x-large",
+                    "name": "Extra large",
+                    "size": "2.75rem",
+                    "fluid": {
+                        "min": "1.875rem",
+                        "max": "2.75rem"
+                    }
+                },
+                {
+                    "slug": "xx-large",
+                    "name": "2X large",
+                    "size": "4rem",
+                    "fluid": {
+                        "min": "2.375rem",
+                        "max": "4rem"
+                    }
+                },
+                {
+                    "slug": "display",
+                    "name": "Display",
+                    "size": "6rem",
+                    "fluid": {
+                        "min": "3rem",
+                        "max": "6rem"
+                    }
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "slug": "heading",
+                    "name": "Alegreya",
+                    "fontFamily": "Alegreya, \"Iowan Old Style\", Palatino, Georgia, serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Alegreya",
+                            "fontStyle": "normal",
+                            "fontWeight": "400 800",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/alegreya.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Alegreya",
+                            "fontStyle": "italic",
+                            "fontWeight": "400 700",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/alegreya-italic.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "Alegreya",
+                    "fontFamily": "Alegreya, \"Iowan Old Style\", Palatino, Georgia, serif"
+                },
+                {
+                    "slug": "label",
+                    "name": "Alegreya Sans",
+                    "fontFamily": "\"Alegreya Sans\", \"Gill Sans\", \"Segoe UI\", ui-sans-serif, sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Alegreya Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/alegreya-sans-400.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Alegreya Sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "700",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/alegreya-sans-700.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "hand",
+                    "name": "Caveat",
+                    "fontFamily": "Caveat, \"Segoe Print\", \"Bradley Hand\", cursive",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Caveat",
+                            "fontStyle": "normal",
+                            "fontWeight": "400 700",
+                            "fontDisplay": "swap",
+                            "src": [
+                                "file:./assets/fonts/caveat.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "mono",
+                    "name": "Alegreya Sans (figures)",
+                    "fontFamily": "\"Alegreya Sans\", ui-sans-serif, sans-serif"
+                }
+            ]
+        },
+        "custom": {
+            "radius": {
+                "small": "3px",
+                "medium": "6px",
+                "large": "10px",
+                "button": "999px",
+                "card": "4px"
+            },
+            "heading": {
+                "weight": "560",
+                "tracking": "-0.005em",
+                "leading": "1.12"
+            },
+            "label": {
+                "tracking": "0.04em",
+                "transform": "none",
+                "size": "0.875rem",
+                "weight": "700"
+            },
+            "doruva": {
+                "variation": "mevsimlik",
+                "eyebrowRule": "0px"
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)",
+            "fontSize": "var(--wp--preset--font-size--medium)",
+            "lineHeight": "1.65",
+            "fontWeight": "400"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--contrast)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)",
+                    "fontWeight": "560"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xx-large)",
+                    "lineHeight": "1.06",
+                    "letterSpacing": "-0.01em"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--x-large)",
+                    "lineHeight": "1.12",
+                    "letterSpacing": "-0.005em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem)",
+                    "lineHeight": "1.22",
+                    "letterSpacing": "0"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "1.0625rem",
+                    "letterSpacing": "0"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "1rem",
+                    "letterSpacing": "0"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "1rem",
+                    "letterSpacing": "0"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--wp--preset--color--contrast)",
+                    "text": "var(--wp--preset--color--surface)"
+                },
+                "border": {
+                    "radius": "999px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "0.95em",
+                        "bottom": "0.95em",
+                        "left": "1.5em",
+                        "right": "1.5em"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontWeight": "700",
+                    "fontSize": "0.9375rem",
+                    "letterSpacing": "0.01em",
+                    "textTransform": "none"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--wp--preset--color--accent)",
+                        "text": "var(--wp--preset--color--on-accent)"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/navigation": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--label)",
+                    "fontSize": "1rem",
+                    "fontWeight": "400"
+                }
+            },
+            "core/quote": {
+                "border": {
+                    "left": {
+                        "color": "var(--wp--preset--color--hand)",
+                        "width": "2px",
+                        "style": "solid"
+                    }
+                }
+            },
+            "core/post-terms": {
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--accent)"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
